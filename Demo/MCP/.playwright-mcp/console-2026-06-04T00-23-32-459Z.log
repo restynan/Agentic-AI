@@ -1,0 +1,33 @@
+[     385ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0:0
+[     385ms] [ERROR] Personalize call failed. SyntaxError: Unexpected token 'C', "Credential"... is not valid JSON @ https://ak.sail-horizon.com/spm/spm.v1.min.js:0
+[     737ms] [LOG] {aim_version: 4.57.0, event_timestamp: 2026-06-04 00:22:59, country_code: , country_description: , dgid: } @ :0
+[     796ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.bloomberg.com/news/articles/2022-02-17/top-habits-for-health-and-longevity:0
+[    1181ms] [LOG] Messaging without detection successfully executed. @ https://sourcepointcmp.bloomberg.com/unified/wrapperMessagingWithoutDetection.js:0
+[    1182ms] [INFO] [cmp-client] gpp ping data is not ready yet @ https://assets.bwbx.io/s3/foundation/cmp-client/v3/cmp-client.min.js:0
+[    1184ms] [INFO] [cmp-client] gpp ping data is not ready yet @ https://assets.bwbx.io/s3/foundation/cmp-client/v3/cmp-client.min.js:0
+[    1184ms] [INFO] [cmp-client] gpp ping data is not ready yet @ https://assets.bwbx.io/s3/foundation/cmp-client/v3/cmp-client.min.js:0
+[    1186ms] [LOG] interaction complete @ https://sourcepointcmp.bloomberg.com/unified/wrapperMessagingWithoutDetection.js:0
+[    1530ms] Error: Invalid resource
+    at g (<anonymous>:4:9)
+    at <anonymous>:4:304
+    at <anonymous>:4:642
+    at HTMLBodyElement.nrWrapper [as insertBefore] (https://www.bloomberg.com/news/articles/2022-02-17/top-habits-for-health-and-longevity:333:29639)
+    at https://www.googletagmanager.com/gtm.js?id=GTM-MNTH5N:1028:429
+    at qS (https://www.googletagmanager.com/gtm.js?id=GTM-MNTH5N:1030:31)
+    at Od.pS (https://www.googletagmanager.com/gtm.js?id=GTM-MNTH5N:1027:92)
+    at Od.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-MNTH5N:447:187)
+    at k.apply (https://www.googletagmanager.com/gtm.js?id=GTM-MNTH5N:369:466)
+    at hb (https://www.googletagmanager.com/gtm.js?id=GTM-MNTH5N:331:719)
+[    1576ms] [LOG] %c EvalError
+    at pg (https://www.bloomberg.com/8FCGYgk4/init.js:2:66368)
+    at ri (https://www.bloomberg.com/8FCGYgk4/init.js:2:72288)
+    at KK (https://www.bloomberg.com/8FCGYgk4/init.js:2:227668)
+    at KI (https://www.bloomberg.com/8FCGYgk4/init.js:2:227279)
+    at https://www.bloomberg.com/8FCGYgk4/init.js:2:229028
+    at https://www.bloomberg.com/8FCGYgk4/init.js:2:229034
+    at https://www.bloomberg.com/8FCGYgk4/init.js:2:229499 @ https://www.bloomberg.com/8FCGYgk4/init.js:1
+[    1866ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.bloomberg.com/_next/data/vPFVwn72_Z1W2VSKYh1OR/en.json:0
+[    2142ms] [ERROR] Attestation check for Attribution Reporting on https://ara.paa-reporting-advertising.amazon failed. @ https://www.bloomberg.com/news/articles/2022-02-17/top-habits-for-health-and-longevity:0
+[    2142ms] [ERROR] Attestation check for Shared Storage on https://ara.paa-reporting-advertising.amazon failed. @ https://www.bloomberg.com/news/articles/2022-02-17/top-habits-for-health-and-longevity:0
+[    2297ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202605260101/pubads_impl.js:18

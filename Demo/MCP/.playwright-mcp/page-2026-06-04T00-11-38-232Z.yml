@@ -1,0 +1,83 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - link "Skip directly to site content" [ref=e2] [cursor=pointer]:
+      - /url: "#content"
+    - link "Skip directly to search" [ref=e3] [cursor=pointer]:
+      - /url: "#cdc-search"
+  - generic "Official website of the United States government" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - img [ref=e9]
+          - text: An official website of the United States government
+        - button "Here's how you know" [ref=e11] [cursor=pointer]:
+          - text: Here's how you know
+          - generic [ref=e12]: 
+      - text: 
+  - banner [ref=e13]:
+    - generic [ref=e15]:
+      - link "Centers for Disease Control and Prevention. CDC twenty four seven. Saving Lives, Protecting People" [ref=e17] [cursor=pointer]:
+        - /url: /
+        - img "Centers for Disease Control and Prevention. CDC twenty four seven. Saving Lives, Protecting People" [ref=e18]
+      - generic [ref=e19]:
+        - link "Centers for Disease Control and Prevention" [ref=e21] [cursor=pointer]:
+          - /url: /
+        - search [ref=e23]:
+          - link " Search" [ref=e24] [cursor=pointer]:
+            - /url: "#"
+          - text: 
+    - text:   
+  - main "Main Content Area" [ref=e25]:
+    - generic [ref=e27]: 
+  - contentinfo [ref=e28]:
+    - navigation [ref=e30]:
+      - generic [ref=e32]:
+        - button "Contact Us " [ref=e33] [cursor=pointer]:
+          - text: Contact Us
+          - generic [ref=e34]: 
+        - button "About CDC " [ref=e35] [cursor=pointer]:
+          - text: About CDC
+          - generic [ref=e36]: 
+        - button "Policies " [ref=e37] [cursor=pointer]:
+          - text: Policies
+          - generic [ref=e38]: 
+        - button "Archive " [ref=e39] [cursor=pointer]:
+          - text: Archive
+          - generic [ref=e40]: 
+    - text:     
+    - generic [ref=e42]:
+      - link "Centers for Disease Control and Prevention" [ref=e44] [cursor=pointer]:
+        - /url: /
+        - img "Centers for Disease Control and Prevention" [ref=e45]
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - link "facebook icon" [ref=e48] [cursor=pointer]:
+            - /url: https://www.facebook.com/CDC
+            - img "facebook icon" [ref=e49]:  
+          - link "x icon" [ref=e50] [cursor=pointer]:
+            - /url: https://twitter.com/CDCgov
+            - img "x icon" [ref=e51]:  
+          - link "instagram icon" [ref=e52] [cursor=pointer]:
+            - /url: https://www.instagram.com/CDCgov
+            - img "instagram icon" [ref=e53]:  
+          - link "linkedin icon" [ref=e54] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/centers-for-disease-control-and-prevention
+            - img "linkedin icon" [ref=e55]:  
+        - generic [ref=e56]:
+          - link "youtube icon" [ref=e57] [cursor=pointer]:
+            - /url: https://www.youtube.com/cdc
+            - img "youtube icon" [ref=e58]:  
+          - link "pinterest icon" [ref=e59] [cursor=pointer]:
+            - /url: https://www.pinterest.com/cdcgov
+            - img "pinterest icon" [ref=e60]:  
+          - link "snapchat icon" [ref=e61] [cursor=pointer]:
+            - /url: https://www.snapchat.com/add/cdcgov
+            - img "snapchat icon" [ref=e62]:  
+          - link "rss icon" [ref=e63] [cursor=pointer]:
+            - /url: https://www.cdc.gov/rss
+            - img "rss icon" [ref=e64]:  
+    - generic [ref=e67]:
+      - link "HHS.gov" [ref=e68] [cursor=pointer]:
+        - /url: https://hhs.gov
+      - link "USA.gov" [ref=e69] [cursor=pointer]:
+        - /url: https://usa.gov

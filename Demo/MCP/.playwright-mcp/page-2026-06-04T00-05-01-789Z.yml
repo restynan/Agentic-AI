@@ -1,0 +1,243 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - region "Official website of the United States government" [ref=e4]:
+      - generic [ref=e8]:
+        - img "U.S. flag" [ref=e10]
+        - paragraph [ref=e12]: An official website of the United States government
+        - button "Here's how you know" [ref=e13] [cursor=pointer]
+        - generic [ref=e16]:
+          - link "U.S. Department of Health & Human Services (HHS)" [ref=e18] [cursor=pointer]:
+            - /url: https://www.hhs.gov/
+          - link "National Institutes of Health (NIH)" [ref=e20] [cursor=pointer]:
+            - /url: https://www.nih.gov/
+    - banner [ref=e21]:
+      - emphasis [ref=e24]:
+        - link "Home" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - img "NIH National Institute on Aging" [ref=e26]
+      - navigation "Main navigation" [ref=e27]:
+        - generic [ref=e28]:
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - button "Health Information" [ref=e32] [cursor=pointer]:
+                - generic [ref=e33]: Health Information
+            - listitem [ref=e34]:
+              - button "Research & Funding" [ref=e35] [cursor=pointer]:
+                - generic [ref=e36]: Research & Funding
+            - listitem [ref=e37]:
+              - button "News & Events" [ref=e38] [cursor=pointer]:
+                - generic [ref=e39]: News & Events
+            - listitem [ref=e40]:
+              - button "About NIA" [ref=e41] [cursor=pointer]:
+                - generic [ref=e42]: About NIA
+          - generic [ref=e43]:
+            - list [ref=e44]:
+              - listitem [ref=e45]:
+                - link "Español" [ref=e46] [cursor=pointer]:
+                  - /url: /espanol
+            - generic [ref=e49]:
+              - generic [ref=e50]:
+                - generic [ref=e51]: Search
+                - searchbox "Search" [ref=e52]
+              - generic [ref=e55]:
+                - generic [ref=e56]: Search
+                - button "Search" [ref=e57] [cursor=pointer]:
+                  - img "Search" [ref=e58]
+    - generic [ref=e60]:
+      - navigation "Breadcrumbs" [ref=e61]:
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - link "Home" [ref=e64] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e65]:
+            - link "Health Topics A-Z" [ref=e66] [cursor=pointer]:
+              - /url: /health
+          - listitem [ref=e67]: Healthy aging
+      - complementary "Share this page" [ref=e68]:
+        - text: "Share:"
+        - link "Print page" [ref=e69] [cursor=pointer]:
+          - /url: javascript:window.print()
+          - generic [ref=e70]: 
+          - generic [ref=e71]: Print page
+        - link "Facebook share" [ref=e72] [cursor=pointer]:
+          - /url: https://www.facebook.com/sharer/sharer.php?u=https://www.nia.nih.gov/health/healthy-aging
+          - generic [ref=e73]: 
+          - generic [ref=e74]: Facebook share
+        - link "Linkedin share" [ref=e75] [cursor=pointer]:
+          - /url: https://www.linkedin.com/sharing/share-offsite/?url=https://www.nia.nih.gov/health/healthy-aging
+          - generic [ref=e76]: 
+          - generic [ref=e77]: Linkedin share
+        - link "X social media share" [ref=e78] [cursor=pointer]:
+          - /url: https://twitter.com/intent/tweet?url=https://www.nia.nih.gov/health/healthy-aging
+          - generic [ref=e80]: X social media share
+    - main [ref=e81]:
+      - article [ref=e83]:
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - heading "Healthy aging" [level=1] [ref=e86]
+            - paragraph [ref=e87]: Genetics and lifestyle choices are factors that influence healthy aging. As you grow older, managing your health will help you maintain your quality of life and live as independently as possible. Check out these articles to learn what you can do to maintain a healthy lifestyle.
+          - list [ref=e90]:
+            - listitem [ref=e91]:
+              - generic [ref=e92]:
+                - heading "10 Common Misconceptions About Aging" [level=2] [ref=e94]:
+                  - link "10 Common Misconceptions About Aging" [ref=e95] [cursor=pointer]:
+                    - /url: /health/healthy-aging/10-common-misconceptions-about-aging
+                - generic [ref=e96]:
+                  - generic:
+                    - generic:
+                      - img "Two older adults playing the piano."
+                - generic [ref=e97]: There are many misconceptions related to aging and older adults, but research has shown that you can help preserve your health and mobility as you age by adopting or continuing healthy habits and lifestyle choices.
+            - listitem [ref=e98]:
+              - generic [ref=e99]:
+                - heading "How To Find Reliable Health Information Online" [level=2] [ref=e101]:
+                  - link "How To Find Reliable Health Information Online" [ref=e102] [cursor=pointer]:
+                    - /url: /health/healthy-aging/how-find-reliable-health-information-online
+                - generic [ref=e103]:
+                  - generic:
+                    - generic:
+                      - img "Older woman looking at information on her laptop."
+                - generic [ref=e104]: How can I find reliable health information on the Internet? Use this checklist to test whether the health advice you find online is trustworthy.
+            - listitem [ref=e105]:
+              - generic [ref=e106]:
+                - 'heading "Infographic: Tips To Boost Your Health as You Age" [level=2] [ref=e108]':
+                  - 'link "Infographic: Tips To Boost Your Health as You Age" [ref=e109] [cursor=pointer]':
+                    - /url: /health/healthy-aging/tips-boost-your-health-you-age
+                - generic [ref=e110]:
+                  - generic:
+                    - img "Tips To Boost Your Health as You Age Infographic"
+                - generic [ref=e111]: View an infographic on lifestyle changes that can help you live longer and better.
+            - listitem [ref=e112]:
+              - generic [ref=e113]:
+                - heading "Looking for Health Information for Older Adults in Multiple Languages?" [level=2] [ref=e115]:
+                  - link "Looking for Health Information for Older Adults in Multiple Languages?" [ref=e116] [cursor=pointer]:
+                    - /url: /health/healthy-aging/looking-health-information-older-adults-multiple-languages
+                - generic [ref=e117]:
+                  - generic:
+                    - generic:
+                      - img "Group of older adults smiling together."
+                - generic [ref=e118]: Get non-English health and wellness info from NIH. Read heart health, diabetes, arthritis, and exercise facts in Spanish, Chinese, Japanese, and more.
+            - listitem [ref=e119]:
+              - generic [ref=e120]:
+                - heading "Participating in Activities You Enjoy As You Age" [level=2] [ref=e122]:
+                  - link "Participating in Activities You Enjoy As You Age" [ref=e123] [cursor=pointer]:
+                    - /url: /health/healthy-aging/participating-activities-you-enjoy-you-age
+                - generic [ref=e124]:
+                  - generic:
+                    - generic:
+                      - img "Two older women playing ping pong with granddaughter."
+                - generic [ref=e125]: Want to stay engaged as you get older? Volunteer to do community service. Learn a new hobby. Exercise. Learn about the benefits of these and other activities.
+            - listitem [ref=e126]:
+              - generic [ref=e127]:
+                - heading "What Do We Know About Healthy Aging?" [level=2] [ref=e129]:
+                  - link "What Do We Know About Healthy Aging?" [ref=e130] [cursor=pointer]:
+                    - /url: /health/healthy-aging/what-do-we-know-about-healthy-aging
+                - generic [ref=e131]:
+                  - generic:
+                    - generic:
+                      - img "Grandmother and grandchild doing puzzle together."
+                - generic [ref=e132]: We all want to maintain good health as we get older. Learn what research tells us about how to take care of our physical, mental, and cognitive health as we age.
+    - contentinfo [ref=e133]:
+      - link "Return to top" [ref=e135] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e138]:
+        - navigation "Footer navigation Quick links" [ref=e140]:
+          - paragraph [ref=e141]: Quick links
+          - list [ref=e142]:
+            - listitem [ref=e143]:
+              - link "About NIA" [ref=e144] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e145]:
+              - link "A-Z health topics" [ref=e146] [cursor=pointer]:
+                - /url: /health/topics
+            - listitem [ref=e147]:
+              - link "Clinical trials" [ref=e148] [cursor=pointer]:
+                - /url: /research/clinical-trials
+            - listitem [ref=e149]:
+              - link "Careers at NIA" [ref=e150] [cursor=pointer]:
+                - /url: /about/careers
+            - listitem [ref=e151]:
+              - link "Research divisions & contacts" [ref=e152] [cursor=pointer]:
+                - /url: /research/research-divisions-contacts
+            - listitem [ref=e153]:
+              - link "Staff directory" [ref=e154] [cursor=pointer]:
+                - /url: /about/staff
+            - listitem [ref=e155]:
+              - link "NIA Policies and Notices" [ref=e156] [cursor=pointer]:
+                - /url: https://www.nia.nih.gov/about/policies
+        - navigation "Footer navigation contact" [ref=e158]:
+          - paragraph [ref=e159]: Contact NIA
+          - list [ref=e160]:
+            - listitem [ref=e161]:
+              - link "Email icon niaic@nia.nih.gov" [ref=e162] [cursor=pointer]:
+                - /url: mailto:niaic@nia.nih.gov
+                - img "Email icon" [ref=e163]
+                - text: niaic@nia.nih.gov
+            - listitem [ref=e164]:
+              - link "Phone icon 800-222-2225" [ref=e165] [cursor=pointer]:
+                - /url: tel:800-222-2225
+                - img "Phone icon" [ref=e166]
+                - text: 800-222-2225
+            - listitem [ref=e167]:
+              - link "Contact icon Contact us" [ref=e168] [cursor=pointer]:
+                - /url: /contact
+                - img "Contact icon" [ref=e169]
+                - text: Contact us
+        - navigation "Footer navigation social" [ref=e171]:
+          - paragraph [ref=e172]: Follow us
+          - list [ref=e173]:
+            - listitem [ref=e174]:
+              - link "Facebook icon Facebook" [ref=e175] [cursor=pointer]:
+                - /url: https://www.facebook.com/nih.gov/
+                - img "Facebook icon" [ref=e176]
+                - text: Facebook
+            - listitem [ref=e177]:
+              - link "X social media icon X" [ref=e178] [cursor=pointer]:
+                - /url: https://x.com/nih
+                - img "X social media icon" [ref=e179]
+                - text: X
+            - listitem [ref=e180]:
+              - link "Linkedin icon Linkedin" [ref=e181] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/national-institutes-of-health/
+                - img "Linkedin icon" [ref=e182]
+                - text: Linkedin
+            - listitem [ref=e183]:
+              - link "YouTube icon YouTube" [ref=e184] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/NatlInstituteOnAging
+                - img "YouTube icon" [ref=e185]
+                - text: YouTube
+    - generic [ref=e186]:
+      - region "Agency identifier,," [ref=e187]:
+        - generic "Agency description" [ref=e189]:
+          - paragraph [ref=e190]:
+            - link "nia.nih.gov" [ref=e191] [cursor=pointer]:
+              - /url: https://www.nia.nih.gov/
+          - paragraph [ref=e192]:
+            - emphasis [ref=e193]: An official website of the
+            - link "National Institutes of Health" [ref=e194] [cursor=pointer]:
+              - /url: https://www.nih.gov/
+      - navigation "Important links,," [ref=e195]:
+        - list [ref=e197]:
+          - listitem [ref=e198]:
+            - link "Accessibility support" [ref=e199] [cursor=pointer]:
+              - /url: /about/policies#accessibility
+          - listitem [ref=e200]:
+            - link "FOIA requests" [ref=e201] [cursor=pointer]:
+              - /url: https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office
+          - listitem [ref=e202]:
+            - link "Office of the Inspector General" [ref=e203] [cursor=pointer]:
+              - /url: https://oig.hhs.gov/
+          - listitem [ref=e204]:
+            - link "Performance reports" [ref=e205] [cursor=pointer]:
+              - /url: https://dpcpsi.nih.gov/oepr/performance
+          - listitem [ref=e206]:
+            - link "Vulnerability disclosure policy" [ref=e207] [cursor=pointer]:
+              - /url: https://www.hhs.gov/vulnerability-disclosure-policy/index.html
+          - listitem [ref=e208]:
+            - link "Privacy Policy" [ref=e209] [cursor=pointer]:
+              - /url: https://www.nia.nih.gov/about/policies#privacy
+          - listitem [ref=e210]:
+            - link "USA.gov" [ref=e211] [cursor=pointer]:
+              - /url: https://www.usa.gov/
+  - navigation "Back to top"

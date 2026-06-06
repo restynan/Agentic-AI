@@ -1,0 +1,70 @@
+[     276ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.aarp.org/health/healthy-living/info-2021/healthy-habits-for-a-better-life.html:0
+[     683ms] [LOG] [OT] getCid :: no at cookie @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:19
+[     683ms] [LOG] [OT] readToken :: none @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[     683ms] [LOG] [OT] getCookie :: OptanonConsent -> null @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[     683ms] [LOG] [OT] bootstrapDSP :: anonymous params {isAnonymous: true} @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:20
+[     811ms] [WARNING] Permutive was not initialized. No consent to run on the page @ https://f11e2267-cf15-47e6-b763-6fc3bf10a48c.edge.permutive.app/f11e2267-cf15-47e6-b763-6fc3bf10a48c-web.js:0
+[     838ms] [WARNING] [GPT] PubAdsService.getTargeting is deprecated, use googletag.getConfig('targeting') instead.
+https://goo.gle/gpt-message#200 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202605260101/pubads_impl.js:18
+[     875ms] [LOG] Inside text.babel.js file @ https://www.aarp.org/etc/clientlibs/202606011508/aarp-uxdia-generic-empty-template.staticassets.min.js:864
+[     884ms] [LOG] Inside text.babel.js file @ https://www.aarp.org/etc/clientlibs/202606011508/aarp-uxdia-generic-empty-template.staticassets.min.js:5457
+[     885ms] [WARNING] userID not found or undefined, no pointsbalance @ https://www.aarp.org/etc/clientlibs/202606011508/aarp-uxdia-generic-empty-template.staticassets.min.js:5611
+[    1010ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202605260101/pubads_impl.js:18
+[    1037ms] [LOG] core stayingSharp Init @ https://www.aarp.org/etc/clientlibs/202606011508/aarp-uxdia-generic-empty-template.staticassets.min.js:1138
+[    1315ms] [LOG] [OT] OptanonWrapper :: start @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:21
+[    1315ms] [LOG] [OT] getCookie :: ot_cid -> null @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1315ms] [LOG] [OT] readOtCid :: none @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:5
+[    1315ms] [LOG] [OT] hasAtCookie :: false @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1315ms] [LOG] [OT] readToken :: none @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1315ms] [LOG] [OT] getCookie :: OptanonConsent -> isGpcEnabled=0&datestamp=Wed+Jun+03+2026+19:16:09+GMT-0500+(Central+Daylight+Time)&version=202411.1.0&browserGpcFlag=0&isIABGlobal=false&identifierType=Konnex+ID&hosts=&consentId=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&interactionCount=0&isAnonUser=1&landingPath=https://www.aarp.org/health/healthy-living/info-2021/healthy-habits-for-a-better-life.html @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1315ms] [LOG] [OT] getOptanonConsentId :: c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:5
+[    1315ms] [LOG] [OT] getCookie :: ot_cid -> null @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1315ms] [LOG] [OT] readOtCid :: none @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:5
+[    1315ms] [LOG] [OT] setCookie :: ot_cid -> id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&seen=0 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:6
+[    1315ms] [LOG] [OT] writeOtCid :: persisted {before: Object, after: id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&seen=0} @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:7
+[    1315ms] [LOG] [OT] OptanonWrapper :: ensureOtCidFirstAnonymousIfNeeded {created: true} @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:21
+[    1316ms] [LOG] [OT] getActiveGroupsRaw :: ,C0001,C0002,C0003,C0004,C0005, @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:1
+[    1316ms] [LOG] [OT] fullCatalog (domainData) :: [C0001, C0002, C0003, C0004, C0005] @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:2
+[    1316ms] [LOG] [OT] activeGroupsToKV :: fullKV C0001:1,C0002:1,C0003:1,C0004:1,C0005:1 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:3
+[    1316ms] [LOG] [OT] sanitizeKVForActiveCatalog :: C0001:1,C0002:1,C0003:1,C0004:1,C0005:1 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:4
+[    1316ms] [LOG] [OT] currentKVFromActive :: C0001:1,C0002:1,C0003:1,C0004:1,C0005:1 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:7
+[    1316ms] [LOG] [OT] kvToDigits :: 1,2,3,4,5 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:3
+[    1316ms] [LOG] [OT] getCookie :: ot_cid -> id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&seen=0 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1316ms] [LOG] [OT] readOtCid :: value {id: c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05, consent: null, seen: false, raw: id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&seen=0} @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:5
+[    1316ms] [LOG] [OT] getCookie :: ot_cid -> id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&seen=0 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1316ms] [LOG] [OT] readOtCid :: value {id: c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05, consent: null, seen: false, raw: id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&seen=0} @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:5
+[    1316ms] [LOG] [OT] getCookie :: ot_cid -> id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&seen=0 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1316ms] [LOG] [OT] readOtCid :: value {id: c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05, consent: null, seen: false, raw: id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&seen=0} @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:5
+[    1316ms] [LOG] [OT] setCookie :: ot_cid -> id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&consent=1%2C2%2C3%2C4%2C5&seen=0 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:6
+[    1317ms] [LOG] [OT] writeOtCid :: persisted {before: Object, after: id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&consent=1%2C2%2C3%2C4%2C5&seen=0} @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:7
+[    1317ms] [LOG] [OT] OptanonWrapper :: initial snapshot stored 1,2,3,4,5 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:21
+[    1317ms] [LOG] [OT] readToken :: none @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1317ms] [LOG] [OT] hasAtCookie :: false @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1317ms] [LOG] [OT] hasAtCookie :: false @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1317ms] [LOG] [OT] getCookie :: ot_cid -> id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&consent=1%2C2%2C3%2C4%2C5&seen=0 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:0
+[    1317ms] [LOG] [OT] readOtCid :: value {id: c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05, consent: 1,2,3,4,5, seen: false, raw: id=c794ceb3-3aa5-4ebb-a1b7-1a5fb35c2f05&consent=1%2C2%2C3%2C4%2C5&seen=0} @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:5
+[    1317ms] [LOG] [OT] getActiveGroupsRaw :: ,C0001,C0002,C0003,C0004,C0005, @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:1
+[    1317ms] [LOG] [OT] activeGroupsToKV :: fullKV C0001:1,C0002:1,C0003:1,C0004:1,C0005:1 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:3
+[    1317ms] [LOG] [OT] sanitizeKVForActiveCatalog :: C0001:1,C0002:1,C0003:1,C0004:1,C0005:1 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:4
+[    1317ms] [LOG] [OT] currentKVFromActive :: C0001:1,C0002:1,C0003:1,C0004:1,C0005:1 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:7
+[    1317ms] [LOG] [OT] kvToDigits :: 1,2,3,4,5 @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:3
+[    1317ms] [LOG] [OT] shouldUpdateConsentNow :: {atOnly: false, anon: true, seen: false, consentSnap: 1,2,3,4,5, pageDigits: 1,2,3,4,5} @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:8
+[    1317ms] [LOG] [OT] UpdateConsent :: SKIP (guard denied) @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:9
+[    1317ms] [LOG] [OT] attachUi :: bound @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:11
+[    1319ms] [LOG] [OT] seoFix :: applied @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:14
+[    1319ms] [LOG] [OT] analyticsId set -> OT-BTN-CLK-CS JSHandle@node @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:13
+[    1319ms] [LOG] [OT] analyticsId set -> OT-BTN-CLK-RA JSHandle@node @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:13
+[    1319ms] [LOG] [OT] analyticsId set -> OT-BTN-CLK-AA JSHandle@node @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:13
+[    1319ms] [LOG] [OT] analyticsId set -> OT-BTN-CLK-MCMC JSHandle@node @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:13
+[    1320ms] [LOG] [OT] analyticsId set -> OT-BTN-CLK-MRA JSHandle@node @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:13
+[    1320ms] [LOG] [OT] analyticsId set -> OT-BTN-CLK-MCMC JSHandle@node @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:13
+[    1320ms] [LOG] [OT] analytics :: applied @ https://cdn.aarp.net/etc.clientlibs/staying-sharp/clientlibs/js/onetrust.rev202606011508.min.js:13
+[    2123ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://usermatch.krxd.net/um/v2?partner=adobe&id=20494405588122501841777731155746831220:0
+[    2593ms] [LOG] PRES: direct server from local storage: undefined @ https://www.glancecdn.net/cobrowse/js/GlancePresenceVisitor_6.56.0M.js:10
+[    2593ms] [LOG] PRES: presence @ https://www.glancecdn.net/cobrowse/js/GlancePresenceVisitor_6.56.0M.js:10
+[    2593ms] [LOG] PRES_NOVISITORID  @ https://www.glancecdn.net/cobrowse/js/GlancePresenceVisitor_6.56.0M.js:10
+[    2928ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://ad.doubleclick.net/ccm/s/collect?auid=1027538931.1780532171&gtm=45fe6621v9181660204za200zd9181660204xec:0
+[    2944ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://cdn.aarp.net/etc/cloudsettings/default/contexthub.kernel.rev2026.min.js:548
+[    3205ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://mpp.vindicosuite.com/conv/v=5;m=1;t=26002;ts=%3Ctimestamp_here%3E:0
+[    3508ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0

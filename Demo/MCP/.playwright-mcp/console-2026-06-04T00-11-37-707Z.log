@@ -1,0 +1,3 @@
+[     339ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api.sail-personalize.com/v1/personalize/simple?pageviews=1&isMobile=0:0
+[     340ms] [ERROR] Personalize call failed. SyntaxError: Unexpected token 'C', "Credential"... is not valid JSON @ https://ak.sail-horizon.com/spm/spm.v1.min.js:0
+[     432ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.cdc.gov/healthyweight/assessing/bmi/index.html:0

@@ -1,0 +1,21 @@
+[     844ms] [LOG] Performance: Web Vital {name: Next.js-hydration, value: 36.79999999701977, id: 1780531684213-8555808049704, label: custom, startTime: 740.2000000029802} @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[     855ms] [INFO] [consent-provider] mount {host: www.mayoclinic.org, transcend: object, airgap: object, transcendHasReady: true, airgapHasReady: true} @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[     856ms] [INFO] [consent-provider] APIs already resolved, committing immediately @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[     859ms] [LOG] Performance: Web Vital {name: FCP, value: 516, id: v3-1780531684229-5020217162406, label: web-vital, startTime: 516} @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[     928ms] [ERROR] TypeError: Cannot read properties of undefined (reading 'searchThresholdInstruction')
+    at t.componentWillLoad (https://www.mayoclinic.org/_next/static/chunks/1508.30cb27dcf6ff94a8.js:1:90906)
+    at eM (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:954130)
+    at ek (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:953019)
+    at Array.<anonymous> (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:952554)
+    at tt (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:961267)
+    at tr (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:961335) undefined @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[     930ms] [ERROR] TypeError: Cannot read properties of undefined (reading 'searchThresholdInstruction')
+    at t.componentWillLoad (https://www.mayoclinic.org/_next/static/chunks/1508.30cb27dcf6ff94a8.js:1:90906)
+    at eM (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:954130)
+    at ek (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:953019)
+    at Array.<anonymous> (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:952554)
+    at tt (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:961267)
+    at tr (https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:1:961335) undefined @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[    1043ms] [INFO] [LaunchDarkly] LaunchDarkly client initialized @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:17
+[    1044ms] [INFO] [LaunchDarkly] Opening stream connection to https://clientstream.launchdarkly.com/eval/65801b740c1ee60f44aadf37/eyJraW5kIjoidXNlciIsImtleSI6ImFub24tdXNlciJ9 @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:17
+[    1265ms] [LOG] Performance: Web Vital {name: TTFB, value: 315.80000000447035, id: v3-1780531684229-2802222345807, label: web-vital, startTime: 0} @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0

@@ -1,0 +1,2841 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - banner [ref=e7]:
+        - button "Open Navigation Menu" [ref=e10] [cursor=pointer]:
+          - img [ref=e11]
+        - heading "Forbes Logo" [level=1] [ref=e14]:
+          - link "Forbes Logo" [ref=e15] [cursor=pointer]:
+            - /url: https://www.forbes.com
+            - img [ref=e16]
+        - generic [ref=e19]:
+          - 'link "Subscribe: Less than $2/wk" [ref=e20] [cursor=pointer]':
+            - /url: https://account.forbes.com/subscribe?eventSource=header&redirect=https://www.forbes.com/404-home/
+          - generic [ref=e21]:
+            - button "5+" [ref=e22] [cursor=pointer]:
+              - generic [ref=e23]:
+                - img [ref=e24]
+                - generic [ref=e27]: 5+
+              - img [ref=e29]
+            - generic [ref=e31]:
+              - generic [ref=e32]:
+                - img [ref=e34]
+                - button "Close Notifications Panel" [ref=e36] [cursor=pointer]:
+                  - img [ref=e37]
+              - generic [ref=e41]:
+                - button "My Account" [ref=e42] [cursor=pointer]
+                - button "Notifications" [ref=e43] [cursor=pointer]
+                - button [ref=e44] [cursor=pointer]:
+                  - img [ref=e45]
+              - generic [ref=e47]:
+                - generic [ref=e48]:
+                  - generic [ref=e53]:
+                    - generic [ref=e56]: DAILY COVER STORY
+                    - paragraph [ref=e57]:
+                      - link "Caryn Seidman Becker Bought Clear Out Of Bankruptcy. Now She’s A Billionaire." [ref=e58] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/katharineschwab/2026/06/03/caryn-seidman-becker-bought-clear-out-of-bankruptcy-now-shes-a-billionaire/?ctpv=notifications-dailycoverstory
+                    - time [ref=e61]: 14h ago
+                  - generic [ref=e66]:
+                    - generic [ref=e69]: BREAKING
+                    - paragraph [ref=e70]:
+                      - link "Larry Ellison Becomes Second Richest In The World—Surpasses Bezos, Brin And Page In 2 Days" [ref=e71] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/aliciapark/2026/06/02/larry-ellison-becomes-second-richest-in-the-world-surpasses-bezos-brin-and-page-in-2-days/?ctpv=notifications-breakingnews
+                    - time [ref=e74]: 1d ago
+                  - generic [ref=e79]:
+                    - generic [ref=e82]: FORBES DAILY
+                    - paragraph [ref=e83]:
+                      - link "Anthropic Files IPO Paperwork, Heating Up The IPO Race" [ref=e84] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/daniellechemtob/2026/06/02/forbes-daily-ipo-race-heats-up-as-anthropic-files-initial-paperwork/?ctpv=notifications-forbesdaily
+                    - time [ref=e87]: 2d ago
+                  - generic [ref=e92]:
+                    - generic [ref=e95]: DAILY COVER STORY
+                    - paragraph [ref=e96]:
+                      - link "Iconoclast 50 2026" [ref=e97] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/maneetahuja/2026/06/02/iconoclast-50-2026/?ctpv=notifications-dailycoverstory
+                    - time [ref=e100]: 2d ago
+                  - generic [ref=e105]:
+                    - generic [ref=e108]: BREAKING
+                    - paragraph [ref=e109]:
+                      - link "Larry Ellison Becomes Third-Richest Man As Oracle Shares Hit Year’s High—Passing Bezos And Brin" [ref=e110] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/aliciapark/2026/06/01/larry-ellison-becomes-third-richest-man-as-oracle-shares-hit-years-high-passing-bezos-and-brin/?ctpv=notifications-breakingnews
+                    - time [ref=e113]: 2d ago
+                  - generic [ref=e118]:
+                    - generic [ref=e121]: FORBES DAILY
+                    - paragraph [ref=e122]:
+                      - link "What you tell AI can be used against you in court" [ref=e123] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/daniellechemtob/2026/06/01/forbes-daily-what-you-tell-ai-can-be-used-against-you-in-court/?ctpv=notifications-forbesdaily
+                    - time [ref=e126]: 3d ago
+                  - generic [ref=e131]:
+                    - generic [ref=e134]: FORBES MOBILE APP
+                    - paragraph [ref=e135]:
+                      - link "Download Forbes on your mobile device today!" [ref=e136] [cursor=pointer]:
+                        - /url: http://www.forbes.com/forbes-app?ctpv=notifications-forbesmobileapp
+                    - time [ref=e139]: 3d ago
+                  - generic [ref=e144]:
+                    - generic [ref=e147]: DAILY COVER STORY
+                    - paragraph [ref=e148]:
+                      - link "How The Iran War Oil Shock Is Helping Launch A Market For Electric Tugboats" [ref=e149] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/alanohnsman/2026/06/01/how-the-iran-war-oil-shock-is-helping-launch-a-market-for-electric-tugboats/?ctpv=notifications-dailycoverstory
+                    - time [ref=e152]: 3d ago
+                  - generic [ref=e157]:
+                    - generic [ref=e160]: BREAKING
+                    - paragraph [ref=e161]:
+                      - link "Graham Platner And His Wife Dismiss Reports Of His Alleged Sexting As ‘Gossip’" [ref=e162] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/tylerroush/2026/06/01/graham-platner-and-his-wife-dismiss-reports-of-his-alleged-sexting-as-gossip/?ctpv=notifications-breakingnews
+                    - time [ref=e165]: 3d ago
+                  - generic [ref=e170]:
+                    - generic [ref=e173]: DAILY COVER STORY
+                    - paragraph [ref=e174]:
+                      - link "The Rise Of The Blue-Chip Tortilla Chip" [ref=e175] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/chloesorvino/2026/05/29/masa-ancient-crunch-rise-of-the-blue-chip-tortilla-chip/?ctpv=notifications-dailycoverstory
+                    - time [ref=e178]: 4d ago
+                  - generic [ref=e183]:
+                    - generic [ref=e186]: BREAKING
+                    - paragraph [ref=e187]:
+                      - link "Trump Blasts Judge Who Ruled His Name Should Be Removed From Kennedy Center" [ref=e188] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/antoniopequenoiv/2026/05/30/trump-blasts-wife-of-judge-who-ruled-his-name-must-be-removed-from-kennedy-center/?ctpv=notifications-breakingnews
+                    - time [ref=e191]: 4d ago
+                - generic [ref=e192]:
+                  - generic [ref=e193]:
+                    - heading "Get Custom Alerts With Member Perks" [level=3] [ref=e194]
+                    - button "Sign In or Create a Free Account" [ref=e195] [cursor=pointer]
+                  - generic [ref=e196]:
+                    - img [ref=e198]
+                    - paragraph [ref=e215]: Powered by Forbes AI
+      - generic [ref=e216]:
+        - generic [ref=e218]:
+          - list [ref=e221]:
+            - listitem [ref=e222]:
+              - link "Billionaires" [ref=e223] [cursor=pointer]:
+                - /url: https://www.forbes.com/worlds-billionaires/
+            - listitem [ref=e224]:
+              - link "Money" [ref=e225] [cursor=pointer]:
+                - /url: https://www.forbes.com/money/
+            - listitem [ref=e226]:
+              - link "Innovation" [ref=e227] [cursor=pointer]:
+                - /url: https://www.forbes.com/innovation/
+            - listitem [ref=e228]:
+              - link "Lifestyle" [ref=e229] [cursor=pointer]:
+                - /url: https://www.forbes.com/lifestyle/
+            - listitem [ref=e230]:
+              - link "Business" [ref=e231] [cursor=pointer]:
+                - /url: https://www.forbes.com/business
+            - listitem [ref=e232]:
+              - link "Leadership" [ref=e233] [cursor=pointer]:
+                - /url: https://www.forbes.com/leadership/
+          - list [ref=e236]:
+            - listitem [ref=e237]:
+              - button [ref=e238] [cursor=pointer]
+            - listitem [ref=e239]:
+              - link "Newsletters" [ref=e240] [cursor=pointer]:
+                - /url: https://account.forbes.com/newsletters/
+            - listitem [ref=e241]:
+              - link "Games" [ref=e242] [cursor=pointer]:
+                - /url: https://www.forbes.com/games/
+            - listitem [ref=e243]:
+              - link "Vetted" [ref=e244] [cursor=pointer]:
+                - /url: https://www.forbes.com/vetted/
+            - listitem [ref=e245]:
+              - link "Advisor" [ref=e246] [cursor=pointer]:
+                - /url: https://www.forbes.com/advisor/
+            - listitem [ref=e247]:
+              - link "Lists" [ref=e248] [cursor=pointer]:
+                - /url: https://www.forbes.com/lists/list-directory/
+        - generic [ref=e249]:
+          - generic [ref=e250]:
+            - heading "We can't find the page that you are looking for..." [level=1] [ref=e251]
+            - paragraph [ref=e252]: The URL may be incorrect or the page might have been moved.
+          - generic [ref=e253]:
+            - textbox "Search Forbes for news, articles & more..." [ref=e254]
+            - button [disabled] [ref=e255] [cursor=pointer]:
+              - img [ref=e256]
+          - generic [ref=e259]:
+            - generic [ref=e262]:
+              - button "What is DeepSeek?" [ref=e265] [cursor=pointer]
+              - button "Tell me about Taylor Swift" [ref=e268] [cursor=pointer]
+              - button "What is Jeff Bezos net worth?" [ref=e271] [cursor=pointer]
+              - button "AI startups to watch" [ref=e274] [cursor=pointer]
+              - button "How do I get onto Forbes 30 Under 30?" [ref=e277] [cursor=pointer]
+              - button "Tell me a quick fact about billionaires" [ref=e280] [cursor=pointer]
+            - button "Previous search prompt" [ref=e281] [cursor=pointer]:
+              - img [ref=e282]
+          - button [ref=e284] [cursor=pointer]:
+            - img [ref=e285]
+    - generic [ref=e288]:
+      - generic [ref=e297]: Advertisement
+      - generic [ref=e304]:
+        - generic [ref=e305]:
+          - img [ref=e306]
+          - text: Trending
+        - generic [ref=e309]:
+          - generic [ref=e311]:
+            - link "Republicans Say Trump’s $1.8B Fund Is ‘Off The Table’" [ref=e314] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/alisondurkee/2026/06/02/trumps-18-billion-anti-weaponization-fund-is-dead-blanche-says/
+            - link "AI Beats Law Professors 75% Of The Time" [ref=e317] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/aliciapark/2026/06/02/stanford-study-finds-ai-beats-law-professors-75-of-the-time/
+            - link "Trump’s 10 Worst Stock Trades Of 2026" [ref=e320] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/kylemullins/2026/06/02/here-are-donald-trumps-10-worst-stock-trades-of-2026/
+            - link "Trump Signs AI Executive Order" [ref=e323] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/tylerroush/2026/06/02/trump-signs-highly-anticipated-ai-executive-order-heres-what-it-does/
+            - link "Real-Time Billionaires List" [ref=e326] [cursor=pointer]:
+              - /url: https://www.forbes.com/real-time-billionaires/
+          - generic [ref=e327]:
+            - link "Republicans Say Trump’s $1.8B Fund Is ‘Off The Table’" [ref=e330] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/alisondurkee/2026/06/02/trumps-18-billion-anti-weaponization-fund-is-dead-blanche-says/
+            - link "AI Beats Law Professors 75% Of The Time" [ref=e333] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/aliciapark/2026/06/02/stanford-study-finds-ai-beats-law-professors-75-of-the-time/
+            - link "Trump’s 10 Worst Stock Trades Of 2026" [ref=e336] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/kylemullins/2026/06/02/here-are-donald-trumps-10-worst-stock-trades-of-2026/
+            - link "Trump Signs AI Executive Order" [ref=e339] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/tylerroush/2026/06/02/trump-signs-highly-anticipated-ai-executive-order-heres-what-it-does/
+            - link "Real-Time Billionaires List" [ref=e342] [cursor=pointer]:
+              - /url: https://www.forbes.com/real-time-billionaires/
+      - button "U.S. Edition" [ref=e347]:
+        - button "U.S. Edition" [ref=e348] [cursor=pointer]:
+          - generic [ref=e349]: U.S. Edition
+          - img [ref=e350]
+      - generic [ref=e353]:
+        - generic [ref=e355]:
+          - generic [ref=e358]:
+            - generic [ref=e360]: The Daily Brief
+            - generic [ref=e361]:
+              - generic [ref=e362]:
+                - text: Tune in to learn about
+                - link "Customs Officer Plans" [ref=e363] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/suzannerowankelleher/2026/06/02/dhs-pull-customs-officers-airports-blue-cities/
+                - text: ","
+                - link "Presidential Immunity" [ref=e364] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/alisondurkee/2026/06/02/trumps-18-billion-fund-paused-but-he-still-likely-has-legal-immunity/
+                - text: and
+                - link "Small Business Struggles" [ref=e365] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/johnschroyer/2026/06/02/as-corporate-profits-surge-americas-small-businesses-get-left-behind/
+                - text: .
+              - generic [ref=e366]:
+                - text: Sourced from articles by
+                - generic [ref=e367]:
+                  - button "Show Daily Brief Authors" [ref=e368] [cursor=pointer]:
+                    - img "Suzanne Rowan Kelleher" [ref=e369]
+                  - button "Show Daily Brief Authors" [ref=e371] [cursor=pointer]:
+                    - img "Alison Durkee" [ref=e372]
+                  - button "Show Daily Brief Authors" [ref=e374] [cursor=pointer]:
+                    - img "John Schroyer" [ref=e375]
+              - generic [ref=e379]:
+                - button [disabled]:
+                  - img
+                - generic [ref=e382]: "--:-- / --:--"
+              - generic [ref=e383]:
+                - text: The Brief is generated by AI with editorial review.
+                - link "Learn more" [ref=e384] [cursor=pointer]:
+                  - /url: https://www.forbes.com/sites/forbesdigitalgroup/article/forbes-ai-audio-learn-more/
+                - text: .
+          - generic [ref=e386]:
+            - generic [ref=e387]:
+              - button "Popular" [ref=e388] [cursor=pointer]
+              - button "Breaking News" [ref=e389] [cursor=pointer]
+            - generic [ref=e391]:
+              - generic [ref=e392]:
+                - generic [ref=e394]: "1."
+                - generic [ref=e395]:
+                  - link "DHS Won’t Pull Customs Officers From Newark Airport—But Keeps Plan For Other Blue Cities" [ref=e397] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/suzannerowankelleher/2026/06/02/dhs-pull-customs-officers-airports-blue-cities/
+                    - generic [ref=e398]: DHS Won’t Pull Customs Officers From Newark Airport—But Keeps Plan For Other Blue Cities
+                  - button "save article" [ref=e399] [cursor=pointer]:
+                    - img [ref=e400]
+              - generic [ref=e402]:
+                - generic [ref=e404]: "2."
+                - generic [ref=e405]:
+                  - link "‘Severe’ Northern Lights Alert For 23 States On Thursday And Friday" [ref=e407] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/jamiecartereurope/2026/06/03/severe-northern-lights-alert-for-23-states-on-thursday-and-friday/
+                    - generic [ref=e408]: ‘Severe’ Northern Lights Alert For 23 States On Thursday And Friday
+                  - button "save article" [ref=e409] [cursor=pointer]:
+                    - img [ref=e410]
+              - generic [ref=e412]:
+                - generic [ref=e414]: "3."
+                - generic [ref=e415]:
+                  - link "5 Sweeping Changes To Student Loans Go Into Effect In Just 30 Days" [ref=e417] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/adamminsky/2026/06/02/5-massive-changes-to-student-loans-go-into-effect-in-just-30-days/
+                    - generic [ref=e418]: 5 Sweeping Changes To Student Loans Go Into Effect In Just 30 Days
+                  - button "save article" [ref=e419] [cursor=pointer]:
+                    - img [ref=e420]
+              - generic [ref=e422]:
+                - generic [ref=e424]: "4."
+                - generic [ref=e425]:
+                  - link "New Rule To Cut Off Student Loan Forgiveness For Certain Groups Gets Key Court Hearing" [ref=e427] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/adamminsky/2026/06/03/new-rule-to-cut-off-student-loan-forgiveness-for-certain-groups-gets-key-court-hearing/
+                    - generic [ref=e428]: New Rule To Cut Off Student Loan Forgiveness For Certain Groups Gets Key Court Hearing
+                  - button "save article" [ref=e429] [cursor=pointer]:
+                    - img [ref=e430]
+              - generic [ref=e432]:
+                - generic [ref=e434]: "5."
+                - generic [ref=e435]:
+                  - link "Tech CEO With $35 Million California Mansion Charged With Secretly Aiding Iran’s Nuclear Program" [ref=e437] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/antoniopequenoiv/2026/06/03/tech-ceo-with-35-million-california-mansion-charged-with-secretly-aiding-irans-nuclear-program/
+                    - generic [ref=e438]: Tech CEO With $35 Million California Mansion Charged With Secretly Aiding Iran’s Nuclear Program
+                  - button "save article" [ref=e439] [cursor=pointer]:
+                    - img [ref=e440]
+              - generic [ref=e442]:
+                - generic [ref=e444]: "6."
+                - generic [ref=e445]:
+                  - link "The No. 1 Habit All Highly Intelligent People Have, By A Psychologist" [ref=e447] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/traversmark/2026/06/03/the-no-1-habit-all-highly-intelligent-people-have-by-a-psychologist/
+                    - generic [ref=e448]: The No. 1 Habit All Highly Intelligent People Have, By A Psychologist
+                  - button "save article" [ref=e449] [cursor=pointer]:
+                    - img [ref=e450]
+        - generic [ref=e453]:
+          - generic [ref=e455]:
+            - generic [ref=e460]:
+              - link "America's Richest Self-Made Women" [ref=e461] [cursor=pointer]:
+                - /url: https://www.forbes.com/lists/self-made-women/
+                - img "America's Richest Self-Made Women" [ref=e462]
+              - generic [ref=e463]:
+                - link "Daily Cover Story" [ref=e465] [cursor=pointer]:
+                  - /url: https://www.forbes.com/lists/self-made-women/
+                - generic [ref=e466]:
+                  - heading "America's Richest Self-Made Women" [level=3] [ref=e467]:
+                    - link "America's Richest Self-Made Women" [ref=e468] [cursor=pointer]:
+                      - /url: https://www.forbes.com/lists/self-made-women/
+                  - link "Rocket ships. AI chips. Chinese food. Clothing. Construction. Chatbots. America’s self-made women billionaires have found dozens of ways to prosper." [ref=e469] [cursor=pointer]:
+                    - /url: https://www.forbes.com/lists/self-made-women/
+                    - paragraph [ref=e470]: Rocket ships. AI chips. Chinese food. Clothing. Construction. Chatbots. America’s self-made women billionaires have found dozens of ways to prosper.
+                  - generic [ref=e471]:
+                    - generic [ref=e472]:
+                      - paragraph [ref=e473]:
+                        - text: By
+                        - link "Andrea Murphy" [ref=e474] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/andreamurphy/
+                        - text: ","
+                      - paragraph [ref=e475]: Forbes Staff
+                    - generic [ref=e476]:
+                      - paragraph [ref=e477]:
+                        - text: and
+                        - link "Grace Chung" [ref=e478] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/gracechung/
+                        - text: ","
+                      - paragraph [ref=e479]: Forbes Staff
+            - generic [ref=e481]:
+              - generic [ref=e484]:
+                - link "Makeup Mogul Anastasia Soare Came To America With ‘Not Even A Coin’" [ref=e485] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/martinadilicosa/2026/06/03/makeup-mogul-anastasia-soare-came-to-america-with-not-even-a-coin/
+                  - img "Makeup Mogul Anastasia Soare Came To America With ‘Not Even A Coin’" [ref=e486]
+                - generic [ref=e487]:
+                  - link "Money" [ref=e489] [cursor=pointer]:
+                    - /url: /money/
+                  - generic [ref=e490]:
+                    - heading "Makeup Mogul Anastasia Soare Came To America With ‘Not Even A Coin’" [level=3] [ref=e491]:
+                      - link "Makeup Mogul Anastasia Soare Came To America With ‘Not Even A Coin’" [ref=e492] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/martinadilicosa/2026/06/03/makeup-mogul-anastasia-soare-came-to-america-with-not-even-a-coin/
+                    - generic [ref=e494]:
+                      - paragraph [ref=e495]:
+                        - text: By
+                        - link "Martina Di Licosa" [ref=e496] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/martinadilicosa/
+                        - text: ","
+                      - paragraph [ref=e497]: Reporter
+              - generic [ref=e500]:
+                - link "Americans Opposing AI Will Become America’s ‘Biggest Political Crisis,’ Top Investor Says" [ref=e501] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/aliciapark/2026/06/03/americans-opposing-ai-will-become-americas-biggest-political-crisis-top-investor-says/
+                  - img "Americans Opposing AI Will Become America’s ‘Biggest Political Crisis,’ Top Investor Says" [ref=e502]
+                - generic [ref=e503]:
+                  - link "Artificial Intelligence" [ref=e505] [cursor=pointer]:
+                    - /url: /business/
+                  - generic [ref=e506]:
+                    - heading "Americans Opposing AI Will Become America’s ‘Biggest Political Crisis,’ Top Investor Says" [level=3] [ref=e507]:
+                      - link "Americans Opposing AI Will Become America’s ‘Biggest Political Crisis,’ Top Investor Says" [ref=e508] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/aliciapark/2026/06/03/americans-opposing-ai-will-become-americas-biggest-political-crisis-top-investor-says/
+                    - generic [ref=e510]:
+                      - paragraph [ref=e511]:
+                        - text: By
+                        - link "Alicia Park" [ref=e512] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/aliciapark/
+                        - text: ","
+                      - paragraph [ref=e513]: Reporter
+          - generic [ref=e515]:
+            - generic [ref=e518]:
+              - link "AI Sticker Shock Could Slow Down Anthropic’s Growth" [ref=e519] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/the-prompt/2026/06/02/ai-sticker-shock-could-slow-down-anthropics-growth/
+                - img "AI Sticker Shock Could Slow Down Anthropic’s Growth" [ref=e520]
+              - generic [ref=e521]:
+                - link "Artificial Intelligence" [ref=e523] [cursor=pointer]:
+                  - /url: /newsletters-old/
+                - generic [ref=e524]:
+                  - heading "AI Sticker Shock Could Slow Down Anthropic’s Growth" [level=3] [ref=e525]:
+                    - link "AI Sticker Shock Could Slow Down Anthropic’s Growth" [ref=e526] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/the-prompt/2026/06/02/ai-sticker-shock-could-slow-down-anthropics-growth/
+                  - generic [ref=e528]:
+                    - paragraph [ref=e529]:
+                      - text: By
+                      - link "Rashi Shrivastava" [ref=e530] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/rashishrivastava/
+                      - text: ","
+                    - paragraph [ref=e531]: Writer
+            - generic [ref=e534]:
+              - link "Hunter Biden Is Suddenly A Social Media Star—And He's Clapping Back At Critics" [ref=e535] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/maryroeloffs/2026/06/03/hunter-biden-is-suddenly-a-social-media-star-and-hes-clapping-back-at-critics/
+                - img "Hunter Biden Is Suddenly A Social Media Star—And He's Clapping Back At Critics" [ref=e536]
+              - generic [ref=e537]:
+                - link "Politics" [ref=e539] [cursor=pointer]:
+                  - /url: /business/
+                - generic [ref=e540]:
+                  - heading "Hunter Biden Is Suddenly A Social Media Star—And He's Clapping Back At Critics" [level=3] [ref=e541]:
+                    - link "Hunter Biden Is Suddenly A Social Media Star—And He's Clapping Back At Critics" [ref=e542] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/maryroeloffs/2026/06/03/hunter-biden-is-suddenly-a-social-media-star-and-hes-clapping-back-at-critics/
+                  - generic [ref=e544]:
+                    - paragraph [ref=e545]:
+                      - text: By
+                      - link "Mary Whitfill Roeloffs" [ref=e546] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/maryroeloffs/
+                      - text: ","
+                    - paragraph [ref=e547]: Forbes Staff
+            - generic [ref=e550]:
+              - link "Meet The Scrappy But Inconspicuous Fintech Innovators Powering Porn" [ref=e551] [cursor=pointer]:
+                - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsstu3fwBF_53erolubHBTt_odHkjhSv2C5bothZlLALay47t4SDtzpLPtEBIix4QFp1e2-TXHrvdYpoTATHY4Y9NiYF4e7jbg0ADNd6_MGwHH0lOo3Np2-GcrRA8cMIwcQUmw5mWl8xxpZ68b-Iol3hHWC5qyJCAwtSVjN1nuyP8RIMTyd4e9qMPxgL4gB_Ged90qMwcxqjJ22ddS2sR9phGylXT_vErMiS_sLdYZIrX3CbBBzNt_MnQq-p8F8qERgjCZXPWuhCcVETOEqh7dYDVgs0AAjHp-sZ8naasS7I2Kqsgvh7e9HpNsH8Y-g9-f8e_9w3eJGPYrTxBlI8Vz-Wytlo9ZLk7E114YAr4bAbWUxCKyaG_lfyulAEN9CpOQioJzY&sai=AMfl-YSWzOT2BKBPA-pZACZuDUYMaiiN1KDJCr_mT2P5oWhPSJdj-_O-xIsf2X_hYfePrWhjM4jxZv8eOMqC7I0MA12n8Bt5eAUoDjdvViARB0sO-6wkB_XLvmBhydoyQsy2dg3FYqQz4chR9S_x7Fruc-pNkjSGi294LvMTWMVd25jlg_czNqLRZ3Tfr8uzrZFKUHeFRp1wWDULswm9W2saXyl8VSS4sd7N8Sh7u-eNcwc3aTx_XgqUllyZHRmdvPVAgjAqZz_H4R6-xqb4uYoMs34GJzJwK9da_O-UGPSg-wiQSQY-n1PGOaAvjDJZfmZWshWpZPsoma4dgJqcOIXt0Z5eY_Xldn1bD5KTX-I498CibIWs2gg2aI2ijanMAH6TFOde-taXeUkIl5VUqrcGPp329Vf6hThtGFqFvk4672wm21GS&sig=Cg0ArKJSzOarxiBljQyrEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.forbes.com/sites/martinadilicosa/2026/05/28/meet-the-scrappy-but-inconspicuous-fintech-innovators-powering-porn/
+                - img "Meet The Scrappy But Inconspicuous Fintech Innovators Powering Porn" [ref=e552]
+              - generic [ref=e553]:
+                - link "Money" [ref=e555] [cursor=pointer]:
+                  - /url: /money/
+                - heading "Meet The Scrappy But Inconspicuous Fintech Innovators Powering Porn" [level=3] [ref=e557]:
+                  - link "Meet The Scrappy But Inconspicuous Fintech Innovators Powering Porn" [ref=e558] [cursor=pointer]:
+                    - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsstu3fwBF_53erolubHBTt_odHkjhSv2C5bothZlLALay47t4SDtzpLPtEBIix4QFp1e2-TXHrvdYpoTATHY4Y9NiYF4e7jbg0ADNd6_MGwHH0lOo3Np2-GcrRA8cMIwcQUmw5mWl8xxpZ68b-Iol3hHWC5qyJCAwtSVjN1nuyP8RIMTyd4e9qMPxgL4gB_Ged90qMwcxqjJ22ddS2sR9phGylXT_vErMiS_sLdYZIrX3CbBBzNt_MnQq-p8F8qERgjCZXPWuhCcVETOEqh7dYDVgs0AAjHp-sZ8naasS7I2Kqsgvh7e9HpNsH8Y-g9-f8e_9w3eJGPYrTxBlI8Vz-Wytlo9ZLk7E114YAr4bAbWUxCKyaG_lfyulAEN9CpOQioJzY&sai=AMfl-YSWzOT2BKBPA-pZACZuDUYMaiiN1KDJCr_mT2P5oWhPSJdj-_O-xIsf2X_hYfePrWhjM4jxZv8eOMqC7I0MA12n8Bt5eAUoDjdvViARB0sO-6wkB_XLvmBhydoyQsy2dg3FYqQz4chR9S_x7Fruc-pNkjSGi294LvMTWMVd25jlg_czNqLRZ3Tfr8uzrZFKUHeFRp1wWDULswm9W2saXyl8VSS4sd7N8Sh7u-eNcwc3aTx_XgqUllyZHRmdvPVAgjAqZz_H4R6-xqb4uYoMs34GJzJwK9da_O-UGPSg-wiQSQY-n1PGOaAvjDJZfmZWshWpZPsoma4dgJqcOIXt0Z5eY_Xldn1bD5KTX-I498CibIWs2gg2aI2ijanMAH6TFOde-taXeUkIl5VUqrcGPp329Vf6hThtGFqFvk4672wm21GS&sig=Cg0ArKJSzOarxiBljQyrEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.forbes.com/sites/martinadilicosa/2026/05/28/meet-the-scrappy-but-inconspicuous-fintech-innovators-powering-porn/
+      - generic [ref=e562]:
+        - generic [ref=e565]:
+          - generic [ref=e568]:
+            - generic [ref=e571]:
+              - link "SportsMoney" [ref=e573] [cursor=pointer]:
+                - /url: /sportsmoney/
+              - heading "The World’s 10 Highest-Paid Athletes 2026" [level=3] [ref=e574]:
+                - link "The World’s 10 Highest-Paid Athletes 2026" [ref=e575] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/brettknight/2026/05/22/the-worlds-10-highest-paid-athletes-2026/
+              - link "Read The Full Story" [ref=e576] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/brettknight/2026/05/22/the-worlds-10-highest-paid-athletes-2026/
+            - link "The World’s 10 Highest-Paid Athletes 2026" [ref=e578] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/brettknight/2026/05/22/the-worlds-10-highest-paid-athletes-2026/
+              - img "The World’s 10 Highest-Paid Athletes 2026" [ref=e579]
+          - generic [ref=e582]:
+            - generic [ref=e585]:
+              - link "Forbes 250" [ref=e587] [cursor=pointer]:
+                - /url: /science/
+              - heading "Musk, Ellison And Altman Among America’s Greatest Innovators" [level=3] [ref=e588]:
+                - link "Musk, Ellison And Altman Among America’s Greatest Innovators" [ref=e589] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/alexknapp/2026/02/11/forbes-250-americas-greatest-innovators/
+              - link "Read The Full Story" [ref=e590] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/alexknapp/2026/02/11/forbes-250-americas-greatest-innovators/
+            - link "Musk, Ellison And Altman Among America’s Greatest Innovators" [ref=e592] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/alexknapp/2026/02/11/forbes-250-americas-greatest-innovators/
+              - img "Musk, Ellison And Altman Among America’s Greatest Innovators" [ref=e593]
+          - generic [ref=e596]:
+            - generic [ref=e599]:
+              - link "Arizona Commerce Authority BRANDVOICE | Paid Program" [ref=e601] [cursor=pointer]:
+                - /url: https://www.forbes.com/sites/arizona-commerce-authority/
+              - heading "4 Ways Arizona’s Innovation Ecosystem Is Accelerating AI Growth In The U.S." [level=3] [ref=e602]:
+                - link "4 Ways Arizona’s Innovation Ecosystem Is Accelerating AI Growth In The U.S." [ref=e603] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/arizona-commerce-authority/2026/04/16/4-ways-arizonas-innovation-ecosystem-is-accelerating-ai-growth-in-the-us/
+              - link "Read The Full Story" [ref=e604] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/arizona-commerce-authority/2026/04/16/4-ways-arizonas-innovation-ecosystem-is-accelerating-ai-growth-in-the-us/
+            - link "4 Ways Arizona’s Innovation Ecosystem Is Accelerating AI Growth In The U.S." [ref=e606] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/arizona-commerce-authority/2026/04/16/4-ways-arizonas-innovation-ecosystem-is-accelerating-ai-growth-in-the-us/
+              - img "4 Ways Arizona’s Innovation Ecosystem Is Accelerating AI Growth In The U.S." [ref=e607]
+          - generic [ref=e610]:
+            - generic [ref=e613]:
+              - link "Dell Technologies BRANDVOICE | Paid Program" [ref=e615] [cursor=pointer]:
+                - /url: https://www.forbes.com/sites/delltechnologies/
+              - 'heading "From Data To Discovery: How Research-Driven Organizations Are Shaping The Next Decade Of Breakthrough Innovation" [level=3] [ref=e616]':
+                - 'link "From Data To Discovery: How Research-Driven Organizations Are Shaping The Next Decade Of Breakthrough Innovation" [ref=e617] [cursor=pointer]':
+                  - /url: http://www.forbes.com/sites/delltechnologies/2026/04/29/from-data-to-discovery-how-research-driven-organizations-are-shaping-the-next-decade-of-breakthrough-innovation/
+              - link "Read The Full Story" [ref=e618] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/delltechnologies/2026/04/29/from-data-to-discovery-how-research-driven-organizations-are-shaping-the-next-decade-of-breakthrough-innovation/
+            - 'link "From Data To Discovery: How Research-Driven Organizations Are Shaping The Next Decade Of Breakthrough Innovation" [ref=e620] [cursor=pointer]':
+              - /url: http://www.forbes.com/sites/delltechnologies/2026/04/29/from-data-to-discovery-how-research-driven-organizations-are-shaping-the-next-decade-of-breakthrough-innovation/
+              - 'img "From Data To Discovery: How Research-Driven Organizations Are Shaping The Next Decade Of Breakthrough Innovation" [ref=e621]'
+          - generic [ref=e624]:
+            - generic [ref=e627]:
+              - link "Midas Seed List" [ref=e629] [cursor=pointer]:
+                - /url: https://www.forbes.com/lists/
+              - heading "The Midas Seed List" [level=3] [ref=e630]:
+                - link "The Midas Seed List" [ref=e631] [cursor=pointer]:
+                  - /url: https://www.forbes.com/lists/midas-seed/
+              - link "Read The Full Story" [ref=e632] [cursor=pointer]:
+                - /url: https://www.forbes.com/lists/midas-seed/
+            - link "The Midas Seed List" [ref=e634] [cursor=pointer]:
+              - /url: https://www.forbes.com/lists/midas-seed/
+              - img "The Midas Seed List" [ref=e635]
+          - generic [ref=e638]:
+            - generic [ref=e641]:
+              - link "Investing" [ref=e643] [cursor=pointer]:
+                - /url: /investing/
+              - heading "Forbes Iconoclast 50" [level=3] [ref=e644]:
+                - link "Forbes Iconoclast 50" [ref=e645] [cursor=pointer]:
+                  - /url: https://www.forbes.com/sites/maneetahuja/2026/06/02/iconoclast-50-2026/
+              - link "Read The Full Story" [ref=e646] [cursor=pointer]:
+                - /url: https://www.forbes.com/sites/maneetahuja/2026/06/02/iconoclast-50-2026/
+            - link "Forbes Iconoclast 50" [ref=e648] [cursor=pointer]:
+              - /url: https://www.forbes.com/sites/maneetahuja/2026/06/02/iconoclast-50-2026/
+              - img "Forbes Iconoclast 50" [ref=e649]
+          - generic [ref=e652]:
+            - generic [ref=e655]:
+              - link "Workday BRANDVOICE | Paid Program" [ref=e657] [cursor=pointer]:
+                - /url: https://www.forbes.com/sites/workday/
+              - 'heading "The Hidden Tax On Enterprise AI: 1 In 5 Workers Lose A Full Day Every Week" [level=3] [ref=e658]':
+                - 'link "The Hidden Tax On Enterprise AI: 1 In 5 Workers Lose A Full Day Every Week" [ref=e659] [cursor=pointer]':
+                  - /url: http://www.forbes.com/sites/workday/2026/06/01/the-hidden-tax-on-enterprise-ai-1-in-5-workers-lose-a-full-day-every-week/
+              - link "Read The Full Story" [ref=e660] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/workday/2026/06/01/the-hidden-tax-on-enterprise-ai-1-in-5-workers-lose-a-full-day-every-week/
+            - 'link "The Hidden Tax On Enterprise AI: 1 In 5 Workers Lose A Full Day Every Week" [ref=e662] [cursor=pointer]':
+              - /url: http://www.forbes.com/sites/workday/2026/06/01/the-hidden-tax-on-enterprise-ai-1-in-5-workers-lose-a-full-day-every-week/
+              - 'img "The Hidden Tax On Enterprise AI: 1 In 5 Workers Lose A Full Day Every Week" [ref=e663]'
+          - generic [ref=e666]:
+            - generic [ref=e669]:
+              - link "Forbes 30 Under 30 Europe 2026" [ref=e671] [cursor=pointer]:
+                - /url: https://www.forbes.com/30-under-30/2026/europe/
+              - heading "Meet The Newest Forbes 30 Under 30 Europe" [level=3] [ref=e672]:
+                - link "Meet The Newest Forbes 30 Under 30 Europe" [ref=e673] [cursor=pointer]:
+                  - /url: https://www.forbes.com/30-under-30/2026/europe/
+              - link "Read The Full Story" [ref=e674] [cursor=pointer]:
+                - /url: https://www.forbes.com/30-under-30/2026/europe/
+            - link "Meet The Newest Forbes 30 Under 30 Europe" [ref=e676] [cursor=pointer]:
+              - /url: https://www.forbes.com/30-under-30/2026/europe/
+              - img "Meet The Newest Forbes 30 Under 30 Europe" [ref=e677]
+          - generic [ref=e680]:
+            - generic [ref=e681]: MORE FROM FORBES
+            - generic [ref=e682]:
+              - generic [ref=e685]:
+                - link "SpaceX’s Reported IPO Price Would Make Elon Musk The World’s First Trillionaire" [ref=e686] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/mattdurot/2026/06/03/spacexs-reported-ipo-price-would-make-elon-musk-the-worlds-first-trillionaire/
+                  - img "SpaceX’s Reported IPO Price Would Make Elon Musk The World’s First Trillionaire" [ref=e687]
+                - heading "SpaceX’s Reported IPO Price Would Make Elon Musk The World’s First Trillionaire" [level=3] [ref=e690]:
+                  - link "SpaceX’s Reported IPO Price Would Make Elon Musk The World’s First Trillionaire" [ref=e691] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/mattdurot/2026/06/03/spacexs-reported-ipo-price-would-make-elon-musk-the-worlds-first-trillionaire/
+              - generic [ref=e694]:
+                - link "How Self-Made Are America’s Richest Self-Made Women?" [ref=e695] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/andreamurphy/2026/06/03/how-self-made-are-americas-richest-self-made-women/
+                  - img "How Self-Made Are America’s Richest Self-Made Women?" [ref=e696]
+                - heading "How Self-Made Are America’s Richest Self-Made Women?" [level=3] [ref=e699]:
+                  - link "How Self-Made Are America’s Richest Self-Made Women?" [ref=e700] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/andreamurphy/2026/06/03/how-self-made-are-americas-richest-self-made-women/
+              - generic [ref=e703]:
+                - link "Forbes’ Ranking Of America’s Richest Self-Made Women 2026" [ref=e704] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/gracechung/2026/06/03/forbes-ranking-of-americas-richest-self-made-women-2026/
+                  - img "Forbes’ Ranking Of America’s Richest Self-Made Women 2026" [ref=e705]
+                - heading "Forbes’ Ranking Of America’s Richest Self-Made Women 2026" [level=3] [ref=e708]:
+                  - link "Forbes’ Ranking Of America’s Richest Self-Made Women 2026" [ref=e709] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/gracechung/2026/06/03/forbes-ranking-of-americas-richest-self-made-women-2026/
+              - generic [ref=e712]:
+                - link "Zhipu’s Chairman Amasses $22.4 Billion Fortune As Chinese AI Model Developer Soars Almost 1,000%" [ref=e713] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/ywang/2026/06/02/zhipus-chairman-amasses-224-billion-fortune-as-chinese-ai-model-developer-soars-almost-1000/
+                  - img "Zhipu’s Chairman Amasses $22.4 Billion Fortune As Chinese AI Model Developer Soars Almost 1,000%" [ref=e714]
+                - heading "Zhipu’s Chairman Amasses $22.4 Billion Fortune As Chinese AI Model Developer Soars Almost 1,000%" [level=3] [ref=e717]:
+                  - link "Zhipu’s Chairman Amasses $22.4 Billion Fortune As Chinese AI Model Developer Soars Almost 1,000%" [ref=e718] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/ywang/2026/06/02/zhipus-chairman-amasses-224-billion-fortune-as-chinese-ai-model-developer-soars-almost-1000/
+        - generic [ref=e719]:
+          - button "Previous slide" [disabled]:
+            - img
+          - button "Next slide" [ref=e720] [cursor=pointer]:
+            - img [ref=e721]
+      - generic [ref=e726]: Advertisement
+      - generic [ref=e728]:
+        - generic [ref=e730]:
+          - heading "Billionaires" [level=2] [ref=e732]:
+            - link "Billionaires" [ref=e733] [cursor=pointer]:
+              - /url: https://www.forbes.com/billionaires/
+          - generic [ref=e735]:
+            - generic [ref=e738]:
+              - link "How Larry Ellison, Masayoshi Son, Michael Saylor And Other Billionaires Are Rewriting Their Legacies" [ref=e739] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/martinadilicosa/2026/06/02/how-larry-ellison-masayoshi-son-michael-saylor-and-other-billionaires-are-rewriting-their-legacies/
+                - img "How Larry Ellison, Masayoshi Son, Michael Saylor And Other Billionaires Are Rewriting Their Legacies" [ref=e740]
+              - generic [ref=e741]:
+                - link "Money" [ref=e743] [cursor=pointer]:
+                  - /url: /money/
+                - generic [ref=e744]:
+                  - heading "How Larry Ellison, Masayoshi Son, Michael Saylor And Other Billionaires Are Rewriting Their Legacies" [level=3] [ref=e745]:
+                    - link "How Larry Ellison, Masayoshi Son, Michael Saylor And Other Billionaires Are Rewriting Their Legacies" [ref=e746] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/martinadilicosa/2026/06/02/how-larry-ellison-masayoshi-son-michael-saylor-and-other-billionaires-are-rewriting-their-legacies/
+                  - link "Iconoclast 50 members have an outsized impact on business and society. Most owe it to a smart strategy, unique innovation or novel model, others are having spectacular comebacks." [ref=e747] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/martinadilicosa/2026/06/02/how-larry-ellison-masayoshi-son-michael-saylor-and-other-billionaires-are-rewriting-their-legacies/
+                    - paragraph [ref=e748]: Iconoclast 50 members have an outsized impact on business and society. Most owe it to a smart strategy, unique innovation or novel model, others are having spectacular comebacks.
+                  - generic [ref=e750]:
+                    - paragraph [ref=e751]:
+                      - text: By
+                      - link "Martina Di Licosa" [ref=e752] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/martinadilicosa/
+                      - text: ","
+                    - paragraph [ref=e753]: Reporter
+            - generic [ref=e755]:
+              - generic [ref=e758]:
+                - link "How These Bold Women Are Reimagining Leadership" [ref=e759] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/aliciapark/2026/06/02/how-these-bold-women-are-reimagining-leadership/
+                  - img "How These Bold Women Are Reimagining Leadership" [ref=e760]
+                - generic [ref=e761]:
+                  - link "Business" [ref=e763] [cursor=pointer]:
+                    - /url: /business/
+                  - generic [ref=e764]:
+                    - heading "How These Bold Women Are Reimagining Leadership" [level=3] [ref=e765]:
+                      - link "How These Bold Women Are Reimagining Leadership" [ref=e766] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/aliciapark/2026/06/02/how-these-bold-women-are-reimagining-leadership/
+                    - generic [ref=e768]:
+                      - paragraph [ref=e769]:
+                        - text: By
+                        - link "Alicia Park" [ref=e770] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/aliciapark/
+                        - text: ","
+                      - paragraph [ref=e771]: Reporter
+              - generic [ref=e775]:
+                - link "Billionaires" [ref=e777] [cursor=pointer]:
+                  - /url: /worlds-billionaires/
+                - generic [ref=e778]:
+                  - heading "The Top 10 Richest People In The World | June 2026" [level=3] [ref=e779]:
+                    - link "The Top 10 Richest People In The World | June 2026" [ref=e780] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/forbeswealthteam/article/the-top-ten-richest-people-in-the-world/
+                  - generic [ref=e782]:
+                    - paragraph [ref=e783]:
+                      - text: By
+                      - link "Forbes Wealth Team" [ref=e784] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/forbeswealthteam/
+                      - text: ","
+                    - paragraph [ref=e785]: Forbes Staff
+              - generic [ref=e789]:
+                - link "Billionaires" [ref=e791] [cursor=pointer]:
+                  - /url: /worlds-billionaires/
+                - generic [ref=e792]:
+                  - heading "Here Are Donald Trump’s 10 Best Stock Trades Of 2026" [level=3] [ref=e793]:
+                    - link "Here Are Donald Trump’s 10 Best Stock Trades Of 2026" [ref=e794] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/kylemullins/2026/05/28/here-are-donald-trumps-10-best-stock-trades-of-2026/
+                  - generic [ref=e796]:
+                    - paragraph [ref=e797]:
+                      - text: By
+                      - link "Kyle Khan-Mullins" [ref=e798] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/kylemullins/
+                      - text: ","
+                    - paragraph [ref=e799]: Forbes Staff
+        - generic [ref=e801]:
+          - generic [ref=e802]:
+            - heading "Money & Markets" [level=2] [ref=e803]
+            - generic [ref=e804]: "Last Updated: 6/3/2026 04:00 PM EDT"
+          - generic [ref=e806]:
+            - generic [ref=e810]:
+              - generic [ref=e812]:
+                - generic [ref=e815]:
+                  - img [ref=e817]
+                  - link "Berkshire Hathaway BRK.B" [ref=e819] [cursor=pointer]:
+                    - /url: /companies/berkshire-hathaway/
+                    - heading "Berkshire Hathaway" [level=4] [ref=e820]
+                    - generic [ref=e821]: BRK.B
+                  - generic [ref=e822]:
+                    - heading "$475.37" [level=4] [ref=e823]
+                    - generic [ref=e824]:
+                      - text: "+3.86"
+                      - generic [ref=e825]: (0.82%)
+                - generic [ref=e828]:
+                  - img [ref=e830]
+                  - link "JPMorgan Chase JPM" [ref=e832] [cursor=pointer]:
+                    - /url: /companies/jpmorganchase/
+                    - heading "JPMorgan Chase" [level=4] [ref=e833]
+                    - generic [ref=e834]: JPM
+                  - generic [ref=e835]:
+                    - heading "$300.85" [level=4] [ref=e836]
+                    - generic [ref=e837]:
+                      - text: "-0.11"
+                      - generic [ref=e838]: (-0.04%)
+                - generic [ref=e841]:
+                  - img [ref=e843]
+                  - link "Visa V" [ref=e845] [cursor=pointer]:
+                    - /url: /companies/visa/
+                    - heading "Visa" [level=4] [ref=e846]
+                    - generic [ref=e847]: V
+                  - generic [ref=e848]:
+                    - heading "$312.40" [level=4] [ref=e849]
+                    - generic [ref=e850]:
+                      - text: "-4.92"
+                      - generic [ref=e851]: (-1.55%)
+                - generic [ref=e854]:
+                  - img [ref=e856]
+                  - link "Eli Lilly & Co LLY" [ref=e858] [cursor=pointer]:
+                    - /url: /companies/eli-lilly/
+                    - heading "Eli Lilly & Co" [level=4] [ref=e859]
+                    - generic [ref=e860]: LLY
+                  - generic [ref=e861]:
+                    - heading "$1,078.78" [level=4] [ref=e862]
+                    - generic [ref=e863]:
+                      - text: "+14.63"
+                      - generic [ref=e864]: (1.38%)
+                - generic [ref=e867]:
+                  - img [ref=e869]
+                  - link "Mastercard MA" [ref=e871] [cursor=pointer]:
+                    - /url: /companies/mastercard/
+                    - heading "Mastercard" [level=4] [ref=e872]
+                    - generic [ref=e873]: MA
+                  - generic [ref=e874]:
+                    - heading "$471.55" [level=4] [ref=e875]
+                    - generic [ref=e876]:
+                      - text: "-6.13"
+                      - generic [ref=e877]: (-1.28%)
+                - generic [ref=e880]:
+                  - img [ref=e882]
+                  - link "Exxon Mobil XOM" [ref=e884] [cursor=pointer]:
+                    - /url: /companies/exxon-mobil/
+                    - heading "Exxon Mobil" [level=4] [ref=e885]
+                    - generic [ref=e886]: XOM
+                  - generic [ref=e887]:
+                    - heading "$152.53" [level=4] [ref=e888]
+                    - generic [ref=e889]:
+                      - text: "+2.97"
+                      - generic [ref=e890]: (1.99%)
+                - generic [ref=e893]:
+                  - img [ref=e895]
+                  - link "Costco Wholesale Corp COST" [ref=e897] [cursor=pointer]:
+                    - /url: /companies/costco-wholesale/
+                    - heading "Costco Wholesale Corp" [level=4] [ref=e898]
+                    - generic [ref=e899]: COST
+                  - generic [ref=e900]:
+                    - heading "$961.83" [level=4] [ref=e901]
+                    - generic [ref=e902]:
+                      - text: "+7.56"
+                      - generic [ref=e903]: (0.79%)
+                - generic [ref=e906]:
+                  - img [ref=e908]
+                  - link "Johnson & Johnson JNJ" [ref=e910] [cursor=pointer]:
+                    - /url: /companies/johnson-johnson/
+                    - heading "Johnson & Johnson" [level=4] [ref=e911]
+                    - generic [ref=e912]: JNJ
+                  - generic [ref=e913]:
+                    - heading "$223.24" [level=4] [ref=e914]
+                    - generic [ref=e915]:
+                      - text: "+0.35"
+                      - generic [ref=e916]: (0.16%)
+                - generic [ref=e919]:
+                  - img [ref=e921]
+                  - link "Procter & Gamble PG" [ref=e923] [cursor=pointer]:
+                    - /url: /companies/procter-gamble/
+                    - heading "Procter & Gamble" [level=4] [ref=e924]
+                    - generic [ref=e925]: PG
+                  - generic [ref=e926]:
+                    - heading "$140.19" [level=4] [ref=e927]
+                    - generic [ref=e928]:
+                      - text: "-0.63"
+                      - generic [ref=e929]: (-0.45%)
+                - generic [ref=e932]:
+                  - img [ref=e934]
+                  - link "Home Depot HD" [ref=e936] [cursor=pointer]:
+                    - /url: /companies/the-home-depot/
+                    - heading "Home Depot" [level=4] [ref=e937]
+                    - generic [ref=e938]: HD
+                  - generic [ref=e939]:
+                    - heading "$312.97" [level=4] [ref=e940]
+                    - generic [ref=e941]:
+                      - text: "+1.45"
+                      - generic [ref=e942]: (0.47%)
+                - generic [ref=e945]:
+                  - img [ref=e947]
+                  - link "Bank of America BAC" [ref=e949] [cursor=pointer]:
+                    - /url: /companies/bank-of-america/
+                    - heading "Bank of America" [level=4] [ref=e950]
+                    - generic [ref=e951]: BAC
+                  - generic [ref=e952]:
+                    - heading "$52.40" [level=4] [ref=e953]
+                    - generic [ref=e954]:
+                      - text: "-0.08"
+                      - generic [ref=e955]: (-0.15%)
+                - generic [ref=e958]:
+                  - img [ref=e960]
+                  - link "AbbVie Inc. ABBV" [ref=e962] [cursor=pointer]:
+                    - /url: /companies/abbvie/
+                    - heading "AbbVie Inc." [level=4] [ref=e963]
+                    - generic [ref=e964]: ABBV
+                  - generic [ref=e965]:
+                    - heading "$217.13" [level=4] [ref=e966]
+                    - generic [ref=e967]:
+                      - text: "+1.73"
+                      - generic [ref=e968]: (0.80%)
+                - generic [ref=e971]:
+                  - img [ref=e973]
+                  - link "Palantir Technologies Inc. PLTR" [ref=e975] [cursor=pointer]:
+                    - /url: /companies/palantir-technologies/
+                    - heading "Palantir Technologies Inc." [level=4] [ref=e976]
+                    - generic [ref=e977]: PLTR
+                  - generic [ref=e978]:
+                    - heading "$142.20" [level=4] [ref=e979]
+                    - generic [ref=e980]:
+                      - text: "-9.97"
+                      - generic [ref=e981]: (-6.55%)
+                - generic [ref=e984]:
+                  - img [ref=e986]
+                  - link "Coca-Cola KO" [ref=e988] [cursor=pointer]:
+                    - /url: /companies/coca-cola/
+                    - heading "Coca-Cola" [level=4] [ref=e989]
+                    - generic [ref=e990]: KO
+                  - generic [ref=e991]:
+                    - heading "$78.76" [level=4] [ref=e992]
+                    - generic [ref=e993]:
+                      - text: "+0.35"
+                      - generic [ref=e994]: (0.45%)
+                - generic [ref=e997]:
+                  - img [ref=e999]
+                  - link "Philip Morris International PM" [ref=e1001] [cursor=pointer]:
+                    - /url: /companies/philip-morris-international/
+                    - heading "Philip Morris International" [level=4] [ref=e1002]
+                    - generic [ref=e1003]: PM
+                  - generic [ref=e1004]:
+                    - heading "$175.94" [level=4] [ref=e1005]
+                    - generic [ref=e1006]:
+                      - text: "+2.28"
+                      - generic [ref=e1007]: (1.31%)
+                - generic [ref=e1010]:
+                  - img [ref=e1012]
+                  - link "UnitedHealth Group UNH" [ref=e1014] [cursor=pointer]:
+                    - /url: /companies/unitedhealth-group/
+                    - heading "UnitedHealth Group" [level=4] [ref=e1015]
+                    - generic [ref=e1016]: UNH
+                  - generic [ref=e1017]:
+                    - heading "$377.00" [level=4] [ref=e1018]
+                    - generic [ref=e1019]:
+                      - text: "-0.92"
+                      - generic [ref=e1020]: (-0.24%)
+                - generic [ref=e1023]:
+                  - img [ref=e1025]
+                  - link "IBM IBM" [ref=e1027] [cursor=pointer]:
+                    - /url: /companies/ibm/
+                    - heading "IBM" [level=4] [ref=e1028]
+                    - generic [ref=e1029]: IBM
+                  - generic [ref=e1030]:
+                    - heading "$305.63" [level=4] [ref=e1031]
+                    - generic [ref=e1032]:
+                      - text: "-23.60"
+                      - generic [ref=e1033]: (-7.17%)
+                - generic [ref=e1036]:
+                  - img [ref=e1038]
+                  - link "Cisco Systems, Inc. CSCO" [ref=e1040] [cursor=pointer]:
+                    - /url: /companies/cisco-systems/
+                    - heading "Cisco Systems, Inc." [level=4] [ref=e1041]
+                    - generic [ref=e1042]: CSCO
+                  - generic [ref=e1043]:
+                    - heading "$126.50" [level=4] [ref=e1044]
+                    - generic [ref=e1045]:
+                      - text: "-1.50"
+                      - generic [ref=e1046]: (-1.17%)
+                - generic [ref=e1049]:
+                  - img [ref=e1051]
+                  - link "T-Mobile US TMUS" [ref=e1053] [cursor=pointer]:
+                    - /url: /companies/metropcs-communications/
+                    - heading "T-Mobile US" [level=4] [ref=e1054]
+                    - generic [ref=e1055]: TMUS
+                  - generic [ref=e1056]:
+                    - heading "$181.45" [level=4] [ref=e1057]
+                    - generic [ref=e1058]:
+                      - text: "-7.38"
+                      - generic [ref=e1059]: (-3.91%)
+                - generic [ref=e1062]:
+                  - img [ref=e1064]
+                  - link "Wells Fargo & Co. WFC" [ref=e1066] [cursor=pointer]:
+                    - /url: /companies/wells-fargo/
+                    - heading "Wells Fargo & Co." [level=4] [ref=e1067]
+                    - generic [ref=e1068]: WFC
+                  - generic [ref=e1069]:
+                    - heading "$78.68" [level=4] [ref=e1070]
+                    - generic [ref=e1071]:
+                      - text: "-0.76"
+                      - generic [ref=e1072]: (-0.96%)
+                - generic [ref=e1075]:
+                  - img [ref=e1077]
+                  - link "General Electric GE" [ref=e1079] [cursor=pointer]:
+                    - /url: /companies/ge-aerospace/
+                    - heading "General Electric" [level=4] [ref=e1080]
+                    - generic [ref=e1081]: GE
+                  - generic [ref=e1082]:
+                    - heading "$314.64" [level=4] [ref=e1083]
+                    - generic [ref=e1084]:
+                      - text: "-3.08"
+                      - generic [ref=e1085]: (-0.97%)
+                - generic [ref=e1088]:
+                  - img [ref=e1090]
+                  - link "Salesforce CRM" [ref=e1092] [cursor=pointer]:
+                    - /url: /companies/salesforce/
+                    - heading "Salesforce" [level=4] [ref=e1093]
+                    - generic [ref=e1094]: CRM
+                  - generic [ref=e1095]:
+                    - heading "$190.61" [level=4] [ref=e1096]
+                    - generic [ref=e1097]:
+                      - text: "-10.23"
+                      - generic [ref=e1098]: (-5.09%)
+                - generic [ref=e1101]:
+                  - img [ref=e1103]
+                  - link "Chevron CVX" [ref=e1105] [cursor=pointer]:
+                    - /url: /companies/chevron/
+                    - heading "Chevron" [level=4] [ref=e1106]
+                    - generic [ref=e1107]: CVX
+                  - generic [ref=e1108]:
+                    - heading "$189.71" [level=4] [ref=e1109]
+                    - generic [ref=e1110]:
+                      - text: "+2.16"
+                      - generic [ref=e1111]: (1.15%)
+                - generic [ref=e1114]:
+                  - img [ref=e1116]
+                  - link "Abbott Laboratories ABT" [ref=e1118] [cursor=pointer]:
+                    - /url: /companies/abbott-laboratories/
+                    - heading "Abbott Laboratories" [level=4] [ref=e1119]
+                    - generic [ref=e1120]: ABT
+                  - generic [ref=e1121]:
+                    - heading "$86.99" [level=4] [ref=e1122]
+                    - generic [ref=e1123]:
+                      - text: "+0.02"
+                      - generic [ref=e1124]: (0.02%)
+                - generic [ref=e1127]:
+                  - img [ref=e1129]
+                  - link "Morgan Stanley MS" [ref=e1131] [cursor=pointer]:
+                    - /url: /companies/morgan-stanley/
+                    - heading "Morgan Stanley" [level=4] [ref=e1132]
+                    - generic [ref=e1133]: MS
+                  - generic [ref=e1134]:
+                    - heading "$210.14" [level=4] [ref=e1135]
+                    - generic [ref=e1136]:
+                      - text: "-4.84"
+                      - generic [ref=e1137]: (-2.25%)
+                - generic [ref=e1140]:
+                  - img [ref=e1142]
+                  - link "American Express AXP" [ref=e1144] [cursor=pointer]:
+                    - /url: /companies/american-express/
+                    - heading "American Express" [level=4] [ref=e1145]
+                    - generic [ref=e1146]: AXP
+                  - generic [ref=e1147]:
+                    - heading "$300.57" [level=4] [ref=e1148]
+                    - generic [ref=e1149]:
+                      - text: "-10.40"
+                      - generic [ref=e1150]: (-3.34%)
+                - generic [ref=e1153]:
+                  - img [ref=e1155]
+                  - link "Walt Disney DIS" [ref=e1157] [cursor=pointer]:
+                    - /url: /companies/the-walt-disney-company/
+                    - heading "Walt Disney" [level=4] [ref=e1158]
+                    - generic [ref=e1159]: DIS
+                  - generic [ref=e1160]:
+                    - heading "$99.39" [level=4] [ref=e1161]
+                    - generic [ref=e1162]:
+                      - text: "-2.02"
+                      - generic [ref=e1163]: (-1.99%)
+                - generic [ref=e1166]:
+                  - img [ref=e1168]
+                  - link "Uber Technologies, Inc. UBER" [ref=e1170] [cursor=pointer]:
+                    - /url: /companies/uber/
+                    - heading "Uber Technologies, Inc." [level=4] [ref=e1171]
+                    - generic [ref=e1172]: UBER
+                  - generic [ref=e1173]:
+                    - heading "$71.69" [level=4] [ref=e1174]
+                    - generic [ref=e1175]:
+                      - text: "+0.07"
+                      - generic [ref=e1176]: (0.10%)
+                - generic [ref=e1179]:
+                  - img [ref=e1181]
+                  - link "NVIDIA Corporation NVDA" [ref=e1183] [cursor=pointer]:
+                    - /url: /companies/nvidia/
+                    - heading "NVIDIA Corporation" [level=4] [ref=e1184]
+                    - generic [ref=e1185]: NVDA
+                  - generic [ref=e1186]:
+                    - heading "$214.75" [level=4] [ref=e1187]
+                    - generic [ref=e1188]:
+                      - text: "-8.07"
+                      - generic [ref=e1189]: (-3.62%)
+                - generic [ref=e1192]:
+                  - img [ref=e1194]
+                  - link "Tesla TSLA" [ref=e1196] [cursor=pointer]:
+                    - /url: /companies/tesla/
+                    - heading "Tesla" [level=4] [ref=e1197]
+                    - generic [ref=e1198]: TSLA
+                  - generic [ref=e1199]:
+                    - heading "$423.70" [level=4] [ref=e1200]
+                    - generic [ref=e1201]:
+                      - text: "-0.04"
+                      - generic [ref=e1202]: (-0.01%)
+              - generic [ref=e1203]:
+                - generic [ref=e1206]:
+                  - img [ref=e1208]
+                  - link "Berkshire Hathaway BRK.B" [ref=e1210] [cursor=pointer]:
+                    - /url: /companies/berkshire-hathaway/
+                    - heading "Berkshire Hathaway" [level=4] [ref=e1211]
+                    - generic [ref=e1212]: BRK.B
+                  - generic [ref=e1213]:
+                    - heading "$475.37" [level=4] [ref=e1214]
+                    - generic [ref=e1215]:
+                      - text: "+3.86"
+                      - generic [ref=e1216]: (0.82%)
+                - generic [ref=e1219]:
+                  - img [ref=e1221]
+                  - link "JPMorgan Chase JPM" [ref=e1223] [cursor=pointer]:
+                    - /url: /companies/jpmorganchase/
+                    - heading "JPMorgan Chase" [level=4] [ref=e1224]
+                    - generic [ref=e1225]: JPM
+                  - generic [ref=e1226]:
+                    - heading "$300.85" [level=4] [ref=e1227]
+                    - generic [ref=e1228]:
+                      - text: "-0.11"
+                      - generic [ref=e1229]: (-0.04%)
+                - generic [ref=e1232]:
+                  - img [ref=e1234]
+                  - link "Visa V" [ref=e1236] [cursor=pointer]:
+                    - /url: /companies/visa/
+                    - heading "Visa" [level=4] [ref=e1237]
+                    - generic [ref=e1238]: V
+                  - generic [ref=e1239]:
+                    - heading "$312.40" [level=4] [ref=e1240]
+                    - generic [ref=e1241]:
+                      - text: "-4.92"
+                      - generic [ref=e1242]: (-1.55%)
+                - generic [ref=e1245]:
+                  - img [ref=e1247]
+                  - link "Eli Lilly & Co LLY" [ref=e1249] [cursor=pointer]:
+                    - /url: /companies/eli-lilly/
+                    - heading "Eli Lilly & Co" [level=4] [ref=e1250]
+                    - generic [ref=e1251]: LLY
+                  - generic [ref=e1252]:
+                    - heading "$1,078.78" [level=4] [ref=e1253]
+                    - generic [ref=e1254]:
+                      - text: "+14.63"
+                      - generic [ref=e1255]: (1.38%)
+                - generic [ref=e1258]:
+                  - img [ref=e1260]
+                  - link "Mastercard MA" [ref=e1262] [cursor=pointer]:
+                    - /url: /companies/mastercard/
+                    - heading "Mastercard" [level=4] [ref=e1263]
+                    - generic [ref=e1264]: MA
+                  - generic [ref=e1265]:
+                    - heading "$471.55" [level=4] [ref=e1266]
+                    - generic [ref=e1267]:
+                      - text: "-6.13"
+                      - generic [ref=e1268]: (-1.28%)
+                - generic [ref=e1271]:
+                  - img [ref=e1273]
+                  - link "Exxon Mobil XOM" [ref=e1275] [cursor=pointer]:
+                    - /url: /companies/exxon-mobil/
+                    - heading "Exxon Mobil" [level=4] [ref=e1276]
+                    - generic [ref=e1277]: XOM
+                  - generic [ref=e1278]:
+                    - heading "$152.53" [level=4] [ref=e1279]
+                    - generic [ref=e1280]:
+                      - text: "+2.97"
+                      - generic [ref=e1281]: (1.99%)
+                - generic [ref=e1284]:
+                  - img [ref=e1286]
+                  - link "Costco Wholesale Corp COST" [ref=e1288] [cursor=pointer]:
+                    - /url: /companies/costco-wholesale/
+                    - heading "Costco Wholesale Corp" [level=4] [ref=e1289]
+                    - generic [ref=e1290]: COST
+                  - generic [ref=e1291]:
+                    - heading "$961.83" [level=4] [ref=e1292]
+                    - generic [ref=e1293]:
+                      - text: "+7.56"
+                      - generic [ref=e1294]: (0.79%)
+                - generic [ref=e1297]:
+                  - img [ref=e1299]
+                  - link "Johnson & Johnson JNJ" [ref=e1301] [cursor=pointer]:
+                    - /url: /companies/johnson-johnson/
+                    - heading "Johnson & Johnson" [level=4] [ref=e1302]
+                    - generic [ref=e1303]: JNJ
+                  - generic [ref=e1304]:
+                    - heading "$223.24" [level=4] [ref=e1305]
+                    - generic [ref=e1306]:
+                      - text: "+0.35"
+                      - generic [ref=e1307]: (0.16%)
+                - generic [ref=e1310]:
+                  - img [ref=e1312]
+                  - link "Procter & Gamble PG" [ref=e1314] [cursor=pointer]:
+                    - /url: /companies/procter-gamble/
+                    - heading "Procter & Gamble" [level=4] [ref=e1315]
+                    - generic [ref=e1316]: PG
+                  - generic [ref=e1317]:
+                    - heading "$140.19" [level=4] [ref=e1318]
+                    - generic [ref=e1319]:
+                      - text: "-0.63"
+                      - generic [ref=e1320]: (-0.45%)
+                - generic [ref=e1323]:
+                  - img [ref=e1325]
+                  - link "Home Depot HD" [ref=e1327] [cursor=pointer]:
+                    - /url: /companies/the-home-depot/
+                    - heading "Home Depot" [level=4] [ref=e1328]
+                    - generic [ref=e1329]: HD
+                  - generic [ref=e1330]:
+                    - heading "$312.97" [level=4] [ref=e1331]
+                    - generic [ref=e1332]:
+                      - text: "+1.45"
+                      - generic [ref=e1333]: (0.47%)
+                - generic [ref=e1336]:
+                  - img [ref=e1338]
+                  - link "Bank of America BAC" [ref=e1340] [cursor=pointer]:
+                    - /url: /companies/bank-of-america/
+                    - heading "Bank of America" [level=4] [ref=e1341]
+                    - generic [ref=e1342]: BAC
+                  - generic [ref=e1343]:
+                    - heading "$52.40" [level=4] [ref=e1344]
+                    - generic [ref=e1345]:
+                      - text: "-0.08"
+                      - generic [ref=e1346]: (-0.15%)
+                - generic [ref=e1349]:
+                  - img [ref=e1351]
+                  - link "AbbVie Inc. ABBV" [ref=e1353] [cursor=pointer]:
+                    - /url: /companies/abbvie/
+                    - heading "AbbVie Inc." [level=4] [ref=e1354]
+                    - generic [ref=e1355]: ABBV
+                  - generic [ref=e1356]:
+                    - heading "$217.13" [level=4] [ref=e1357]
+                    - generic [ref=e1358]:
+                      - text: "+1.73"
+                      - generic [ref=e1359]: (0.80%)
+                - generic [ref=e1362]:
+                  - img [ref=e1364]
+                  - link "Palantir Technologies Inc. PLTR" [ref=e1366] [cursor=pointer]:
+                    - /url: /companies/palantir-technologies/
+                    - heading "Palantir Technologies Inc." [level=4] [ref=e1367]
+                    - generic [ref=e1368]: PLTR
+                  - generic [ref=e1369]:
+                    - heading "$142.20" [level=4] [ref=e1370]
+                    - generic [ref=e1371]:
+                      - text: "-9.97"
+                      - generic [ref=e1372]: (-6.55%)
+                - generic [ref=e1375]:
+                  - img [ref=e1377]
+                  - link "Coca-Cola KO" [ref=e1379] [cursor=pointer]:
+                    - /url: /companies/coca-cola/
+                    - heading "Coca-Cola" [level=4] [ref=e1380]
+                    - generic [ref=e1381]: KO
+                  - generic [ref=e1382]:
+                    - heading "$78.76" [level=4] [ref=e1383]
+                    - generic [ref=e1384]:
+                      - text: "+0.35"
+                      - generic [ref=e1385]: (0.45%)
+                - generic [ref=e1388]:
+                  - img [ref=e1390]
+                  - link "Philip Morris International PM" [ref=e1392] [cursor=pointer]:
+                    - /url: /companies/philip-morris-international/
+                    - heading "Philip Morris International" [level=4] [ref=e1393]
+                    - generic [ref=e1394]: PM
+                  - generic [ref=e1395]:
+                    - heading "$175.94" [level=4] [ref=e1396]
+                    - generic [ref=e1397]:
+                      - text: "+2.28"
+                      - generic [ref=e1398]: (1.31%)
+                - generic [ref=e1401]:
+                  - img [ref=e1403]
+                  - link "UnitedHealth Group UNH" [ref=e1405] [cursor=pointer]:
+                    - /url: /companies/unitedhealth-group/
+                    - heading "UnitedHealth Group" [level=4] [ref=e1406]
+                    - generic [ref=e1407]: UNH
+                  - generic [ref=e1408]:
+                    - heading "$377.00" [level=4] [ref=e1409]
+                    - generic [ref=e1410]:
+                      - text: "-0.92"
+                      - generic [ref=e1411]: (-0.24%)
+                - generic [ref=e1414]:
+                  - img [ref=e1416]
+                  - link "IBM IBM" [ref=e1418] [cursor=pointer]:
+                    - /url: /companies/ibm/
+                    - heading "IBM" [level=4] [ref=e1419]
+                    - generic [ref=e1420]: IBM
+                  - generic [ref=e1421]:
+                    - heading "$305.63" [level=4] [ref=e1422]
+                    - generic [ref=e1423]:
+                      - text: "-23.60"
+                      - generic [ref=e1424]: (-7.17%)
+                - generic [ref=e1427]:
+                  - img [ref=e1429]
+                  - link "Cisco Systems, Inc. CSCO" [ref=e1431] [cursor=pointer]:
+                    - /url: /companies/cisco-systems/
+                    - heading "Cisco Systems, Inc." [level=4] [ref=e1432]
+                    - generic [ref=e1433]: CSCO
+                  - generic [ref=e1434]:
+                    - heading "$126.50" [level=4] [ref=e1435]
+                    - generic [ref=e1436]:
+                      - text: "-1.50"
+                      - generic [ref=e1437]: (-1.17%)
+                - generic [ref=e1440]:
+                  - img [ref=e1442]
+                  - link "T-Mobile US TMUS" [ref=e1444] [cursor=pointer]:
+                    - /url: /companies/metropcs-communications/
+                    - heading "T-Mobile US" [level=4] [ref=e1445]
+                    - generic [ref=e1446]: TMUS
+                  - generic [ref=e1447]:
+                    - heading "$181.45" [level=4] [ref=e1448]
+                    - generic [ref=e1449]:
+                      - text: "-7.38"
+                      - generic [ref=e1450]: (-3.91%)
+                - generic [ref=e1453]:
+                  - img [ref=e1455]
+                  - link "Wells Fargo & Co. WFC" [ref=e1457] [cursor=pointer]:
+                    - /url: /companies/wells-fargo/
+                    - heading "Wells Fargo & Co." [level=4] [ref=e1458]
+                    - generic [ref=e1459]: WFC
+                  - generic [ref=e1460]:
+                    - heading "$78.68" [level=4] [ref=e1461]
+                    - generic [ref=e1462]:
+                      - text: "-0.76"
+                      - generic [ref=e1463]: (-0.96%)
+                - generic [ref=e1466]:
+                  - img [ref=e1468]
+                  - link "General Electric GE" [ref=e1470] [cursor=pointer]:
+                    - /url: /companies/ge-aerospace/
+                    - heading "General Electric" [level=4] [ref=e1471]
+                    - generic [ref=e1472]: GE
+                  - generic [ref=e1473]:
+                    - heading "$314.64" [level=4] [ref=e1474]
+                    - generic [ref=e1475]:
+                      - text: "-3.08"
+                      - generic [ref=e1476]: (-0.97%)
+                - generic [ref=e1479]:
+                  - img [ref=e1481]
+                  - link "Salesforce CRM" [ref=e1483] [cursor=pointer]:
+                    - /url: /companies/salesforce/
+                    - heading "Salesforce" [level=4] [ref=e1484]
+                    - generic [ref=e1485]: CRM
+                  - generic [ref=e1486]:
+                    - heading "$190.61" [level=4] [ref=e1487]
+                    - generic [ref=e1488]:
+                      - text: "-10.23"
+                      - generic [ref=e1489]: (-5.09%)
+                - generic [ref=e1492]:
+                  - img [ref=e1494]
+                  - link "Chevron CVX" [ref=e1496] [cursor=pointer]:
+                    - /url: /companies/chevron/
+                    - heading "Chevron" [level=4] [ref=e1497]
+                    - generic [ref=e1498]: CVX
+                  - generic [ref=e1499]:
+                    - heading "$189.71" [level=4] [ref=e1500]
+                    - generic [ref=e1501]:
+                      - text: "+2.16"
+                      - generic [ref=e1502]: (1.15%)
+                - generic [ref=e1505]:
+                  - img [ref=e1507]
+                  - link "Abbott Laboratories ABT" [ref=e1509] [cursor=pointer]:
+                    - /url: /companies/abbott-laboratories/
+                    - heading "Abbott Laboratories" [level=4] [ref=e1510]
+                    - generic [ref=e1511]: ABT
+                  - generic [ref=e1512]:
+                    - heading "$86.99" [level=4] [ref=e1513]
+                    - generic [ref=e1514]:
+                      - text: "+0.02"
+                      - generic [ref=e1515]: (0.02%)
+                - generic [ref=e1518]:
+                  - img [ref=e1520]
+                  - link "Morgan Stanley MS" [ref=e1522] [cursor=pointer]:
+                    - /url: /companies/morgan-stanley/
+                    - heading "Morgan Stanley" [level=4] [ref=e1523]
+                    - generic [ref=e1524]: MS
+                  - generic [ref=e1525]:
+                    - heading "$210.14" [level=4] [ref=e1526]
+                    - generic [ref=e1527]:
+                      - text: "-4.84"
+                      - generic [ref=e1528]: (-2.25%)
+                - generic [ref=e1531]:
+                  - img [ref=e1533]
+                  - link "American Express AXP" [ref=e1535] [cursor=pointer]:
+                    - /url: /companies/american-express/
+                    - heading "American Express" [level=4] [ref=e1536]
+                    - generic [ref=e1537]: AXP
+                  - generic [ref=e1538]:
+                    - heading "$300.57" [level=4] [ref=e1539]
+                    - generic [ref=e1540]:
+                      - text: "-10.40"
+                      - generic [ref=e1541]: (-3.34%)
+                - generic [ref=e1544]:
+                  - img [ref=e1546]
+                  - link "Walt Disney DIS" [ref=e1548] [cursor=pointer]:
+                    - /url: /companies/the-walt-disney-company/
+                    - heading "Walt Disney" [level=4] [ref=e1549]
+                    - generic [ref=e1550]: DIS
+                  - generic [ref=e1551]:
+                    - heading "$99.39" [level=4] [ref=e1552]
+                    - generic [ref=e1553]:
+                      - text: "-2.02"
+                      - generic [ref=e1554]: (-1.99%)
+                - generic [ref=e1557]:
+                  - img [ref=e1559]
+                  - link "Uber Technologies, Inc. UBER" [ref=e1561] [cursor=pointer]:
+                    - /url: /companies/uber/
+                    - heading "Uber Technologies, Inc." [level=4] [ref=e1562]
+                    - generic [ref=e1563]: UBER
+                  - generic [ref=e1564]:
+                    - heading "$71.69" [level=4] [ref=e1565]
+                    - generic [ref=e1566]:
+                      - text: "+0.07"
+                      - generic [ref=e1567]: (0.10%)
+                - generic [ref=e1570]:
+                  - img [ref=e1572]
+                  - link "NVIDIA Corporation NVDA" [ref=e1574] [cursor=pointer]:
+                    - /url: /companies/nvidia/
+                    - heading "NVIDIA Corporation" [level=4] [ref=e1575]
+                    - generic [ref=e1576]: NVDA
+                  - generic [ref=e1577]:
+                    - heading "$214.75" [level=4] [ref=e1578]
+                    - generic [ref=e1579]:
+                      - text: "-8.07"
+                      - generic [ref=e1580]: (-3.62%)
+                - generic [ref=e1583]:
+                  - img [ref=e1585]
+                  - link "Tesla TSLA" [ref=e1587] [cursor=pointer]:
+                    - /url: /companies/tesla/
+                    - heading "Tesla" [level=4] [ref=e1588]
+                    - generic [ref=e1589]: TSLA
+                  - generic [ref=e1590]:
+                    - heading "$423.70" [level=4] [ref=e1591]
+                    - generic [ref=e1592]:
+                      - text: "-0.04"
+                      - generic [ref=e1593]: (-0.01%)
+            - generic [ref=e1595]:
+              - generic [ref=e1599]:
+                - link "Taxes" [ref=e1601] [cursor=pointer]:
+                  - /url: /taxes/
+                - generic [ref=e1602]:
+                  - heading "The Gas Tax Debate Is Back, And So Are Concerns About Infrastructure Funding" [level=3] [ref=e1603]:
+                    - link "The Gas Tax Debate Is Back, And So Are Concerns About Infrastructure Funding" [ref=e1604] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/kellyphillipserb/2026/06/03/the-gas-tax-debate-is-back-and-so-are-concerns-about-infrastructure-funding/
+                  - generic [ref=e1606]:
+                    - paragraph [ref=e1607]:
+                      - text: By
+                      - link "Kelly Phillips Erb" [ref=e1608] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/kellyphillipserb/
+                      - text: ","
+                    - paragraph [ref=e1609]: Senior Writer
+              - generic [ref=e1613]:
+                - link "Small Business" [ref=e1615] [cursor=pointer]:
+                  - /url: /small-business/
+                - generic [ref=e1616]:
+                  - heading "As Corporate Profits Surge, America’s Small Businesses Get Left Behind" [level=3] [ref=e1617]:
+                    - link "As Corporate Profits Surge, America’s Small Businesses Get Left Behind" [ref=e1618] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/johnschroyer/2026/06/02/as-corporate-profits-surge-americas-small-businesses-get-left-behind/
+                  - generic [ref=e1620]:
+                    - paragraph [ref=e1621]:
+                      - text: By
+                      - link "John Schroyer" [ref=e1622] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/johnschroyer/
+                      - text: ","
+                    - paragraph [ref=e1623]: Staff Writer
+              - generic [ref=e1627]:
+                - link "Markets" [ref=e1629] [cursor=pointer]:
+                  - /url: /markets/
+                - generic [ref=e1630]:
+                  - heading "AI Spending Surge Fuels Dell And HPE But Profitability Lags" [level=3] [ref=e1631]:
+                    - link "AI Spending Surge Fuels Dell And HPE But Profitability Lags" [ref=e1632] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/petercohan/2026/06/02/ai-server-demand-lifted-dell-and-hpe-but-margins-still-lag-the-boom/
+                  - generic [ref=e1634]:
+                    - paragraph [ref=e1635]:
+                      - text: By
+                      - link "Peter Cohan" [ref=e1636] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/petercohan/
+                      - text: ","
+                    - paragraph [ref=e1637]: Senior Contributor
+              - generic [ref=e1641]:
+                - link "Money" [ref=e1643] [cursor=pointer]:
+                  - /url: /money/
+                - generic [ref=e1644]:
+                  - 'heading "Forbes Iconoclast 50: These Mavericks Are Rethinking Philanthropy" [level=3] [ref=e1645]':
+                    - 'link "Forbes Iconoclast 50: These Mavericks Are Rethinking Philanthropy" [ref=e1646] [cursor=pointer]':
+                      - /url: http://www.forbes.com/sites/kirkogunrinde/2026/06/02/how-these-business-mavericks-are-rethinking-philanthropy/
+                  - generic [ref=e1648]:
+                    - paragraph [ref=e1649]:
+                      - text: By
+                      - link "Kirk Ogunrinde" [ref=e1650] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/kirkogunrinde/
+                      - text: ","
+                    - paragraph [ref=e1651]: Fellow
+      - generic [ref=e1655]:
+        - heading "Forbes Vetted" [level=2] [ref=e1657]
+        - generic [ref=e1659]:
+          - generic [ref=e1662]:
+            - 'link "Best Father’s Day Gifts 2026: 37 Thoughtful Ideas For Any Kind Of Dad" [ref=e1663] [cursor=pointer]':
+              - /url: http://www.forbes.com/sites/forbes-personal-shopper/2026/05/27/best-fathers-day-gift/
+              - 'img "Best Father’s Day Gifts 2026: 37 Thoughtful Ideas For Any Kind Of Dad" [ref=e1664]'
+            - generic [ref=e1665]:
+              - link "Forbes Vetted" [ref=e1667] [cursor=pointer]:
+                - /url: /vetted/
+              - generic [ref=e1668]:
+                - 'heading "Best Father’s Day Gifts 2026: 37 Thoughtful Ideas For Any Kind Of Dad" [level=3] [ref=e1669]':
+                  - 'link "Best Father’s Day Gifts 2026: 37 Thoughtful Ideas For Any Kind Of Dad" [ref=e1670] [cursor=pointer]':
+                    - /url: http://www.forbes.com/sites/forbes-personal-shopper/2026/05/27/best-fathers-day-gift/
+                - link "From gourmet food to gaming consoles, we curated the best Father's Day gift ideas to treat Dad this year. Here are our editors' top picks that will arrive before June 21." [ref=e1671] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/forbes-personal-shopper/2026/05/27/best-fathers-day-gift/
+                  - paragraph [ref=e1672]: From gourmet food to gaming consoles, we curated the best Father's Day gift ideas to treat Dad this year. Here are our editors' top picks that will arrive before June 21.
+                - generic [ref=e1673]:
+                  - generic [ref=e1674]:
+                    - paragraph [ref=e1675]:
+                      - text: By
+                      - link "Jennifer Ferrise" [ref=e1676] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/forbes-personal-shopper/people/jennifer-ferrise/
+                      - text: ","
+                    - paragraph [ref=e1677]: Senior Editor
+                  - generic [ref=e1678]:
+                    - paragraph [ref=e1679]:
+                      - text: and
+                      - link "Fran Sales" [ref=e1680] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/forbes-personal-shopper/people/fransales/
+                      - text: ","
+                    - paragraph [ref=e1681]: Commerce Writer
+          - generic [ref=e1683]:
+            - generic [ref=e1686]:
+              - link "The Best Portable ACs That Will Keep Your Home Comfortable Year-Round" [ref=e1687] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/forbes-personal-shopper/article/best-portable-air-conditioner/
+                - img "The Best Portable ACs That Will Keep Your Home Comfortable Year-Round" [ref=e1688]
+              - generic [ref=e1689]:
+                - link "Forbes Vetted" [ref=e1691] [cursor=pointer]:
+                  - /url: /vetted/
+                - generic [ref=e1692]:
+                  - heading "The Best Portable ACs That Will Keep Your Home Comfortable Year-Round" [level=3] [ref=e1693]:
+                    - link "The Best Portable ACs That Will Keep Your Home Comfortable Year-Round" [ref=e1694] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/forbes-personal-shopper/article/best-portable-air-conditioner/
+                  - generic [ref=e1695]:
+                    - generic [ref=e1696]:
+                      - paragraph [ref=e1697]:
+                        - text: By
+                        - link "Kelly O'Sullivan" [ref=e1698] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/forbes-personal-shopper/people/kellyosullivan/
+                        - text: ","
+                      - paragraph [ref=e1699]: Home & Kitchen Editor
+                    - generic [ref=e1700]:
+                      - paragraph [ref=e1701]:
+                        - text: and
+                        - link "Fran Sales" [ref=e1702] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/forbes-personal-shopper/people/fransales/
+                        - text: ","
+                      - paragraph [ref=e1703]: Commerce Writer
+            - generic [ref=e1707]:
+              - link "Bonobos V BRAND STORIES | Paid Program" [ref=e1709] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/bonobos/
+              - generic [ref=e1710]:
+                - heading "6 Lightweight And Linen Pieces From Bonobos To Elevate Your Summer Wardrobe" [level=3] [ref=e1711]:
+                  - link "6 Lightweight And Linen Pieces From Bonobos To Elevate Your Summer Wardrobe" [ref=e1712] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/bonobos/article/bonobos-linen-shirts/
+                - generic [ref=e1714]:
+                  - paragraph [ref=e1715]:
+                    - text: By
+                    - 'link "Sponsor: Bonobos" [ref=e1716] [cursor=pointer]':
+                      - /url: https://www.forbes.com/undefined
+                    - text: ","
+                  - paragraph [ref=e1717]: Forbes Staff
+            - generic [ref=e1721]:
+              - link "Forbes Vetted" [ref=e1723] [cursor=pointer]:
+                - /url: /vetted/
+              - generic [ref=e1724]:
+                - heading "I Talked To Dietitians To Find The Best Protein Powders Of 2026" [level=3] [ref=e1725]:
+                  - link "I Talked To Dietitians To Find The Best Protein Powders Of 2026" [ref=e1726] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/forbes-personal-shopper/article/best-protein-powder/
+                - generic [ref=e1727]:
+                  - generic [ref=e1728]:
+                    - paragraph [ref=e1729]:
+                      - text: By
+                      - link "Cam Vigliotta" [ref=e1730] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/forbes-personal-shopper/people/cam-Vigliotta/
+                      - text: ","
+                    - paragraph [ref=e1731]: Gear Editor
+                  - generic [ref=e1732]:
+                    - paragraph [ref=e1733]:
+                      - text: and
+                      - link "Brinda Ayer" [ref=e1734] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/forbes-personal-shopper/people/brinda-ayer/
+                      - text: ","
+                    - paragraph [ref=e1735]: Forbes Staff
+            - generic [ref=e1739]:
+              - link "Forbes Vetted" [ref=e1741] [cursor=pointer]:
+                - /url: /vetted/
+              - generic [ref=e1742]:
+                - 'heading "Oura Ring 5 Launch: Preorder Its Thinnest And Most Intelligent Smart Ring" [level=3] [ref=e1743]':
+                  - 'link "Oura Ring 5 Launch: Preorder Its Thinnest And Most Intelligent Smart Ring" [ref=e1744] [cursor=pointer]':
+                    - /url: http://www.forbes.com/sites/forbes-personal-shopper/2026/05/28/oura-ring-5-launch/
+                - generic [ref=e1746]:
+                  - paragraph [ref=e1747]:
+                    - text: By
+                    - link "Rebecca Isaacs" [ref=e1748] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/forbes-personal-shopper/people/rebecca-isaacs/
+                    - text: ","
+                  - paragraph [ref=e1749]: Tech & Electronics Editor
+      - generic [ref=e1751]:
+        - generic [ref=e1753]:
+          - heading "Education" [level=2] [ref=e1755]
+          - generic [ref=e1757]:
+            - generic [ref=e1761]:
+              - link "Business" [ref=e1763] [cursor=pointer]:
+                - /url: /business/
+              - generic [ref=e1764]:
+                - 'heading "The New Ivies: 20 Great Employer-Friendly Colleges Embracing AI" [level=3] [ref=e1765]':
+                  - 'link "The New Ivies: 20 Great Employer-Friendly Colleges Embracing AI" [ref=e1766] [cursor=pointer]':
+                    - /url: http://www.forbes.com/sites/aliciapark/2026/04/08/the-new-ivies-20-great-employer-friendly-colleges-embracing-ai/
+                - generic [ref=e1768]:
+                  - paragraph [ref=e1769]:
+                    - text: By
+                    - link "Alicia Park" [ref=e1770] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/aliciapark/
+                    - text: ","
+                  - paragraph [ref=e1771]: Reporter
+            - generic [ref=e1775]:
+              - link "Education" [ref=e1777] [cursor=pointer]:
+                - /url: /education/
+              - generic [ref=e1778]:
+                - heading "Harvard Graduate Students Union Ends Its Historic 40-Day Strike" [level=3] [ref=e1779]:
+                  - link "Harvard Graduate Students Union Ends Its Historic 40-Day Strike" [ref=e1780] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/michaeltnietzel/2026/06/02/harvard-graduate-students-union-ends-its-historic-40-day-strike/
+                - generic [ref=e1782]:
+                  - paragraph [ref=e1783]:
+                    - text: By
+                    - link "Michael T. Nietzel" [ref=e1784] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/michaeltnietzel/
+                    - text: ","
+                  - paragraph [ref=e1785]: Senior Contributor
+            - generic [ref=e1789]:
+              - link "Education" [ref=e1791] [cursor=pointer]:
+                - /url: /education/
+              - generic [ref=e1792]:
+                - heading "Private Colleges Are Discounting Tuition At A Record Rate, Report Shows" [level=3] [ref=e1793]:
+                  - link "Private Colleges Are Discounting Tuition At A Record Rate, Report Shows" [ref=e1794] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/michaeltnietzel/2026/06/01/private-colleges-are-discounting-tuition-at-a-record-rate-finds-report/
+                - generic [ref=e1796]:
+                  - paragraph [ref=e1797]:
+                    - text: By
+                    - link "Michael T. Nietzel" [ref=e1798] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/michaeltnietzel/
+                    - text: ","
+                  - paragraph [ref=e1799]: Senior Contributor
+            - generic [ref=e1803]:
+              - link "Education" [ref=e1805] [cursor=pointer]:
+                - /url: /education/
+              - generic [ref=e1806]:
+                - heading "Two Thirds Of Big Ten Universities Have Had Presidential Turnover Since 2025" [level=3] [ref=e1807]:
+                  - link "Two Thirds Of Big Ten Universities Have Had Presidential Turnover Since 2025" [ref=e1808] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/michaeltnietzel/2026/06/01/two-thirds-of-big-ten-universities-have-had-presidential-turnover-since-2025/
+                - generic [ref=e1810]:
+                  - paragraph [ref=e1811]:
+                    - text: By
+                    - link "Michael T. Nietzel" [ref=e1812] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/michaeltnietzel/
+                    - text: ","
+                  - paragraph [ref=e1813]: Senior Contributor
+        - generic [ref=e1815]:
+          - heading "Lifestyle" [level=2] [ref=e1817]
+          - generic [ref=e1819]:
+            - generic [ref=e1822]:
+              - link "The Matcha Craze Comes To The Cocktail Bar" [ref=e1823] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/bradjaphe/2026/06/03/the-matcha-craze-comes-to-the-cocktail-bar/
+                - img "The Matcha Craze Comes To The Cocktail Bar" [ref=e1824]
+              - generic [ref=e1825]:
+                - link "Spirits" [ref=e1827] [cursor=pointer]:
+                  - /url: /spirits/
+                - generic [ref=e1828]:
+                  - heading "The Matcha Craze Comes To The Cocktail Bar" [level=3] [ref=e1829]:
+                    - link "The Matcha Craze Comes To The Cocktail Bar" [ref=e1830] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/bradjaphe/2026/06/03/the-matcha-craze-comes-to-the-cocktail-bar/
+                  - link "The matcha trend enters the booze aisle with the introduction of Yoshi — the first premium matcha liqueur, combining the beloved ceremonial tea with a stable oat milk base." [ref=e1831] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/bradjaphe/2026/06/03/the-matcha-craze-comes-to-the-cocktail-bar/
+                    - paragraph [ref=e1832]: The matcha trend enters the booze aisle with the introduction of Yoshi — the first premium matcha liqueur, combining the beloved ceremonial tea with a stable oat milk base.
+                  - generic [ref=e1834]:
+                    - paragraph [ref=e1835]:
+                      - text: By
+                      - link "Brad Japhe" [ref=e1836] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/bradjaphe/
+                      - text: ","
+                    - paragraph [ref=e1837]: Senior Contributor
+            - generic [ref=e1839]:
+              - generic [ref=e1842]:
+                - link "Where To Eat In London Right Now" [ref=e1843] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/lelalondon/2026/06/03/where-to-eat-in-london-right-now/
+                  - img "Where To Eat In London Right Now" [ref=e1844]
+                - generic [ref=e1845]:
+                  - link "Dining" [ref=e1847] [cursor=pointer]:
+                    - /url: /dining/
+                  - generic [ref=e1848]:
+                    - heading "Where To Eat In London Right Now" [level=3] [ref=e1849]:
+                      - link "Where To Eat In London Right Now" [ref=e1850] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/lelalondon/2026/06/03/where-to-eat-in-london-right-now/
+                    - generic [ref=e1852]:
+                      - paragraph [ref=e1853]:
+                        - text: By
+                        - link "Lela London" [ref=e1854] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/lelalondon/
+                        - text: ","
+                      - paragraph [ref=e1855]: Senior Contributor
+              - generic [ref=e1859]:
+                - link "Forbes Global Properties" [ref=e1861] [cursor=pointer]:
+                  - /url: /forbes-global-properties/
+                - generic [ref=e1862]:
+                  - heading "How To Travel The Property Universe Without A Passport" [level=3] [ref=e1863]:
+                    - link "How To Travel The Property Universe Without A Passport" [ref=e1864] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/forbes-global-properties/2026/06/03/how-to-travel-the-property-universe-without-a-passport/
+                  - generic [ref=e1866]:
+                    - paragraph [ref=e1867]:
+                      - text: By
+                      - link "Kitty Finstad" [ref=e1868] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/kittyfinstad/
+                      - text: ","
+                    - paragraph [ref=e1869]: Contributor
+              - generic [ref=e1873]:
+                - link "Forbes Travel Guide" [ref=e1875] [cursor=pointer]:
+                  - /url: /forbes-travel-guide/
+                - generic [ref=e1876]:
+                  - heading "How To Spend Two Days In Porto" [level=3] [ref=e1877]:
+                    - link "How To Spend Two Days In Porto" [ref=e1878] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/forbestravelguide/2026/06/03/how-to-spend-two-days-in-porto/
+                  - generic [ref=e1880]:
+                    - paragraph [ref=e1881]:
+                      - text: By
+                      - link "Sarah Bisacca" [ref=e1882] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/forbestravelguide/people/sarahbisacca/
+                      - text: ","
+                    - paragraph [ref=e1883]: Contributor
+      - generic [ref=e1887]:
+        - heading "Forbes Featured" [level=2] [ref=e1889]
+        - generic [ref=e1891]:
+          - heading "2026 America's Top Wealth Advisors List" [level=3] [ref=e1897]:
+            - link "2026 America's Top Wealth Advisors List" [ref=e1898] [cursor=pointer]:
+              - /url: https://www.forbes.com/lists/top-wealth-advisors/
+          - generic [ref=e1902]:
+            - link "Blood Cancer United BRANDVOICE | Paid Program" [ref=e1904] [cursor=pointer]:
+              - /url: https://www.forbes.com/sites/bloodcancerunited/
+            - generic [ref=e1905]:
+              - heading "Uniting To Advance Blood Cancer Research" [level=3] [ref=e1906]:
+                - link "Uniting To Advance Blood Cancer Research" [ref=e1907] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/bloodcancerunited/2026/05/13/uniting-to-advance-blood-cancer-research/
+              - generic [ref=e1909]:
+                - paragraph [ref=e1910]:
+                  - text: By
+                  - link "Blood Cancer United" [ref=e1911] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/bloodcancerunited/people/bloodcancerunited/
+                  - text: ","
+                - paragraph [ref=e1912]: Brand Contributor
+          - generic [ref=e1916]:
+            - link "Dell Technologies BRANDVOICE | Paid Program" [ref=e1918] [cursor=pointer]:
+              - /url: https://www.forbes.com/sites/delltechnologies/
+            - generic [ref=e1919]:
+              - 'heading "The Transformative Impact Of AI Agents On Retail: Navigating Power Dynamics And The Rise Of AI Agent Optimization" [level=3] [ref=e1920]':
+                - 'link "The Transformative Impact Of AI Agents On Retail: Navigating Power Dynamics And The Rise Of AI Agent Optimization" [ref=e1921] [cursor=pointer]':
+                  - /url: http://www.forbes.com/sites/delltechnologies/2026/04/23/the-transformative-impact-of-ai-agents-on-retail-navigating-power-dynamics-and-the-rise-of-ai-agent-optimization/
+              - generic [ref=e1923]:
+                - paragraph [ref=e1924]:
+                  - text: By
+                  - link "Cindy Carlson" [ref=e1925] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/delltechnologies/people/cindycarlson/
+                  - text: ","
+                - paragraph [ref=e1926]: Brand Contributor
+          - heading "2026 Best-In-State Top Wealth Advisors List" [level=3] [ref=e1932]:
+            - link "2026 Best-In-State Top Wealth Advisors List" [ref=e1933] [cursor=pointer]:
+              - /url: https://www.forbes.com/lists/best-in-state-wealth-advisors/
+      - generic [ref=e1935]:
+        - generic [ref=e1937]:
+          - heading "Healthcare" [level=2] [ref=e1939]
+          - generic [ref=e1941]:
+            - generic [ref=e1945]:
+              - link "Healthcare" [ref=e1947] [cursor=pointer]:
+                - /url: /healthcare/
+              - generic [ref=e1948]:
+                - heading "Health Costs Jumping 18% For Small And Medium-Sized Businesses" [level=3] [ref=e1949]:
+                  - link "Health Costs Jumping 18% For Small And Medium-Sized Businesses" [ref=e1950] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/brucejapsen/2026/06/03/health-costs-jumping-18-for-small-and-medium-sized-businesses/
+                - generic [ref=e1952]:
+                  - paragraph [ref=e1953]:
+                    - text: By
+                    - link "Bruce Japsen" [ref=e1954] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/brucejapsen/
+                    - text: ","
+                  - paragraph [ref=e1955]: Senior Contributor
+            - generic [ref=e1959]:
+              - link "Newsletters" [ref=e1961] [cursor=pointer]:
+                - /url: /newsletters-old/
+              - generic [ref=e1962]:
+                - heading "AI Startup Collate Raises $95 Million To Automate Life Sciences Paperwork" [level=3] [ref=e1963]:
+                  - link "AI Startup Collate Raises $95 Million To Automate Life Sciences Paperwork" [ref=e1964] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/innovationrx/2026/06/03/ai-startup-collate-raises-95-million-to-automate-life-sciences-paperwork/
+                - generic [ref=e1965]:
+                  - generic [ref=e1966]:
+                    - paragraph [ref=e1967]:
+                      - text: By
+                      - link "Amy Feldman" [ref=e1968] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/amyfeldman/
+                      - text: ","
+                    - paragraph [ref=e1969]: Senior Editor
+                  - generic [ref=e1970]:
+                    - paragraph [ref=e1971]:
+                      - text: and
+                      - link "Alex Knapp" [ref=e1972] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/alexknapp/
+                      - text: ","
+                    - paragraph [ref=e1973]: Senior Editor
+            - generic [ref=e1977]:
+              - link "Innovation" [ref=e1979] [cursor=pointer]:
+                - /url: /innovation/
+              - generic [ref=e1980]:
+                - heading "Caryn Seidman Becker Bought Clear Out Of Bankruptcy. Now She’s A Billionaire." [level=3] [ref=e1981]:
+                  - link "Caryn Seidman Becker Bought Clear Out Of Bankruptcy. Now She’s A Billionaire." [ref=e1982] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/katharineschwab/2026/06/03/caryn-seidman-becker-bought-clear-out-of-bankruptcy-now-shes-a-billionaire/
+                - generic [ref=e1984]:
+                  - paragraph [ref=e1985]:
+                    - text: By
+                    - link "Katharine Schwab" [ref=e1986] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/katharineschwab/
+                    - text: ","
+                  - paragraph [ref=e1987]: Forbes Staff
+            - generic [ref=e1991]:
+              - link "Healthcare" [ref=e1993] [cursor=pointer]:
+                - /url: /healthcare/
+              - generic [ref=e1994]:
+                - heading "New Study Shows How mRNA Vaccines Could Transform Cancer Treatment" [level=3] [ref=e1995]:
+                  - link "New Study Shows How mRNA Vaccines Could Transform Cancer Treatment" [ref=e1996] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/omerawan/2026/06/02/new-study-shows-how-mrna-vaccines-could-transform-cancer-treatment/
+                - generic [ref=e1998]:
+                  - paragraph [ref=e1999]:
+                    - text: By
+                    - link "Omer Awan" [ref=e2000] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/omerawan/
+                    - text: ","
+                  - paragraph [ref=e2001]: Senior Contributor
+        - generic [ref=e2003]:
+          - heading "Innovation" [level=2] [ref=e2005]
+          - generic [ref=e2007]:
+            - generic [ref=e2010]:
+              - 'link "OpenAI, Anthropic And The $1 Trillion Question: Who Really Wins From AI?" [ref=e2011] [cursor=pointer]':
+                - /url: http://www.forbes.com/sites/josipamajic/2026/06/03/openai-anthropic-1-trillion-ai-winners/
+                - 'img "OpenAI, Anthropic And The $1 Trillion Question: Who Really Wins From AI?" [ref=e2012]'
+              - generic [ref=e2013]:
+                - link "Venture Capital" [ref=e2015] [cursor=pointer]:
+                  - /url: /venture-capital/
+                - generic [ref=e2016]:
+                  - 'heading "OpenAI, Anthropic And The $1 Trillion Question: Who Really Wins From AI?" [level=3] [ref=e2017]':
+                    - 'link "OpenAI, Anthropic And The $1 Trillion Question: Who Really Wins From AI?" [ref=e2018] [cursor=pointer]':
+                      - /url: http://www.forbes.com/sites/josipamajic/2026/06/03/openai-anthropic-1-trillion-ai-winners/
+                  - link "OpenAI and Anthropic are approaching trillion-dollar valuations, but history suggests the biggest rewards may go to the companies building on top of them." [ref=e2019] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/josipamajic/2026/06/03/openai-anthropic-1-trillion-ai-winners/
+                    - paragraph [ref=e2020]: OpenAI and Anthropic are approaching trillion-dollar valuations, but history suggests the biggest rewards may go to the companies building on top of them.
+                  - generic [ref=e2022]:
+                    - paragraph [ref=e2023]:
+                      - text: By
+                      - link "Josipa Majic Predin" [ref=e2024] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/josipamajic/
+                      - text: ","
+                    - paragraph [ref=e2025]: Contributor
+            - generic [ref=e2027]:
+              - generic [ref=e2030]:
+                - link "SoftBank’s Masayoshi Son Becomes Asia’s Richest Person Amid AI Boom" [ref=e2031] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/ywang/2026/06/03/softbanks-masayoshi-son-becomes-asias-richest-person-amid-ai-boom/
+                  - img "SoftBank’s Masayoshi Son Becomes Asia’s Richest Person Amid AI Boom" [ref=e2032]
+                - generic [ref=e2033]:
+                  - link "Asia" [ref=e2035] [cursor=pointer]:
+                    - /url: /asia/
+                  - generic [ref=e2036]:
+                    - heading "SoftBank’s Masayoshi Son Becomes Asia’s Richest Person Amid AI Boom" [level=3] [ref=e2037]:
+                      - link "SoftBank’s Masayoshi Son Becomes Asia’s Richest Person Amid AI Boom" [ref=e2038] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/ywang/2026/06/03/softbanks-masayoshi-son-becomes-asias-richest-person-amid-ai-boom/
+                    - generic [ref=e2040]:
+                      - paragraph [ref=e2041]:
+                        - text: By
+                        - link "Yue Wang" [ref=e2042] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/ywang/
+                        - text: ","
+                      - paragraph [ref=e2043]: Senior Contributor
+              - generic [ref=e2047]:
+                - link "AI" [ref=e2049] [cursor=pointer]:
+                  - /url: /ai/
+                - generic [ref=e2050]:
+                  - 'heading "Trump''s AI Evaluations Order: Right Policy, Unfinished Governance" [level=3] [ref=e2051]':
+                    - 'link "Trump''s AI Evaluations Order: Right Policy, Unfinished Governance" [ref=e2052] [cursor=pointer]':
+                      - /url: http://www.forbes.com/sites/paulocarvao/2026/06/02/trump-ai-order-public-trust/
+                  - generic [ref=e2054]:
+                    - paragraph [ref=e2055]:
+                      - text: By
+                      - link "Paulo Carvão" [ref=e2056] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/paulocarvao/
+                      - text: ","
+                    - paragraph [ref=e2057]: Contributor
+              - generic [ref=e2061]:
+                - link "Innovation" [ref=e2063] [cursor=pointer]:
+                  - /url: /innovation/
+                - generic [ref=e2064]:
+                  - heading "Thrive Holdings To Bet $1 Billion On AI-Powered Accounting Roll-Up" [level=3] [ref=e2065]:
+                    - link "Thrive Holdings To Bet $1 Billion On AI-Powered Accounting Roll-Up" [ref=e2066] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/annatong/2026/06/02/thrive-holdings-to-bet-1-billion-on-ai-powered-accounting-roll-up/
+                  - generic [ref=e2068]:
+                    - paragraph [ref=e2069]:
+                      - text: By
+                      - link "Anna Tong" [ref=e2070] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/annatong/
+                      - text: ","
+                    - paragraph [ref=e2071]: Forbes Staff
+      - generic [ref=e2075]: Advertisement
+      - generic [ref=e2079]:
+        - heading "News Break" [level=2] [ref=e2081]
+        - generic [ref=e2083]:
+          - generic [ref=e2085]:
+            - generic [ref=e2086]:
+              - text: Quote Of The Day
+              - paragraph [ref=e2087]: “We had nothing, but we learned how to be successful with nothing.”
+              - generic [ref=e2088]:
+                - generic [ref=e2089]: Jesse Cole,
+                - generic [ref=e2090]: Owner of Savannah Bananas
+            - generic [ref=e2091]:
+              - list [ref=e2092]:
+                - listitem [ref=e2093]:
+                  - link "Share this page on facebook (opens in a new window)" [ref=e2094] [cursor=pointer]:
+                    - /url: https://www.facebook.com/dialog/feed?app_id=123694841080850&link=https%3A%2F%2Fwww.forbes.com%2Fquote-of-the-day%2F6a202aec4595d17dcf708835%3Futm_source=facebook%26utm_medium=qotd%26utm_campaign=6a202aec4595d17dcf708835&quote=Quote%20Of%20The%20Day%20via%20@Forbes
+                    - img [ref=e2095]
+                - listitem [ref=e2097]:
+                  - link "Share this page on x (opens in a new window)" [ref=e2098] [cursor=pointer]:
+                    - /url: https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.forbes.com/quote-of-the-day%2F6a202aec4595d17dcf708835%3Futm_source=twitter%26utm_medium=qotd%26utm_campaign=6a202aec4595d17dcf708835&text=Quote%20Of%20The%20Day%20via%20@Forbes
+                    - img [ref=e2099]
+                - listitem [ref=e2101]:
+                  - link "Share this page on linkedin (opens in a new window)" [ref=e2102] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.forbes.com%2Fquote-of-the-day%2F6a202aec4595d17dcf708835%3Futm_source%3Dlinkedin%26utm_medium%3Dqotd%26utm_campaign%3D6a202aec4595d17dcf708835&summary%3DQuote%20Of%20The%20Day%20via%20@Forbes
+                    - img [ref=e2103]
+                - listitem [ref=e2105]:
+                  - link "Share this page on email (opens in a new window)" [ref=e2106] [cursor=pointer]:
+                    - /url: mailto:?subject=Forbes%20Quote%20Of%20The%20Day&body=“We had nothing, but we learned how to be successful with nothing.”%0A-Jesse Cole,%20Owner of Savannah Bananas%0Ahttp:%2F%2Fwww.forbes.com%2Fquote-of-the-day%2F6a202aec4595d17dcf708835%2F%3Futm_source=email%26utm_medium=qotd%26utm_campaign=6a202aec4595d17dcf708835
+                    - img [ref=e2107]
+              - link "See More Quotes" [ref=e2109] [cursor=pointer]:
+                - /url: https://www.forbes.com/quotes/
+                - text: See More Quotes
+                - img [ref=e2110]
+          - generic [ref=e2113]:
+            - heading "Billionaire Updates" [level=3] [ref=e2117]
+            - generic [ref=e2118]:
+              - generic [ref=e2119]:
+                - paragraph [ref=e2120]: Zuckerberg has a net worth of $213.76B, which increased by $8.60B in the last day.
+                - link "Mark Zuckerberg Mark Zuckerberg Real Time Net Worth as of 6/3/2026 $213.76B +$8.60B" [ref=e2121] [cursor=pointer]:
+                  - /url: https://www.forbes.com/profile/mark-zuckerberg/
+                  - generic [ref=e2122]:
+                    - generic [ref=e2123]:
+                      - img "Mark Zuckerberg" [ref=e2124]
+                      - paragraph [ref=e2125]: Mark Zuckerberg
+                    - generic [ref=e2126]:
+                      - paragraph [ref=e2127]: Real Time Net Worth as of 6/3/2026
+                      - generic [ref=e2129]:
+                        - generic [ref=e2130]: $213.76B
+                        - generic [ref=e2131]: +$8.60B
+              - generic [ref=e2133]:
+                - paragraph [ref=e2134]: Walton has a net worth of $135.91B, which increased by $3.51B in the last day.
+                - link "Rob Walton & family Rob Walton & family Real Time Net Worth as of 6/3/2026 $135.91B +$3.51B" [ref=e2135] [cursor=pointer]:
+                  - /url: https://www.forbes.com/profile/rob-walton/
+                  - generic [ref=e2136]:
+                    - generic [ref=e2137]:
+                      - img "Rob Walton & family" [ref=e2138]
+                      - paragraph [ref=e2139]: Rob Walton & family
+                    - generic [ref=e2140]:
+                      - paragraph [ref=e2141]: Real Time Net Worth as of 6/3/2026
+                      - generic [ref=e2143]:
+                        - generic [ref=e2144]: $135.91B
+                        - generic [ref=e2145]: +$3.51B
+          - generic [ref=e2147]:
+            - generic [ref=e2148]:
+              - heading "LIVE POLL" [level=2] [ref=e2150]
+              - paragraph [ref=e2151]: 2 Responses
+            - heading "Should clubs look to the future or the past?" [level=3] [ref=e2152]
+            - generic [ref=e2153]:
+              - button "A balance of both tradition and innovation" [ref=e2154] [cursor=pointer]:
+                - img [ref=e2156]
+                - paragraph [ref=e2158]: A balance of both tradition and innovation
+              - button "Focus only on the current team's needs" [ref=e2159] [cursor=pointer]:
+                - img [ref=e2161]
+                - paragraph [ref=e2163]: Focus only on the current team's needs
+              - button "Innovate with new talent and fresh ideas" [ref=e2164] [cursor=pointer]:
+                - img [ref=e2166]
+                - paragraph [ref=e2168]: Innovate with new talent and fresh ideas
+              - button "Trust in the experience of proven winners" [ref=e2169] [cursor=pointer]:
+                - img [ref=e2171]
+                - paragraph [ref=e2173]: Trust in the experience of proven winners
+            - button "Submit Vote" [disabled] [ref=e2174] [cursor=pointer]
+            - 'link "Read More: Perez Announces Jose Mourinho As New Real Madrid Manager" [ref=e2176] [cursor=pointer]':
+              - /url: http://www.forbes.com/sites/tomsanderson/2026/06/03/perez-announces-jose-mourinho-as-new-real-madrid-manager/
+      - generic [ref=e2180]:
+        - heading "Games" [level=2] [ref=e2182]
+        - generic [ref=e2185]:
+          - link "new Mini Crossword Mini Crossword Quick solve. Big win. Play Now" [ref=e2186] [cursor=pointer]:
+            - /url: https://www.forbes.com/games/mini-crossword/
+            - generic [ref=e2187]: new
+            - img "Mini Crossword" [ref=e2188]
+            - generic [ref=e2189]:
+              - heading "Mini Crossword" [level=2] [ref=e2190]
+              - heading "Quick solve. Big win." [level=4] [ref=e2191]:
+                - text: Quick solve.
+                - text: Big win.
+            - button "Play Now" [ref=e2192]
+          - link "Frase Frase Unscramble The Anagram To Reveal The Phrase. Play Now" [ref=e2193] [cursor=pointer]:
+            - /url: https://www.forbes.com/games/frase/
+            - img "Frase" [ref=e2194]
+            - generic [ref=e2195]:
+              - heading "Frase" [level=2] [ref=e2196]
+              - heading "Unscramble The Anagram To Reveal The Phrase." [level=4] [ref=e2197]
+            - button "Play Now" [ref=e2198]
+          - generic [ref=e2199]:
+            - link "Pinpoint Pinpoint Guess The Category Play Now" [ref=e2200] [cursor=pointer]:
+              - /url: https://www.forbes.com/games/pinpoint/
+              - img "Pinpoint" [ref=e2202]
+              - generic [ref=e2203]:
+                - heading "Pinpoint" [level=2] [ref=e2204]
+                - heading "Guess The Category" [level=4] [ref=e2205]
+                - button "Play Now" [ref=e2206]
+            - link "Queens Queens Crown Each Region Play Now" [ref=e2207] [cursor=pointer]:
+              - /url: https://www.forbes.com/games/queens/
+              - img "Queens" [ref=e2209]
+              - generic [ref=e2210]:
+                - heading "Queens" [level=2] [ref=e2211]
+                - heading "Crown Each Region" [level=4] [ref=e2212]
+                - button "Play Now" [ref=e2213]
+            - link "Crossclimb Crossclimb Unlock A Trivia Ladder Play Now" [ref=e2214] [cursor=pointer]:
+              - /url: https://www.forbes.com/games/crossclimb/
+              - img "Crossclimb" [ref=e2216]
+              - generic [ref=e2217]:
+                - heading "Crossclimb" [level=2] [ref=e2218]
+                - heading "Unlock A Trivia Ladder" [level=4] [ref=e2219]
+                - button "Play Now" [ref=e2220]
+      - generic [ref=e2224]:
+        - heading "Politics" [level=2] [ref=e2226]
+        - generic [ref=e2228]:
+          - generic [ref=e2231]:
+            - link "Why Jared Kushner And Ivanka Trump’s Albanian Resort Plans Are Under Fire" [ref=e2232] [cursor=pointer]:
+              - /url: http://www.forbes.com/sites/alisondurkee/2026/06/03/why-jared-kushner-and-ivanka-trumps-albanian-resort-plans-are-under-fire/
+              - img "Why Jared Kushner And Ivanka Trump’s Albanian Resort Plans Are Under Fire" [ref=e2233]
+            - generic [ref=e2234]:
+              - link "Business" [ref=e2236] [cursor=pointer]:
+                - /url: /business/
+              - generic [ref=e2237]:
+                - heading "Why Jared Kushner And Ivanka Trump’s Albanian Resort Plans Are Under Fire" [level=3] [ref=e2238]:
+                  - link "Why Jared Kushner And Ivanka Trump’s Albanian Resort Plans Are Under Fire" [ref=e2239] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/alisondurkee/2026/06/03/why-jared-kushner-and-ivanka-trumps-albanian-resort-plans-are-under-fire/
+                - link "Ivanka Trump touted the project in a recent podcast, claiming the development would be a “tangible manifestation” of “how I want to live.”" [ref=e2240] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/alisondurkee/2026/06/03/why-jared-kushner-and-ivanka-trumps-albanian-resort-plans-are-under-fire/
+                  - paragraph [ref=e2241]: Ivanka Trump touted the project in a recent podcast, claiming the development would be a “tangible manifestation” of “how I want to live.”
+                - generic [ref=e2243]:
+                  - paragraph [ref=e2244]:
+                    - text: By
+                    - link "Alison Durkee" [ref=e2245] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/alisondurkee/
+                    - text: ","
+                  - paragraph [ref=e2246]: Forbes Staff
+          - generic [ref=e2248]:
+            - generic [ref=e2251]:
+              - link "Graham Platner’s Betting Odds Fall In Maine Senate Race Amid Sexting Scandal" [ref=e2252] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/antoniopequenoiv/2026/06/03/graham-platners-betting-odds-fall-in-maine-senate-race-amid-sexting-scandal/
+                - img "Graham Platner’s Betting Odds Fall In Maine Senate Race Amid Sexting Scandal" [ref=e2253]
+              - generic [ref=e2254]:
+                - link "Business" [ref=e2256] [cursor=pointer]:
+                  - /url: /business/
+                - generic [ref=e2257]:
+                  - heading "Graham Platner’s Betting Odds Fall In Maine Senate Race Amid Sexting Scandal" [level=3] [ref=e2258]:
+                    - link "Graham Platner’s Betting Odds Fall In Maine Senate Race Amid Sexting Scandal" [ref=e2259] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/antoniopequenoiv/2026/06/03/graham-platners-betting-odds-fall-in-maine-senate-race-amid-sexting-scandal/
+                  - generic [ref=e2261]:
+                    - paragraph [ref=e2262]:
+                      - text: By
+                      - link "Antonio Pequeño IV" [ref=e2263] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/antoniopequenoiv/
+                      - text: ","
+                    - paragraph [ref=e2264]: Forbes Staff
+            - generic [ref=e2268]:
+              - link "Business" [ref=e2270] [cursor=pointer]:
+                - /url: /business/
+              - generic [ref=e2271]:
+                - heading "Bessent Lashes Out During Testy Hearing As He Refuses To Explain Trump’s IRS Immunity Deal" [level=3] [ref=e2272]:
+                  - link "Bessent Lashes Out During Testy Hearing As He Refuses To Explain Trump’s IRS Immunity Deal" [ref=e2273] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/alisondurkee/2026/06/03/bessent-lashes-out-during-testy-hearing-as-he-refuses-to-explain-trumps-irs-immunity-deal/
+                - generic [ref=e2275]:
+                  - paragraph [ref=e2276]:
+                    - text: By
+                    - link "Alison Durkee" [ref=e2277] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/alisondurkee/
+                    - text: ","
+                  - paragraph [ref=e2278]: Forbes Staff
+            - generic [ref=e2282]:
+              - link "Business" [ref=e2284] [cursor=pointer]:
+                - /url: /business/
+              - generic [ref=e2285]:
+                - 'heading "California Primaries Too Close To Call: Bass Advances In LA Mayor’s Race" [level=3] [ref=e2286]':
+                  - 'link "California Primaries Too Close To Call: Bass Advances In LA Mayor’s Race" [ref=e2287] [cursor=pointer]':
+                    - /url: http://www.forbes.com/sites/saradorn/2026/06/03/california-primaries-too-close-to-call-bass-advances-in-la-mayors-race/
+                - generic [ref=e2289]:
+                  - paragraph [ref=e2290]:
+                    - text: By
+                    - link "Sara Dorn" [ref=e2291] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/saradorn/
+                    - text: ","
+                  - paragraph [ref=e2292]: Forbes Staff
+            - generic [ref=e2296]:
+              - link "Business" [ref=e2298] [cursor=pointer]:
+                - /url: /business/
+              - generic [ref=e2299]:
+                - heading "Trump’s Pulte Pick For Intelligence Chief Blasted Far And Wide—Top Senate Republican Says ‘We Need Professionals’" [level=3] [ref=e2300]:
+                  - link "Trump’s Pulte Pick For Intelligence Chief Blasted Far And Wide—Top Senate Republican Says ‘We Need Professionals’" [ref=e2301] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/saradorn/2026/06/02/trumps-pulte-pick-for-intelligence-chief-blasted-far-and-wide-top-senate-republican-says-we-need-professionals/
+                - generic [ref=e2303]:
+                  - paragraph [ref=e2304]:
+                    - text: By
+                    - link "Sara Dorn" [ref=e2305] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/saradorn/
+                    - text: ","
+                  - paragraph [ref=e2306]: Forbes Staff
+      - generic [ref=e2310]: Advertisement
+      - generic [ref=e2315]:
+        - generic [ref=e2316]:
+          - heading "Forbes Shorts" [level=2] [ref=e2318]
+          - link "See Forbes Videos" [ref=e2320] [cursor=pointer]:
+            - /url: https://www.forbes.com/video/
+            - text: See Forbes Videos
+            - img [ref=e2321]
+        - generic [ref=e2324]:
+          - generic [ref=e2326]:
+            - generic [ref=e2329]:
+              - button "YoutubeShortsImage he Economic Warning Signs Investors Should Watch Right Now" [ref=e2330] [cursor=pointer]:
+                - generic [ref=e2331]:
+                  - img "YoutubeShortsImage" [ref=e2332]
+                  - img [ref=e2334]
+                - heading "he Economic Warning Signs Investors Should Watch Right Now" [level=3] [ref=e2337]
+              - generic [ref=e2338]:
+                - generic [ref=e2339]:
+                  - img [ref=e2341]
+                  - paragraph [ref=e2344]: 162 views
+                - button "open share menu" [ref=e2346] [cursor=pointer]:
+                  - img [ref=e2347]
+            - generic [ref=e2351]:
+              - 'button "YoutubeShortsImage Oscar Fahlgren: Complexity Is an Investor''s Advantage" [ref=e2352] [cursor=pointer]':
+                - generic [ref=e2353]:
+                  - img "YoutubeShortsImage" [ref=e2354]
+                  - img [ref=e2356]
+                - 'heading "Oscar Fahlgren: Complexity Is an Investor''s Advantage" [level=3] [ref=e2359]'
+              - generic [ref=e2360]:
+                - generic [ref=e2361]:
+                  - img [ref=e2363]
+                  - paragraph [ref=e2366]: 263 views
+                - button "open share menu" [ref=e2368] [cursor=pointer]:
+                  - img [ref=e2369]
+            - generic [ref=e2373]:
+              - button "YoutubeShortsImage How David Beckham Imagined Messi in Pink Before Anyone Else" [ref=e2374] [cursor=pointer]:
+                - generic [ref=e2375]:
+                  - img "YoutubeShortsImage" [ref=e2376]
+                  - img [ref=e2378]
+                - heading "How David Beckham Imagined Messi in Pink Before Anyone Else" [level=3] [ref=e2381]
+              - generic [ref=e2382]:
+                - generic [ref=e2383]:
+                  - img [ref=e2385]
+                  - paragraph [ref=e2388]: 745 views
+                - button "open share menu" [ref=e2390] [cursor=pointer]:
+                  - img [ref=e2391]
+            - generic [ref=e2395]:
+              - 'button "YoutubeShortsImage Investor Ray Dalio: The #1 Investing Mistake Right Now" [ref=e2396] [cursor=pointer]':
+                - generic [ref=e2397]:
+                  - img "YoutubeShortsImage" [ref=e2398]
+                  - img [ref=e2400]
+                - 'heading "Investor Ray Dalio: The #1 Investing Mistake Right Now" [level=3] [ref=e2403]'
+              - generic [ref=e2404]:
+                - generic [ref=e2405]:
+                  - img [ref=e2407]
+                  - paragraph [ref=e2410]: 494 views
+                - button "open share menu" [ref=e2412] [cursor=pointer]:
+                  - img [ref=e2413]
+            - generic [ref=e2417]:
+              - 'button "YoutubeShortsImage Trump Signs Highly Anticipated AI Executive Order: Here’s What It Does" [ref=e2418] [cursor=pointer]':
+                - generic [ref=e2419]:
+                  - img "YoutubeShortsImage" [ref=e2420]
+                  - img [ref=e2422]
+                - 'heading "Trump Signs Highly Anticipated AI Executive Order: Here’s What It Does" [level=3] [ref=e2425]'
+              - generic [ref=e2426]:
+                - generic [ref=e2427]:
+                  - img [ref=e2429]
+                  - paragraph [ref=e2432]: 441 views
+                - button "open share menu" [ref=e2434] [cursor=pointer]:
+                  - img [ref=e2435]
+            - generic [ref=e2439]:
+              - button "YoutubeShortsImage The Four AI Themes Driving Investment Today" [ref=e2440] [cursor=pointer]:
+                - generic [ref=e2441]:
+                  - img "YoutubeShortsImage" [ref=e2442]
+                  - img [ref=e2444]
+                - heading "The Four AI Themes Driving Investment Today" [level=3] [ref=e2447]
+              - generic [ref=e2448]:
+                - generic [ref=e2449]:
+                  - img [ref=e2451]
+                  - paragraph [ref=e2454]: 752 views
+                - button "open share menu" [ref=e2456] [cursor=pointer]:
+                  - img [ref=e2457]
+            - generic [ref=e2461]:
+              - button "YoutubeShortsImage David Beckham on the Recognition He Never Expected" [ref=e2462] [cursor=pointer]:
+                - generic [ref=e2463]:
+                  - img "YoutubeShortsImage" [ref=e2464]
+                  - img [ref=e2466]
+                - heading "David Beckham on the Recognition He Never Expected" [level=3] [ref=e2469]
+              - generic [ref=e2470]:
+                - generic [ref=e2471]:
+                  - img [ref=e2473]
+                  - paragraph [ref=e2476]: 673 views
+                - button "open share menu" [ref=e2478] [cursor=pointer]:
+                  - img [ref=e2479]
+            - generic [ref=e2483]:
+              - 'button "YoutubeShortsImage Mary Callahan Erdoes: Why Sports Is the Antithesis of AI" [ref=e2484] [cursor=pointer]':
+                - generic [ref=e2485]:
+                  - img "YoutubeShortsImage" [ref=e2486]
+                  - img [ref=e2488]
+                - 'heading "Mary Callahan Erdoes: Why Sports Is the Antithesis of AI" [level=3] [ref=e2491]'
+              - generic [ref=e2492]:
+                - generic [ref=e2493]:
+                  - img [ref=e2495]
+                  - paragraph [ref=e2498]: 308 views
+                - button "open share menu" [ref=e2500] [cursor=pointer]:
+                  - img [ref=e2501]
+            - generic [ref=e2505]:
+              - button "YoutubeShortsImage Nvidia’s Jensen Calls Marvell ‘Next Trillion Dollar Company’" [ref=e2506] [cursor=pointer]:
+                - generic [ref=e2507]:
+                  - img "YoutubeShortsImage" [ref=e2508]
+                  - img [ref=e2510]
+                - heading "Nvidia’s Jensen Calls Marvell ‘Next Trillion Dollar Company’" [level=3] [ref=e2513]
+              - generic [ref=e2514]:
+                - generic [ref=e2515]:
+                  - img [ref=e2517]
+                  - paragraph [ref=e2520]: 3.1K views
+                - button "open share menu" [ref=e2522] [cursor=pointer]:
+                  - img [ref=e2523]
+            - generic [ref=e2527]:
+              - button "YoutubeShortsImage Knicks Finals Tickets Cost More Than Manhattan Rent, Mortgages, More" [ref=e2528] [cursor=pointer]:
+                - generic [ref=e2529]:
+                  - img "YoutubeShortsImage" [ref=e2530]
+                  - img [ref=e2532]
+                - heading "Knicks Finals Tickets Cost More Than Manhattan Rent, Mortgages, More" [level=3] [ref=e2535]
+              - generic [ref=e2536]:
+                - generic [ref=e2537]:
+                  - img [ref=e2539]
+                  - paragraph [ref=e2542]: 2K views
+                - button "open share menu" [ref=e2544] [cursor=pointer]:
+                  - img [ref=e2545]
+            - generic [ref=e2549]:
+              - button "YoutubeShortsImage Larry Ellison Passes Jeff Bezos To Become World's Third-Richest Man" [ref=e2550] [cursor=pointer]:
+                - generic [ref=e2551]:
+                  - img "YoutubeShortsImage" [ref=e2552]
+                  - img [ref=e2554]
+                - heading "Larry Ellison Passes Jeff Bezos To Become World's Third-Richest Man" [level=3] [ref=e2557]
+              - generic [ref=e2558]:
+                - generic [ref=e2559]:
+                  - img [ref=e2561]
+                  - paragraph [ref=e2564]: 4K views
+                - button "open share menu" [ref=e2566] [cursor=pointer]:
+                  - img [ref=e2567]
+            - generic [ref=e2571]:
+              - button "YoutubeShortsImage Anthropic Confidentially Files For Its Highly Anticipated IPO" [ref=e2572] [cursor=pointer]:
+                - generic [ref=e2573]:
+                  - img "YoutubeShortsImage" [ref=e2574]
+                  - img [ref=e2576]
+                - heading "Anthropic Confidentially Files For Its Highly Anticipated IPO" [level=3] [ref=e2579]
+              - generic [ref=e2580]:
+                - generic [ref=e2581]:
+                  - img [ref=e2583]
+                  - paragraph [ref=e2586]: 19K views
+                - button "open share menu" [ref=e2588] [cursor=pointer]:
+                  - img [ref=e2589]
+            - generic [ref=e2593]:
+              - button "YoutubeShortsImage Anthropic Is Now Worth More Than OpenAI" [ref=e2594] [cursor=pointer]:
+                - generic [ref=e2595]:
+                  - img "YoutubeShortsImage" [ref=e2596]
+                  - img [ref=e2598]
+                - heading "Anthropic Is Now Worth More Than OpenAI" [level=3] [ref=e2601]
+              - generic [ref=e2602]:
+                - generic [ref=e2603]:
+                  - img [ref=e2605]
+                  - paragraph [ref=e2608]: 3.7K views
+                - button "open share menu" [ref=e2610] [cursor=pointer]:
+                  - img [ref=e2611]
+            - generic [ref=e2615]:
+              - 'button "YoutubeShortsImage Plank Firm: Best Firm Mattress" [ref=e2616] [cursor=pointer]':
+                - generic [ref=e2617]:
+                  - img "YoutubeShortsImage" [ref=e2618]
+                  - img [ref=e2620]
+                - 'heading "Plank Firm: Best Firm Mattress" [level=3] [ref=e2623]'
+              - generic [ref=e2624]:
+                - generic [ref=e2625]:
+                  - img [ref=e2627]
+                  - paragraph [ref=e2630]: 1K views
+                - button "open share menu" [ref=e2632] [cursor=pointer]:
+                  - img [ref=e2633]
+            - generic [ref=e2637]:
+              - button "YoutubeShortsImage Caesars—A Las Vegas Landmark—Will Be Sold For Nearly $6 Billion" [ref=e2638] [cursor=pointer]:
+                - generic [ref=e2639]:
+                  - img "YoutubeShortsImage" [ref=e2640]
+                  - img [ref=e2642]
+                - heading "Caesars—A Las Vegas Landmark—Will Be Sold For Nearly $6 Billion" [level=3] [ref=e2645]
+              - generic [ref=e2646]:
+                - generic [ref=e2647]:
+                  - img [ref=e2649]
+                  - paragraph [ref=e2652]: 4K views
+                - button "open share menu" [ref=e2654] [cursor=pointer]:
+                  - img [ref=e2655]
+            - generic [ref=e2659]:
+              - button "YoutubeShortsImage Micron CEO Becomes A Billionaire Amid Trillion-Dollar Memory Chipmaker Boom" [ref=e2660] [cursor=pointer]:
+                - generic [ref=e2661]:
+                  - img "YoutubeShortsImage" [ref=e2662]
+                  - img [ref=e2664]
+                - heading "Micron CEO Becomes A Billionaire Amid Trillion-Dollar Memory Chipmaker Boom" [level=3] [ref=e2667]
+              - generic [ref=e2668]:
+                - generic [ref=e2669]:
+                  - img [ref=e2671]
+                  - paragraph [ref=e2674]: 10.4K views
+                - button "open share menu" [ref=e2676] [cursor=pointer]:
+                  - img [ref=e2677]
+            - generic [ref=e2681]:
+              - button "YoutubeShortsImage Robinhood Will Allow Users’ AI Agents To Trade Stocks" [ref=e2682] [cursor=pointer]:
+                - generic [ref=e2683]:
+                  - img "YoutubeShortsImage" [ref=e2684]
+                  - img [ref=e2686]
+                - heading "Robinhood Will Allow Users’ AI Agents To Trade Stocks" [level=3] [ref=e2689]
+              - generic [ref=e2690]:
+                - generic [ref=e2691]:
+                  - img [ref=e2693]
+                  - paragraph [ref=e2696]: 6.3K views
+                - button "open share menu" [ref=e2698] [cursor=pointer]:
+                  - img [ref=e2699]
+            - generic [ref=e2703]:
+              - button "YoutubeShortsImage Bookshop.org Wants To Become The Anti-Amazon" [ref=e2704] [cursor=pointer]:
+                - generic [ref=e2705]:
+                  - img "YoutubeShortsImage" [ref=e2706]
+                  - img [ref=e2708]
+                - heading "Bookshop.org Wants To Become The Anti-Amazon" [level=3] [ref=e2711]
+              - generic [ref=e2712]:
+                - generic [ref=e2713]:
+                  - img [ref=e2715]
+                  - paragraph [ref=e2718]: 2.8K views
+                - button "open share menu" [ref=e2720] [cursor=pointer]:
+                  - img [ref=e2721]
+            - generic [ref=e2725]:
+              - button "YoutubeShortsImage Micron Joins The Trillion-Dollar Club After Surging 18% Tuesday" [ref=e2726] [cursor=pointer]:
+                - generic [ref=e2727]:
+                  - img "YoutubeShortsImage" [ref=e2728]
+                  - img [ref=e2730]
+                - heading "Micron Joins The Trillion-Dollar Club After Surging 18% Tuesday" [level=3] [ref=e2733]
+              - generic [ref=e2734]:
+                - generic [ref=e2735]:
+                  - img [ref=e2737]
+                  - paragraph [ref=e2740]: 23.3K views
+                - button "open share menu" [ref=e2742] [cursor=pointer]:
+                  - img [ref=e2743]
+            - generic [ref=e2747]:
+              - button "YoutubeShortsImage Nyjah Huston Talks Shop" [ref=e2748] [cursor=pointer]:
+                - generic [ref=e2749]:
+                  - img "YoutubeShortsImage" [ref=e2750]
+                  - img [ref=e2752]
+                - heading "Nyjah Huston Talks Shop" [level=3] [ref=e2755]
+              - generic [ref=e2756]:
+                - generic [ref=e2757]:
+                  - img [ref=e2759]
+                  - paragraph [ref=e2762]: 4.8K views
+                - button "open share menu" [ref=e2764] [cursor=pointer]:
+                  - img [ref=e2765]
+          - tablist "Slider Pagination" [ref=e2767]
+        - generic [ref=e2777]:
+          - button [disabled] [ref=e2778]:
+            - img [ref=e2780]
+          - button [ref=e2782] [cursor=pointer]:
+            - img [ref=e2784]
+      - generic [ref=e2789]:
+        - heading "Reviews" [level=2] [ref=e2791]
+        - generic [ref=e2793]:
+          - generic [ref=e2797]:
+            - link "Forbes Vetted" [ref=e2799] [cursor=pointer]:
+              - /url: /vetted/
+            - generic [ref=e2800]:
+              - heading "The 7 Best Bluetooth Speakers, After Testing 25 Contenders" [level=3] [ref=e2801]:
+                - link "The 7 Best Bluetooth Speakers, After Testing 25 Contenders" [ref=e2802] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/forbes-personal-shopper/article/best-bluetooth-speakers/
+              - generic [ref=e2804]:
+                - paragraph [ref=e2805]:
+                  - text: By
+                  - link "Rebecca Isaacs" [ref=e2806] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/forbes-personal-shopper/people/rebecca-isaacs/
+                  - text: ","
+                - paragraph [ref=e2807]: Tech & Electronics Editor
+          - generic [ref=e2811]:
+            - link "Forbes Vetted" [ref=e2813] [cursor=pointer]:
+              - /url: /vetted/
+            - generic [ref=e2814]:
+              - heading "The Best Stroller Wagons We Tested At The Beach, Theme Parks And Everywhere In-Between" [level=3] [ref=e2815]:
+                - link "The Best Stroller Wagons We Tested At The Beach, Theme Parks And Everywhere In-Between" [ref=e2816] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/forbes-personal-shopper/article/best-stroller-wagon/
+              - generic [ref=e2818]:
+                - paragraph [ref=e2819]:
+                  - text: By
+                  - link "Alicia Betz" [ref=e2820] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/aliciabetz/
+                  - text: ","
+                - paragraph [ref=e2821]: Commerce Writer, Baby & Kids
+          - generic [ref=e2825]:
+            - link "Forbes Vetted" [ref=e2827] [cursor=pointer]:
+              - /url: /vetted/
+            - generic [ref=e2828]:
+              - heading "The 13 Best Men’s Colognes, From Everyday Staples To Signature Scents" [level=3] [ref=e2829]:
+                - link "The 13 Best Men’s Colognes, From Everyday Staples To Signature Scents" [ref=e2830] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/forbes-personal-shopper/article/best-cologne-for-men/
+              - generic [ref=e2832]:
+                - paragraph [ref=e2833]:
+                  - text: By
+                  - link "Molly Calhoun" [ref=e2834] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/forbes-personal-shopper/people/molly-calhoun/
+                  - text: ","
+                - paragraph [ref=e2835]: Writer
+          - generic [ref=e2839]:
+            - link "Hollywood & Entertainment" [ref=e2841] [cursor=pointer]:
+              - /url: /hollywood-entertainment/
+            - generic [ref=e2842]:
+              - heading "Netflix’s ‘K-Pops!’ Movie Has A Big Rotten Tomatoes, Metacritic Gap" [level=3] [ref=e2843]:
+                - link "Netflix’s ‘K-Pops!’ Movie Has A Big Rotten Tomatoes, Metacritic Gap" [ref=e2844] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/jeffbenjamin/2026/05/29/netflixs-k-pops-movie-has-a-big-rotten-tomatoes-metacritic-gap/
+              - generic [ref=e2846]:
+                - paragraph [ref=e2847]:
+                  - text: By
+                  - link "Jeff Benjamin" [ref=e2848] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/jeffbenjamin/
+                  - text: ","
+                - paragraph [ref=e2849]: Senior Contributor
+      - generic [ref=e2851]:
+        - generic [ref=e2853]:
+          - heading "Leadership" [level=2] [ref=e2855]:
+            - link "Leadership" [ref=e2856] [cursor=pointer]:
+              - /url: https://www.forbes.com/leadership/
+          - generic [ref=e2858]:
+            - generic [ref=e2861]:
+              - link "Gaining Visibility In The AI Search Era" [ref=e2862] [cursor=pointer]:
+                - /url: http://www.forbes.com/sites/cmo/2026/06/03/gaining-visibility-in-the-ai-search-era/
+                - img "Gaining Visibility In The AI Search Era" [ref=e2863]
+              - generic [ref=e2864]:
+                - link "Newsletters" [ref=e2866] [cursor=pointer]:
+                  - /url: /newsletters-old/
+                - generic [ref=e2867]:
+                  - heading "Gaining Visibility In The AI Search Era" [level=3] [ref=e2868]:
+                    - link "Gaining Visibility In The AI Search Era" [ref=e2869] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/cmo/2026/06/03/gaining-visibility-in-the-ai-search-era/
+                  - 'link "Also In The Forbes CMO Newsletter: Shoppers Like Help From AI, But Prefer To Stay In Control; Patagonia’s Trademark Battle Against A Climate Activist Drag Queen" [ref=e2870] [cursor=pointer]':
+                    - /url: http://www.forbes.com/sites/cmo/2026/06/03/gaining-visibility-in-the-ai-search-era/
+                    - paragraph [ref=e2871]: "Also In The Forbes CMO Newsletter: Shoppers Like Help From AI, But Prefer To Stay In Control; Patagonia’s Trademark Battle Against A Climate Activist Drag Queen"
+                  - generic [ref=e2872]:
+                    - generic [ref=e2873]:
+                      - paragraph [ref=e2874]:
+                        - text: By
+                        - link "Megan Poinski" [ref=e2875] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/meganpoinski/
+                        - text: ","
+                      - paragraph [ref=e2876]: Forbes Staff
+                    - generic [ref=e2877]:
+                      - paragraph [ref=e2878]:
+                        - text: and
+                        - link "CMO" [ref=e2879] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/cmo/
+                        - text: ","
+                      - paragraph [ref=e2880]: Forbes Staff
+            - generic [ref=e2882]:
+              - generic [ref=e2885]:
+                - link "America’s Top Women Lawyers On Career Success, AI, And Raising The Bar" [ref=e2886] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/lianejackson/2026/06/03/americas-top-women-lawyers-on-career-success-ai-and-raising-the-bar/
+                  - img "America’s Top Women Lawyers On Career Success, AI, And Raising The Bar" [ref=e2887]
+                - generic [ref=e2888]:
+                  - link "Law" [ref=e2890] [cursor=pointer]:
+                    - /url: /law/
+                  - generic [ref=e2891]:
+                    - heading "America’s Top Women Lawyers On Career Success, AI, And Raising The Bar" [level=3] [ref=e2892]:
+                      - link "America’s Top Women Lawyers On Career Success, AI, And Raising The Bar" [ref=e2893] [cursor=pointer]:
+                        - /url: http://www.forbes.com/sites/lianejackson/2026/06/03/americas-top-women-lawyers-on-career-success-ai-and-raising-the-bar/
+                    - generic [ref=e2895]:
+                      - paragraph [ref=e2896]:
+                        - text: By
+                        - link "Liane Jackson" [ref=e2897] [cursor=pointer]:
+                          - /url: https://www.forbes.com/sites/lianejackson/
+                        - text: ","
+                      - paragraph [ref=e2898]: Forbes Staff
+              - generic [ref=e2902]:
+                - link "Leadership Strategies" [ref=e2904] [cursor=pointer]:
+                  - /url: /leadership-strategy/
+                - generic [ref=e2905]:
+                  - heading "Immigrants Are Founders Of Most U.S. Billion-Dollar Companies" [level=3] [ref=e2906]:
+                    - link "Immigrants Are Founders Of Most U.S. Billion-Dollar Companies" [ref=e2907] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/stuartanderson/2026/06/03/immigrants-are-founders-of-most-us-billion-dollar-companies/
+                  - generic [ref=e2909]:
+                    - paragraph [ref=e2910]:
+                      - text: By
+                      - link "Stuart Anderson" [ref=e2911] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/stuartanderson/
+                      - text: ","
+                    - paragraph [ref=e2912]: Senior Contributor
+              - generic [ref=e2916]:
+                - link "Careers" [ref=e2918] [cursor=pointer]:
+                  - /url: /careers/
+                - generic [ref=e2919]:
+                  - heading "10 Fastest Jobs To Land In 2026—And The Ones Taking The Longest" [level=3] [ref=e2920]:
+                    - link "10 Fastest Jobs To Land In 2026—And The Ones Taking The Longest" [ref=e2921] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/bryanrobinson/2026/06/03/10-fastest-jobs-to-land-in-2026-and-the-ones-taking-the-longest/
+                  - generic [ref=e2923]:
+                    - paragraph [ref=e2924]:
+                      - text: By
+                      - link "Bryan Robinson, Ph.D." [ref=e2925] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/bryanrobinson/
+                      - text: ","
+                    - paragraph [ref=e2926]: Senior Contributor
+        - generic [ref=e2928]:
+          - heading "Careers" [level=2] [ref=e2930]
+          - generic [ref=e2932]:
+            - generic [ref=e2936]:
+              - link "Careers" [ref=e2938] [cursor=pointer]:
+                - /url: /careers/
+              - generic [ref=e2939]:
+                - heading "The Career Skills AI Can’t Replace, According To AMD CEO Lisa Su" [level=3] [ref=e2940]:
+                  - link "The Career Skills AI Can’t Replace, According To AMD CEO Lisa Su" [ref=e2941] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/courtney-connley-hampton/2026/06/02/the-career-skills-ai-cant-replace-according-to-amd-ceo-lisa-su/
+                - generic [ref=e2942]:
+                  - generic [ref=e2943]:
+                    - paragraph [ref=e2944]:
+                      - text: By
+                      - link "Courtney Connley-Hampton" [ref=e2945] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/courtney-connley-hampton/
+                      - text: ","
+                    - paragraph [ref=e2946]: Writer
+                  - generic [ref=e2947]:
+                    - paragraph [ref=e2948]:
+                      - text: and
+                      - link "Careers" [ref=e2949] [cursor=pointer]:
+                        - /url: https://www.forbes.com/sites/careersnewsletter/
+                      - text: ","
+                    - paragraph [ref=e2950]: Forbes Staff
+            - generic [ref=e2954]:
+              - link "Careers" [ref=e2956] [cursor=pointer]:
+                - /url: /careers/
+              - generic [ref=e2957]:
+                - heading "AMD CEO Lisa Su Tells Graduates That AI Won’t Decide The Future—People Will" [level=3] [ref=e2958]:
+                  - link "AMD CEO Lisa Su Tells Graduates That AI Won’t Decide The Future—People Will" [ref=e2959] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/courtney-connley-hampton/2026/05/29/amd-ceo-lisa-su-tells-graduates-that-ai-wont-decide-the-future-people-will/
+                - generic [ref=e2961]:
+                  - paragraph [ref=e2962]:
+                    - text: By
+                    - link "Courtney Connley-Hampton" [ref=e2963] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/courtney-connley-hampton/
+                    - text: ","
+                  - paragraph [ref=e2964]: Writer
+            - generic [ref=e2968]:
+              - link "Education" [ref=e2970] [cursor=pointer]:
+                - /url: /education/
+              - generic [ref=e2971]:
+                - heading "5 Tips For Picking A College And A Major In The Age Of AI" [level=3] [ref=e2972]:
+                  - link "5 Tips For Picking A College And A Major In The Age Of AI" [ref=e2973] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/lisachambers/2026/05/28/5-tips-for-picking-a-college-and-a-major-in-the-age-of-ai/
+                - generic [ref=e2975]:
+                  - paragraph [ref=e2976]:
+                    - text: By
+                    - link "Lisa Chambers" [ref=e2977] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/lisachambers/
+                    - text: ","
+                  - paragraph [ref=e2978]: Staff Writer
+            - generic [ref=e2982]:
+              - link "Careers" [ref=e2984] [cursor=pointer]:
+                - /url: /careers/
+              - generic [ref=e2985]:
+                - heading "More Gen Z Workers Are Talking Openly About Pay—And Financial Stress" [level=3] [ref=e2986]:
+                  - link "More Gen Z Workers Are Talking Openly About Pay—And Financial Stress" [ref=e2987] [cursor=pointer]:
+                    - /url: http://www.forbes.com/sites/courtney-connley-hampton/2026/05/27/more-gen-z-workers-are-talking-openly-about-pay-and-financial-stress/
+                - generic [ref=e2989]:
+                  - paragraph [ref=e2990]:
+                    - text: By
+                    - link "Courtney Connley-Hampton" [ref=e2991] [cursor=pointer]:
+                      - /url: https://www.forbes.com/sites/courtney-connley-hampton/
+                    - text: ","
+                  - paragraph [ref=e2992]: Writer
+      - generic [ref=e2996]:
+        - heading "AI" [level=2] [ref=e2998]
+        - generic [ref=e3000]:
+          - generic [ref=e3004]:
+            - link "Newsletters" [ref=e3006] [cursor=pointer]:
+              - /url: /newsletters-old/
+            - generic [ref=e3007]:
+              - heading "Meta’s AI Gave Hackers Keys To An Obama Instagram Account" [level=3] [ref=e3008]:
+                - link "Meta’s AI Gave Hackers Keys To An Obama Instagram Account" [ref=e3009] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/the-wiretap/2026/06/02/metas-ai-gave-hackers-keys-to-nstagram-accounts/
+              - generic [ref=e3011]:
+                - paragraph [ref=e3012]:
+                  - text: By
+                  - link "Thomas Brewster" [ref=e3013] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/thomasbrewster/
+                  - text: ","
+                - paragraph [ref=e3014]: Forbes Staff
+          - generic [ref=e3018]:
+            - link "Innovation" [ref=e3020] [cursor=pointer]:
+              - /url: /innovation/
+            - generic [ref=e3021]:
+              - heading "Fortunes Of Anthropic’s Seven Cofounders More Than Double After Blockbuster Fundraise" [level=3] [ref=e3022]:
+                - link "Fortunes Of Anthropic’s Seven Cofounders More Than Double After Blockbuster Fundraise" [ref=e3023] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/richardnieva/2026/05/29/anthropics-cofounders-worth/
+              - generic [ref=e3025]:
+                - paragraph [ref=e3026]:
+                  - text: By
+                  - link "Richard Nieva" [ref=e3027] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/richardnieva/
+                  - text: ","
+                - paragraph [ref=e3028]: Senior Writer
+          - generic [ref=e3032]:
+            - link "Business" [ref=e3034] [cursor=pointer]:
+              - /url: /business/
+            - generic [ref=e3035]:
+              - heading "Anthropic Is Now Worth Almost $1 Trillion—More Than OpenAI" [level=3] [ref=e3036]:
+                - link "Anthropic Is Now Worth Almost $1 Trillion—More Than OpenAI" [ref=e3037] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/antoniopequenoiv/2026/05/28/anthropic-is-now-worth-almost-1-trillion-more-than-openai/
+              - generic [ref=e3039]:
+                - paragraph [ref=e3040]:
+                  - text: By
+                  - link "Antonio Pequeño IV" [ref=e3041] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/antoniopequenoiv/
+                  - text: ","
+                - paragraph [ref=e3042]: Forbes Staff
+          - generic [ref=e3046]:
+            - link "Innovation" [ref=e3048] [cursor=pointer]:
+              - /url: /innovation/
+            - generic [ref=e3049]:
+              - heading "AI Insurance Startup Corgi Doubles Valuation To $2.6 Billion In Weeks" [level=3] [ref=e3050]:
+                - link "AI Insurance Startup Corgi Doubles Valuation To $2.6 Billion In Weeks" [ref=e3051] [cursor=pointer]:
+                  - /url: http://www.forbes.com/sites/richardnieva/2026/05/28/corgi-doubles-valuation/
+              - generic [ref=e3053]:
+                - paragraph [ref=e3054]:
+                  - text: By
+                  - link "Richard Nieva" [ref=e3055] [cursor=pointer]:
+                    - /url: https://www.forbes.com/sites/richardnieva/
+                  - text: ","
+                - paragraph [ref=e3056]: Senior Writer
+      - generic [ref=e3060]:
+        - heading "Forbes Advisor" [level=2] [ref=e3062]
+        - generic [ref=e3064]:
+          - generic [ref=e3067]:
+            - 'link "10 Best Travel Insurance Companies: Expert-Rated" [ref=e3068] [cursor=pointer]':
+              - /url: https://www.forbes.com/advisor/travel-insurance/best-travel-insurance/
+              - 'img "10 Best Travel Insurance Companies: Expert-Rated" [ref=e3069]'
+            - generic [ref=e3070]:
+              - link "Forbes Advisor" [ref=e3072] [cursor=pointer]:
+                - /url: https://www.forbes.com/advisor/
+              - 'heading "10 Best Travel Insurance Companies: Expert-Rated" [level=3] [ref=e3074]':
+                - 'link "10 Best Travel Insurance Companies: Expert-Rated" [ref=e3075] [cursor=pointer]':
+                  - /url: https://www.forbes.com/advisor/travel-insurance/best-travel-insurance/
+          - generic [ref=e3077]:
+            - generic [ref=e3080]:
+              - 'link "The American Express Platinum Review: Worth The Splurge Or Just A Shiny Hunk Of Metal?" [ref=e3081] [cursor=pointer]':
+                - /url: https://www.forbes.com/advisor/credit-cards/reviews/american-express-platinum/?utm_campaign=amex_platinum_forbes
+                - 'img "The American Express Platinum Review: Worth The Splurge Or Just A Shiny Hunk Of Metal?" [ref=e3082]'
+              - generic [ref=e3083]:
+                - link "Forbes Advisor" [ref=e3085] [cursor=pointer]:
+                  - /url: https://www.forbes.com/advisor/
+                - 'heading "The American Express Platinum Review: Worth The Splurge Or Just A Shiny Hunk Of Metal?" [level=3] [ref=e3087]':
+                  - 'link "The American Express Platinum Review: Worth The Splurge Or Just A Shiny Hunk Of Metal?" [ref=e3088] [cursor=pointer]':
+                    - /url: https://www.forbes.com/advisor/credit-cards/reviews/american-express-platinum/?utm_campaign=amex_platinum_forbes
+            - generic [ref=e3092]:
+              - link "Forbes Advisor" [ref=e3094] [cursor=pointer]:
+                - /url: https://www.forbes.com/advisor/
+              - 'heading "American Express Business Platinum Card Review: Ultimate Business Travel Card?" [level=3] [ref=e3096]':
+                - 'link "American Express Business Platinum Card Review: Ultimate Business Travel Card?" [ref=e3097] [cursor=pointer]':
+                  - /url: https://www.forbes.com/advisor/credit-cards/reviews/business-platinum-card-from-american-express/?utm_campaign=amex_platinum_forbes
+            - generic [ref=e3101]:
+              - link "Forbes Advisor" [ref=e3103] [cursor=pointer]:
+                - /url: https://www.forbes.com/advisor/
+              - heading "7 Best Car Insurance Companies" [level=3] [ref=e3105]:
+                - link "7 Best Car Insurance Companies" [ref=e3106] [cursor=pointer]:
+                  - /url: https://www.forbes.com/advisor/car-insurance/best-car-insurance-companies/
+            - generic [ref=e3110]:
+              - link "Forbes Advisor" [ref=e3112] [cursor=pointer]:
+                - /url: https://www.forbes.com/advisor/
+              - heading "Best Pet Insurance Companies" [level=3] [ref=e3114]:
+                - link "Best Pet Insurance Companies" [ref=e3115] [cursor=pointer]:
+                  - /url: https://www.forbes.com/advisor/pet-insurance/best-pet-insurance/
+    - contentinfo [ref=e3116]:
+      - generic [ref=e3117]:
+        - link "Forbes Homepage Link" [ref=e3118] [cursor=pointer]:
+          - /url: https://www.forbes.com/
+          - img [ref=e3119]
+        - generic [ref=e3121]:
+          - link "Billionaires" [ref=e3122] [cursor=pointer]:
+            - /url: https://www.forbes.com/worlds-billionaires/
+          - link "Innovation" [ref=e3123] [cursor=pointer]:
+            - /url: https://www.forbes.com/innovation/
+          - link "Leadership" [ref=e3124] [cursor=pointer]:
+            - /url: https://www.forbes.com/leadership/
+          - link "Money" [ref=e3125] [cursor=pointer]:
+            - /url: https://www.forbes.com/money/
+          - link "Business" [ref=e3126] [cursor=pointer]:
+            - /url: https://www.forbes.com/business/
+          - link "Small Business" [ref=e3127] [cursor=pointer]:
+            - /url: https://www.forbes.com/small-business/
+          - link "Lifestyle" [ref=e3128] [cursor=pointer]:
+            - /url: https://www.forbes.com/lifestyle/
+          - link "Vetted" [ref=e3129] [cursor=pointer]:
+            - /url: https://www.forbes.com/vetted/
+          - link "Real Estate" [ref=e3130] [cursor=pointer]:
+            - /url: https://www.forbes.com/real-estate/
+          - link "Lists" [ref=e3131] [cursor=pointer]:
+            - /url: https://www.forbes.com/lists/list-directory/
+          - link "Advisor" [ref=e3132] [cursor=pointer]:
+            - /url: https://www.forbes.com/advisor/
+      - generic [ref=e3133]:
+        - generic [ref=e3134]:
+          - generic [ref=e3136]:
+            - paragraph [ref=e3137]: Subscribe to Daily Newsletter
+            - paragraph [ref=e3138]: Our best stories, exclusive reporting and Forbes perspectives on the day’s top news.
+            - generic [ref=e3139]:
+              - generic [ref=e3141]:
+                - textbox [ref=e3142]:
+                  - /placeholder: " "
+                - generic: Email Address
+              - button "Sign Up" [disabled] [ref=e3143]
+            - generic [ref=e3144]:
+              - text: By signing up, you agree to receive this newsletter, other updates about Forbes and its affiliates’ offerings, our
+              - link "Terms of Service" [ref=e3145] [cursor=pointer]:
+                - /url: https://www.forbes.com/terms-and-conditions
+              - text: (including resolving disputes on an individual basis via arbitration), and you acknowledge our
+              - link "Privacy Statement" [ref=e3146] [cursor=pointer]:
+                - /url: https://www.forbes.com/privacy
+              - text: . Forbes is protected by reCAPTCHA, and the Google
+              - link "Privacy Policy" [ref=e3147] [cursor=pointer]:
+                - /url: https://policies.google.com/privacy
+              - text: and
+              - link "Terms of Service" [ref=e3148] [cursor=pointer]:
+                - /url: https://policies.google.com/terms
+              - text: apply.
+          - generic [ref=e3149]:
+            - link "Forbes Magazine Cover" [ref=e3150] [cursor=pointer]:
+              - /url: https://www.forbes.com/forbes-magazine/
+              - img "Forbes Magazine Cover" [ref=e3151]
+            - link "Forbes Magazine Cover" [ref=e3152] [cursor=pointer]:
+              - /url: https://www.forbes.com/forbesasia/
+              - img "Forbes Magazine Cover" [ref=e3153]
+            - link "Forbes Magazine Cover" [ref=e3154] [cursor=pointer]:
+              - /url: https://www.forbes.com/forbeslife/
+              - img "Forbes Magazine Cover" [ref=e3155]
+          - generic [ref=e3156]:
+            - 'link "Forbes Magazine: 1-Year for $20" [ref=e3157] [cursor=pointer]':
+              - /url: https://subs.forbesmagazine.com/pubs/B4/FRB/Forbesmag-1-year-for-20.jsp?cds_page_id=246818&cds_mag_code=FRB&id=1759171750877&lsid=52721349108081726&vid=1
+              - text: "Forbes Magazine: 1-Year for $20"
+              - img [ref=e3159]
+            - link "Subscriber Services" [ref=e3161] [cursor=pointer]:
+              - /url: http://www.forbesmagazine.com/
+              - text: Subscriber Services
+              - img [ref=e3163]
+            - link "Gift Subscription" [ref=e3165] [cursor=pointer]:
+              - /url: https://subs.forbesmagazine.com/loc/FRB/IZEG101
+              - text: Gift Subscription
+              - img [ref=e3167]
+          - generic [ref=e3169]:
+            - heading "Forbes Books" [level=2] [ref=e3170]
+            - generic [ref=e3171]:
+              - link "Forbes Book Cover" [ref=e3172] [cursor=pointer]:
+                - /url: https://amzn.to/4sWrjN6
+                - img "Forbes Book Cover" [ref=e3173]
+              - link "Forbes Book Cover" [ref=e3174] [cursor=pointer]:
+                - /url: https://amzn.to/47F8zsU
+                - img "Forbes Book Cover" [ref=e3175]
+              - link "Forbes Book Cover" [ref=e3176] [cursor=pointer]:
+                - /url: https://amzn.to/4dxLzj9
+                - img "Forbes Book Cover" [ref=e3177]
+              - link "Forbes Book Cover" [ref=e3178] [cursor=pointer]:
+                - /url: https://amzn.to/41OWwWj
+                - img "Forbes Book Cover" [ref=e3179]
+          - generic [ref=e3180]:
+            - heading "Connect with Us" [level=2] [ref=e3181]
+            - generic [ref=e3182]:
+              - link "footer connect with us button" [ref=e3183] [cursor=pointer]:
+                - /url: https://www.facebook.com/forbes/
+                - img [ref=e3185]
+              - link "footer connect with us button" [ref=e3187] [cursor=pointer]:
+                - /url: https://x.com/Forbes
+                - img [ref=e3189]
+              - link "footer connect with us button" [ref=e3191] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/forbes-magazine
+                - img [ref=e3193]
+              - link "footer connect with us button" [ref=e3195] [cursor=pointer]:
+                - /url: mailto:readers@forbes.com
+                - img [ref=e3197]
+        - generic [ref=e3199]:
+          - generic [ref=e3200]:
+            - heading "Company Info" [level=2] [ref=e3201]
+            - generic [ref=e3202]:
+              - link "Editorial Values And Standards" [ref=e3204] [cursor=pointer]:
+                - /url: https://www.forbes.com/sites/forbesstaff/article/forbes-editorial-values-and-standards/
+              - link "Advertise" [ref=e3206] [cursor=pointer]:
+                - /url: https://www.forbes.com/connect/media-kit/
+              - link "Forbes Careers" [ref=e3208] [cursor=pointer]:
+                - /url: https://www.forbes.com/careers-at-forbes/
+              - link "Forbes Press Room" [ref=e3210] [cursor=pointer]:
+                - /url: https://www.forbes.com/pr/
+              - link "Forbes Licensing & Syndication" [ref=e3212] [cursor=pointer]:
+                - /url: https://www.forbes.com/connect/content-partnerships/
+              - link "Forbes Quote of the Day" [ref=e3214] [cursor=pointer]:
+                - /url: https://www.forbes.com/quotes/
+              - link "Contact Us" [ref=e3216] [cursor=pointer]:
+                - /url: https://www.forbes.com/contact/
+              - 'link "Machine Readable File: Transparency in Coverage" [ref=e3218] [cursor=pointer]':
+                - /url: https://health1.aetna.com/app/public/#/one/insurerCode=AETNACVS_I&brandCode=ALICSI/machine-readable-transparency-in-coverage?searchTerm=110323819&lock=true
+              - link "Sitemap" [ref=e3220] [cursor=pointer]:
+                - /url: https://www.forbes.com/fdc/sitemap.html
+              - link "Send Us Feedback" [ref=e3222] [cursor=pointer]:
+                - /url: mailto:feedback@forbes.com
+              - link "Send a Secure Tip to Forbes" [ref=e3224] [cursor=pointer]:
+                - /url: https://www.forbes.com/tips/
+              - link "Who We Are" [ref=e3226] [cursor=pointer]:
+                - /url: https://www.forbes.com/connect/who-we-are/
+          - generic [ref=e3227]:
+            - heading "Products" [level=2] [ref=e3228]
+            - generic [ref=e3229]:
+              - link "Forbes Magazine" [ref=e3231] [cursor=pointer]:
+                - /url: https://www.forbesmagazine.com/
+              - link "Forbes Books" [ref=e3233] [cursor=pointer]:
+                - /url: https://forbesbooks.com/
+              - link "Forbes Books Audio" [ref=e3235] [cursor=pointer]:
+                - /url: https://forbesbooksaudio.com/
+              - link "Forbes Insights" [ref=e3237] [cursor=pointer]:
+                - /url: https://www.forbes.com/connect/content-solutions/forbes-insights/
+              - link "Reprints, Permissions & Licensing" [ref=e3239] [cursor=pointer]:
+                - /url: http://forbesreprints.magreprints.com/
+              - link "Forbes Newsfeeds" [ref=e3241] [cursor=pointer]:
+                - /url: https://www.forbes.com/connect/content-partnerships/
+              - link "Forbes Vetted" [ref=e3243] [cursor=pointer]:
+                - /url: https://www.forbes.com/vetted/
+              - link "Forbes Advisor" [ref=e3245] [cursor=pointer]:
+                - /url: https://www.forbes.com/advisor/
+              - link "Forbes Global Properties" [ref=e3247] [cursor=pointer]:
+                - /url: https://www.forbesglobalproperties.com/
+              - link "Forbes Global Talent" [ref=e3249] [cursor=pointer]:
+                - /url: https://forbesglobaltalent.com/
+              - link "Forbes Custom" [ref=e3251] [cursor=pointer]:
+                - /url: https://www.forbes.com/connect/forbes-custom/
+              - link "Forbes Accolades" [ref=e3253] [cursor=pointer]:
+                - /url: https://www.forbes.com/accolades/
+          - generic [ref=e3254]:
+            - heading "Forbes Councils" [level=2] [ref=e3255]
+            - generic [ref=e3256]:
+              - link "Forbes Agency Council" [ref=e3258] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbesagencycouncil
+              - link "Forbes Business Council" [ref=e3260] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbesbusinesscouncil
+              - link "Forbes Business Development Council" [ref=e3262] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbesbizdevcouncil
+              - link "Forbes Coaches Council" [ref=e3264] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbescoachescouncil
+              - link "Forbes Communications Council" [ref=e3266] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbescommunicationscouncil
+              - link "Forbes Finance Council" [ref=e3268] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbesfinancecouncil
+              - link "Forbes Human Resources Council" [ref=e3270] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbeshumanresourcescouncil
+              - link "Forbes Nonprofit Council" [ref=e3272] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbesnonprofitcouncil
+              - link "Forbes Technology Council" [ref=e3274] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbestechcouncil
+          - generic [ref=e3275]:
+            - heading "Conferences" [level=2] [ref=e3276]
+            - link "ForbesLive Events" [ref=e3279] [cursor=pointer]:
+              - /url: https://www.forbes.com/connect/events-2/
+          - generic [ref=e3280]:
+            - heading "Education" [level=2] [ref=e3281]
+            - link "University of Arizona Global Campus" [ref=e3284] [cursor=pointer]:
+              - /url: https://www.uagc.edu/forbes-school-of-business-and-technology
+          - generic [ref=e3285]:
+            - heading "Forbes Licensees" [level=2] [ref=e3286]
+            - generic [ref=e3287]:
+              - link "Forbes Africa" [ref=e3289] [cursor=pointer]:
+                - /url: http://www.forbesafrica.com/
+              - link "Forbes Afrique" [ref=e3291] [cursor=pointer]:
+                - /url: https://www.forbesafrique.com/
+              - link "Forbes Argentina" [ref=e3293] [cursor=pointer]:
+                - /url: http://www.forbesargentina.com/
+              - link "Forbes Australia" [ref=e3295] [cursor=pointer]:
+                - /url: https://www.forbes.com.au/
+              - link "Forbes Austria" [ref=e3297] [cursor=pointer]:
+                - /url: https://www.forbes.at/
+              - link "Forbes Belgium" [ref=e3299] [cursor=pointer]:
+                - /url: https://www.forbes.be/
+              - link "Forbes Bosnia and Herzegovina" [ref=e3301] [cursor=pointer]:
+                - /url: https://forbes.n1info.ba/
+              - link "Forbes Brazil" [ref=e3303] [cursor=pointer]:
+                - /url: https://www.forbes.com.br
+              - link "Forbes Bulgaria" [ref=e3305] [cursor=pointer]:
+                - /url: http://forbesbulgaria.com/
+              - link "Forbes Central America" [ref=e3307] [cursor=pointer]:
+                - /url: https://forbescentroamerica.com/
+              - link "Forbes Chile" [ref=e3309] [cursor=pointer]:
+                - /url: https://forbes.cl/
+              - link "Forbes China" [ref=e3311] [cursor=pointer]:
+                - /url: https://www.forbeschina.com
+              - link "Forbes Colombia" [ref=e3313] [cursor=pointer]:
+                - /url: https://forbes.co/
+              - link "Forbes Croatia" [ref=e3315] [cursor=pointer]:
+                - /url: https://forbes.n1info.hr/
+              - link "Forbes Czech Republic" [ref=e3317] [cursor=pointer]:
+                - /url: http://www.forbes.cz/
+              - link "Forbes Dominican Republic" [ref=e3319] [cursor=pointer]:
+                - /url: https://forbes.do/
+              - link "Forbes Ecuador" [ref=e3321] [cursor=pointer]:
+                - /url: https://www.forbes.com.ec/
+              - link "Forbes Georgia" [ref=e3323] [cursor=pointer]:
+                - /url: http://forbes.ge
+              - link "Forbes Greece" [ref=e3325] [cursor=pointer]:
+                - /url: https://www.capital.gr/forbes
+              - link "Forbes Hungary" [ref=e3327] [cursor=pointer]:
+                - /url: https://forbes.hu/
+              - link "Forbes India" [ref=e3329] [cursor=pointer]:
+                - /url: http://www.forbesindia.com/
+              - link "Forbes Israel" [ref=e3331] [cursor=pointer]:
+                - /url: https://forbes.co.il/
+              - link "Forbes Italy" [ref=e3333] [cursor=pointer]:
+                - /url: https://www.forbes.it
+              - link "Forbes Japan" [ref=e3335] [cursor=pointer]:
+                - /url: http://forbesjapan.com/
+              - link "Forbes Kazakhstan" [ref=e3337] [cursor=pointer]:
+                - /url: http://forbes.kz/
+              - link "Forbes Korea" [ref=e3339] [cursor=pointer]:
+                - /url: https://jmagazine.joins.com/forbes
+              - link "Forbes Lusophone Africa" [ref=e3341] [cursor=pointer]:
+                - /url: https://www.forbesafricalusofona.com/
+              - link "Forbes Luxembourg" [ref=e3343] [cursor=pointer]:
+                - /url: https://www.forbes.lu/
+              - link "Forbes Mexico" [ref=e3345] [cursor=pointer]:
+                - /url: https://forbes.com.mx/
+              - link "Forbes Middle East (English)" [ref=e3347] [cursor=pointer]:
+                - /url: http://www.forbesmiddleeast.com/
+              - link "Forbes Middle East (Arabic)" [ref=e3349] [cursor=pointer]:
+                - /url: https://www.forbesmiddleeast.com/ar
+              - link "Forbes Moldova" [ref=e3351] [cursor=pointer]:
+                - /url: https://www.forbes.ro/forbes-moldova
+              - link "Forbes Montenegro" [ref=e3353] [cursor=pointer]:
+                - /url: https://forbes.vijesti.me/
+              - link "Forbes Paraguay" [ref=e3355] [cursor=pointer]:
+                - /url: https://www.forbes.com.py/
+              - link "Forbes Peru" [ref=e3357] [cursor=pointer]:
+                - /url: https://forbes.pe/
+              - link "Forbes Poland" [ref=e3359] [cursor=pointer]:
+                - /url: http://www.forbes.pl/
+              - link "Forbes Portugal" [ref=e3361] [cursor=pointer]:
+                - /url: https://www.forbespt.com/
+              - link "Forbes Romania" [ref=e3363] [cursor=pointer]:
+                - /url: http://www.forbes.ro/
+              - link "Forbes Serbia" [ref=e3365] [cursor=pointer]:
+                - /url: https://forbes.n1info.rs/
+              - link "Forbes Slovakia" [ref=e3367] [cursor=pointer]:
+                - /url: http://www.forbes.sk/
+              - link "Forbes Slovenia" [ref=e3369] [cursor=pointer]:
+                - /url: https://forbes.n1info.si/
+              - link "Forbes Spain" [ref=e3371] [cursor=pointer]:
+                - /url: http://forbes.es/
+              - link "Forbes Switzerland" [ref=e3373] [cursor=pointer]:
+                - /url: https://forbes.swiss/
+              - link "Forbes Thailand" [ref=e3375] [cursor=pointer]:
+                - /url: http://www.forbesthailand.com/
+              - link "Forbes Turkey" [ref=e3377] [cursor=pointer]:
+                - /url: http://forbes.com.tr/
+              - link "Forbes Ukraine" [ref=e3379] [cursor=pointer]:
+                - /url: https://forbes.ua/
+              - link "Forbes Uruguay" [ref=e3381] [cursor=pointer]:
+                - /url: https://www.forbesuruguay.com
+              - link "Forbes Vietnam" [ref=e3383] [cursor=pointer]:
+                - /url: https://forbes.vn/
+      - generic [ref=e3384]:
+        - generic [ref=e3385]: © 2026 Forbes Media LLC. All Rights Reserved.
+        - list [ref=e3386]:
+          - listitem [ref=e3387]:
+            - link "Terms of Service" [ref=e3388] [cursor=pointer]:
+              - /url: https://www.forbes.com/terms/
+          - listitem [ref=e3389]:
+            - link "Privacy Statement" [ref=e3390] [cursor=pointer]:
+              - /url: https://www.forbes.com/fdc/privacy.html
+          - listitem [ref=e3391]:
+            - img [ref=e3392]
+            - link "Your Privacy Choices" [ref=e3401] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=e3402]:
+            - link "Cookie Preferences" [ref=e3404] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=e3405]:
+            - link "Digital Terms of Sale" [ref=e3406] [cursor=pointer]:
+              - /url: https://www.forbes.com/digital-terms-of-sale
+          - listitem [ref=e3407]:
+            - link "Market Data by Morningstar" [ref=e3408] [cursor=pointer]:
+              - /url: http://corporate.morningstar.com/us/asp/subject.aspx?xmlfile=5501.xml
+          - listitem [ref=e3409]:
+            - link "AdChoices" [ref=e3410] [cursor=pointer]:
+              - /url: https://youradchoices.com/control
+          - listitem [ref=e3411]:
+            - link "To report security issues email us at security@forbes.com" [ref=e3412] [cursor=pointer]:
+              - /url: mailto:security@forbes.com?subject=Reporting a Security Issue on Forbes.com
+  - alert [ref=e3413]

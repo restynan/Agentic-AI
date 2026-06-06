@@ -1,0 +1,13 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "NHS logo" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img "NHS logo" [ref=e6]
+  - main [ref=e8]:
+    - heading "Page not found" [level=1] [ref=e9]
+    - paragraph [ref=e10]: If you entered a web address please check it was correct.
+    - paragraph [ref=e11]:
+      - text: Why not browse the
+      - link "NHS website homepage" [ref=e12] [cursor=pointer]:
+        - /url: /
+      - text: to find services and information?

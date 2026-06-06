@@ -1,0 +1,228 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#aarp-u-end-of-header"
+  - generic [ref=e7]:
+    - banner [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e24]:
+          - paragraph [ref=e27]:
+            - link "Learn about AARP Membership" [ref=e28] [cursor=pointer]:
+              - /url: https://www.aarp.org/membership?campaignID=UBJFAB26&INTCMP=DSO-MEM-HP-ALRT26/
+          - button "Close Alert" [ref=e29] [cursor=pointer]
+        - generic [ref=e34]:
+          - generic [ref=e36]:
+            - navigation [ref=e38]:
+              - link "AARP Logo Header White 139x36" [ref=e40] [cursor=pointer]:
+                - /url: https://www.aarp.org/?intcmp=GLOBAL-HDR-BTN-CLK-LOGO-UXDIA
+                - img "AARP Logo Header White 139x36" [ref=e41]
+              - list [ref=e43]:
+                - listitem [ref=e44]:
+                  - button "Join" [ref=e46] [cursor=pointer]
+                - listitem [ref=e47]:
+                  - button "Renew" [ref=e49] [cursor=pointer]
+                - listitem
+                - listitem
+              - list [ref=e51]:
+                - listitem [ref=e52]:
+                  - list [ref=e55]:
+                    - listitem [ref=e56]:
+                      - link "Membership & Benefits" [ref=e57] [cursor=pointer]:
+                        - /url: https://www.aarp.org/membership/benefits/all-offers-a-z/
+                - listitem [ref=e58]:
+                  - list [ref=e61]:
+                    - listitem [ref=e62]:
+                      - link "Members Edition" [ref=e63] [cursor=pointer]:
+                        - /url: https://www.aarp.org/membership/members-edition/
+              - generic [ref=e67]:
+                - img [ref=e68]
+                - link "AARP Rewards" [ref=e71] [cursor=pointer]:
+                  - /url: https://www.aarp.org/rewards/
+                  - generic [ref=e72]: AARP Rewards
+              - paragraph [ref=e76]:
+                - link "Register|" [ref=e77] [cursor=pointer]:
+                  - /url: https://secure.aarp.org/applications/user/register?promo=MBPHDR
+              - paragraph [ref=e83] [cursor=pointer]:
+                - link "Login" [ref=e84]:
+                  - /url: https://secure.aarp.org/applications/user/login
+            - generic [ref=e86]: Content starts here
+          - generic [ref=e97]:
+            - menubar [ref=e99]:
+              - menuitem "Health" [expanded] [ref=e100] [cursor=pointer]
+              - menuitem "Money" [ref=e101] [cursor=pointer]
+              - menuitem "Work & Jobs" [ref=e102] [cursor=pointer]
+              - menuitem "Advocacy" [ref=e103] [cursor=pointer]
+              - menuitem "Social Security" [ref=e104] [cursor=pointer]
+              - menuitem "Medicare" [ref=e105] [cursor=pointer]
+              - menuitem "Caregiving" [ref=e106] [cursor=pointer]
+              - menuitem "Games" [ref=e107] [cursor=pointer]
+              - menuitem "Travel" [ref=e108] [cursor=pointer]
+              - menuitem "More..." [ref=e109] [cursor=pointer]
+            - tabpanel "right_container" [ref=e110]:
+              - generic [ref=e114]:
+                - paragraph [ref=e117]:
+                  - link "AARP en español" [ref=e118] [cursor=pointer]:
+                    - /url: https://www.aarp.org/espanol/
+                - generic [ref=e119]:
+                  - text: "|"
+                  - link "Help the help icon" [ref=e121] [cursor=pointer]:
+                    - /url: https://help.aarp.org/s/?intcmp=AE-HP-HDR-HELP
+                    - text: Help
+                    - img "the help icon" [ref=e123]
+                  - text: "|"
+                - button "Open Search" [ref=e126] [cursor=pointer]
+                - button [ref=e134]
+        - generic [ref=e140]:
+          - button "close button" [ref=e141] [cursor=pointer]:
+            - img "minimize" [ref=e142]
+          - link "image join" [ref=e144] [cursor=pointer]:
+            - /url: https://appsec.aarp.org/mem/join?campaignID=UMD26W1&INTCMP=PROD-MEM-QTR-Q2-ANON-HERO-IMG&rd=60&rt=so&defaultoffer=60
+            - generic [ref=e145]:
+              - text: Memorial Day
+              - text: Sale
+            - generic [ref=e146]: Exp. 6/4
+            - img "membership offer memorial day sale expires june fourth" [ref=e147]
+          - generic [ref=e148] [cursor=pointer]:
+            - generic [ref=e149]: Limited-Time Offer! Only $11/yr with 5-year membership.
+            - generic [ref=e150]: Join AARP and get instant access to member-only products and benefits, a free second membership and a subscription to AARP The Magazine. You may find using just one benefit could pay the cost of membership. Expires 6/4.
+            - generic [ref=e151]:
+              - link "Join" [ref=e152]:
+                - /url: https://appsec.aarp.org/mem/join?campaignID=UMD26W1&INTCMP=PROD-MEM-QTR-Q2-ANON-HERO-CTA-JOIN&rd=60&rt=so&defaultoffer=60
+              - link "Renew" [ref=e153]:
+                - /url: https://appsec.aarp.org/mem/renew?campaignID=ZMD26W1&INTCMP=PROD-MEM-QTR-Q2-ANON-HERO-CTA-RENEW&rd=60&rt=so&defaultoffer=60
+    - paragraph [ref=e159]
+    - generic [ref=e170]:
+      - generic [ref=e172]:
+        - generic [ref=e174]:
+          - paragraph [ref=e177]: Sorry, Page Not Found
+          - paragraph [ref=e180]: Let us help you get to the right place
+        - paragraph [ref=e186]:
+          - link "AARP Home Page|" [ref=e187] [cursor=pointer]:
+            - /url: /
+          - link "Membership & Benefits|" [ref=e188] [cursor=pointer]:
+            - /url: /membership/benefits/all-offers-a-z/
+          - link "My Account" [ref=e189] [cursor=pointer]:
+            - /url: https://secure.aarp.org/account/myaarp
+        - generic [ref=e191]:
+          - paragraph [ref=e194]: Looking for something else?
+          - paragraph [ref=e197]: Type your query in the box below to search for the latest news and information from AARP.
+        - generic [ref=e202]:
+          - textbox "What can we help you find?" [ref=e203]
+          - button "Search" [ref=e204] [cursor=pointer]
+      - img "404 image" [ref=e205]
+    - contentinfo [ref=e217]:
+      - generic [ref=e218]:
+        - generic [ref=e219]:
+          - generic:
+            - generic [ref=e220]:
+              - link "AARP Logo" [ref=e222] [cursor=pointer]:
+                - /url: /
+                - img "AARP Logo" [ref=e224]
+              - paragraph [ref=e227]: AARP is a nonprofit, nonpartisan organization that empowers people to choose how they live as they age.
+            - navigation "Footer" [ref=e228]:
+              - generic [ref=e230]:
+                - link "About Us" [ref=e233] [cursor=pointer]:
+                  - /url: https://www.aarp.org/about-aarp/?intcmp=GLOBAL-FTR-LNK-CLK-ABOUT_US-UXDIA
+                  - paragraph [ref=e234]: About Us
+                - link "Donate" [ref=e237] [cursor=pointer]:
+                  - /url: https://action.aarp.org/ADV_Donation_Form?intcmp=GLOBAL-FTR-LNK-CLK-DONATE-UXDIA
+                - link "Volunteer" [ref=e240] [cursor=pointer]:
+                  - /url: https://www.aarp.org/volunteer/?intcmp=GLOBAL-FTR-LNK-CLK-VOLUNTEER-UXDIA
+                - link "Membership" [ref=e243] [cursor=pointer]:
+                  - /url: /membership/?intcmp=FTR-LINKS-MEM-MB-UXDIA
+                  - paragraph [ref=e244]: Membership
+                - link "AARP Rewards" [ref=e247] [cursor=pointer]:
+                  - /url: https://www.aarp.org/rewards/?intcmp=GLOBAL-FTR-LNK-CLK-REWARDS-UXDIA
+                - link "AARP Smart Picks" [ref=e250] [cursor=pointer]:
+                  - /url: /product-reviews/?intcmp=GLOBAL-FTR-LNK-CLK-SMARTPICKS-UXDIA
+                  - paragraph [ref=e251]: AARP Smart Picks
+                - link "AARP Near You" [ref=e254] [cursor=pointer]:
+                  - /url: https://www.aarp.org/states/local/?intcmp=GLOBAL-FTR-LNK-CLK-LOCAL-UXDIA
+                  - paragraph [ref=e255]: AARP Near You
+              - generic [ref=e257]:
+                - link "Contact Us" [ref=e260] [cursor=pointer]:
+                  - /url: https://help.aarp.org/s/article/contact-aarp?intcmp=GLOBAL-FTR-LNK-CLK-CONTACT-UXDIA
+                - link "AARP En Español" [ref=e263] [cursor=pointer]:
+                  - /url: https://www.aarp.org/espanol/?intcmp=GLOBAL-FTR-LNK-CLK-ESPANOL-UXDIA
+                  - paragraph [ref=e264]: AARP En Español
+                - link "Newsletters" [ref=e267] [cursor=pointer]:
+                  - /url: https://www.aarp.org/newsletters/?intcmp=GLOBAL-FTR-LNK-CLK-NEWSLETTERS-UXDIA
+                  - paragraph [ref=e268]: Newsletters
+              - generic [ref=e270]:
+                - link "Advertise with AARP" [ref=e273] [cursor=pointer]:
+                  - /url: https://advertise.aarp.org/?intcmp=GLOBAL-FTR-LNK-CLK-ADVERTISE_WITH_AARP-UXDIA
+                - link "Careers at AARP" [ref=e276] [cursor=pointer]:
+                  - /url: https://careers.aarp.org/careers-home/?intcmp=GLOBAL-FTR-LNK-CLK-CAREERS-UXDIA
+                - link "Policy & Research" [ref=e279] [cursor=pointer]:
+                  - /url: https://www.aarp.org/pri/?intcmp=GLOBAL-FTR-LNK-CLK-PRI-UXDIA
+                  - paragraph [ref=e280]: Policy & Research
+                - link "Press Room" [ref=e283] [cursor=pointer]:
+                  - /url: https://www.aarp.org/press/?intcmp=GLOBAL-FTR-LNK-CLK-PRESS_CENTER-UXDIA
+                  - paragraph [ref=e284]: Press Room
+                - link "AARP Services Inc." [ref=e287] [cursor=pointer]:
+                  - /url: https://www.aarp.org/about-aarp/aarp-services/?intcmp=GLOBAL-FTR-LNK-CLK-AARP_SERVICES_INC-UXDIA
+              - generic [ref=e289]:
+                - link "AARP Foundation" [ref=e292] [cursor=pointer]:
+                  - /url: https://www.aarp.org/aarp-foundation/?intcmp=GLOBAL-FTR-LNK-CLK-AARP_FOUNDATION-UXDIA
+                  - paragraph [ref=e293]: AARP Foundation
+                - link "Wish of a Lifetime" [ref=e296] [cursor=pointer]:
+                  - /url: https://wishofalifetime.org/?intcmp=GLOBAL-FTR-LNK-CLK-WISHLIFTM-UXDIA
+                  - paragraph [ref=e297]: Wish of a Lifetime
+                - link "Senior Planet | OATS" [ref=e300] [cursor=pointer]:
+                  - /url: https://seniorplanet.org/?intcmp=GLOBAL-FTR-LNK-CLK-SENIORPLANETOATS-UXDIA
+                  - paragraph [ref=e301]: Senior Planet | OATS
+                - link "AgeTech Collaborative™" [ref=e304] [cursor=pointer]:
+                  - /url: https://agetechcollaborative.org/?intcmp=GLOBAL-FTR-LNK-CLK-AGETECH-UXDIA
+                  - paragraph [ref=e305]: AgeTech Collaborative™
+                - link "Legal Counsel for the Elderly" [ref=e308] [cursor=pointer]:
+                  - /url: /legal-counsel-for-elderly/?intcmp=GLOBAL-FTR-LNK-CLK-LEGAL_COUNSEL-UXDIA
+                  - paragraph [ref=e309]: Legal Counsel for the Elderly
+        - generic [ref=e310]:
+          - generic:
+            - list [ref=e314]:
+              - listitem [ref=e315]:
+                - link "Sitemap" [ref=e316] [cursor=pointer]:
+                  - /url: https://www.aarp.org/sitemap/?intcmp=GLOBAL-FTR-LNK-CLK-SITEMAP-UXDIA
+              - listitem [ref=e317]:
+                - link "AARP Privacy Hub" [ref=e318] [cursor=pointer]:
+                  - /url: /privacy/?intcmp=GLOBAL-FTR-LNK-CLK-PRIVACYPOLICY-UXDIA/
+              - listitem [ref=e319]:
+                - link "Terms of Service" [ref=e320] [cursor=pointer]:
+                  - /url: https://www.aarp.org/about-aarp/terms-of-service/?intcmp=GLOBAL-FTR-LNK-CLK-TERMSOFSERVICE-UXDIA
+              - listitem [ref=e321]:
+                - link "Accessibility Statement" [ref=e322] [cursor=pointer]:
+                  - /url: /about-aarp/accessibility-statement/?intcmp=GLOBAL-FTR-LNK-CLK-ACCESSIBILITY-UXDIA/
+              - listitem [ref=e323]:
+                - link "AARP Rewards Terms & Conditions" [ref=e324] [cursor=pointer]:
+                  - /url: https://www.aarp.org/about-aarp/rewards-terms-and-conditions/?intcmp=GLOBAL-FTR-LNK-CLK-REWARDSTERMSCOND-UXDIA
+              - listitem [ref=e325]:
+                - link "Copyright Information" [ref=e326] [cursor=pointer]:
+                  - /url: https://www.aarp.org/about-aarp/aarp-website-copyright-information/?intcmp=GLOBAL-FTR-LNK-CLK-COPYRIGHT-UXDIA
+              - listitem [ref=e327]:
+                - link "Vulnerability Disclosure Program" [ref=e328] [cursor=pointer]:
+                  - /url: /about-aarp/vulnerability-disclosure-program/?intcmp=GLOBAL-FTR-LNK-CLK-ACCESSIBILITY-UXDIA/
+              - listitem [ref=e329]:
+                - link "Ad Choices" [ref=e330] [cursor=pointer]:
+                  - /url: http://optout.aboutads.info/
+              - listitem [ref=e331]:
+                - link "Your Privacy Choices" [ref=e332] [cursor=pointer]:
+                  - /url: https://www.aarp.org/privacy/?intcmp=GLOBAL-FTR-LNK-CLK-PRIVACYPOLICY-UXDIA#anchor-privacy
+              - listitem [ref=e333]:
+                - link "Cobrowse" [ref=e334] [cursor=pointer]:
+                  - /url: javascript:GLANCE.Cobrowse.Visitor.showTerms();
+            - list [ref=e336]:
+              - listitem [ref=e337]:
+                - link "Follow us on Facebook" [ref=e338] [cursor=pointer]:
+                  - /url: https://www.facebook.com/AARP
+                  - img "Facebook" [ref=e339]
+              - listitem [ref=e340]:
+                - link "Visit our Twitter profile" [ref=e341] [cursor=pointer]:
+                  - /url: https://twitter.com/AARP
+                  - img "Twitter" [ref=e342]
+              - listitem [ref=e343]:
+                - link "Link to Instagram page" [ref=e344] [cursor=pointer]:
+                  - /url: https://www.instagram.com/aarp/
+                  - img "Instagram" [ref=e345]
+              - listitem [ref=e346]:
+                - link "Visit LinkedIn" [ref=e347] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/aarp
+                  - img "LinkedIn" [ref=e348]

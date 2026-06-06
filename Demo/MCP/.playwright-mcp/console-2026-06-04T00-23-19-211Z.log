@@ -1,0 +1,4 @@
+[     241ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://www.sciencedirect.com/science/article/pii/S2352938517300088:0
+[     294ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.sciencedirect.com/craft/hosnb?tsoh=d3d3LnNjaWVuY2VkaXJlY3QuY29t&rh=d3d3LnNjaWVuY2VkaXJlY3QuY29t:0
+[     370ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOriginAfterDefaultedToSameOriginByCoep @ https://sdfestaticassets-us-east-1.sciencedirectassets.com/shared-assets/24/images/elsevier-non-solus-new-grey.svg:0
+[     503ms] [ERROR] Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOriginAfterDefaultedToSameOriginByCoep @ https://sdfestaticassets-eu-west-1.sciencedirectassets.com/shared-assets/103/images/favSD.ico:0

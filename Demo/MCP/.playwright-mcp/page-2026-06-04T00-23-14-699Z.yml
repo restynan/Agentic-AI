@@ -1,0 +1,297 @@
+- generic [active] [ref=e1]:
+  - text: large
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Dr. Weil Logo Weil™ Andrew Weil, M.D." [ref=e6] [cursor=pointer]:
+        - /url: https://www.drweil.com
+        - img "Dr. Weil Logo" [ref=e7]
+        - generic [ref=e8]: Weil™ Andrew Weil, M.D.
+      - button "Menu" [ref=e10] [cursor=pointer]:
+        - img [ref=e12]
+        - generic [ref=e14]: Menu
+  - generic:
+    - text: ADVERTISEMENT
+    - generic [ref=e15]:
+      - iframe [ref=e16]:
+        - iframe [ref=f103e4]:
+          - generic [ref=f194e1]:
+            - link [ref=f194e2] [cursor=pointer]:
+              - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjstLwX4xZ0ZmwqxGCN7QgqbbZP2i-EW2QrPOEzmrwLTjNZzDd4CyBoQb1U61kPZN-5hiF6cw9fW-gvm9Vu4hkAkKW4T446dOjienTPEGMc7wRApphHOUs_NhBQWtxapkJa-65FRcfBzF1J7q2c96Daoa-Yct6jAwXnkkEWxwAx7RuyWsv6E2oW6_3xKFcF7Yc6fNtxqdX0EAFveUlwKVdOzbelxQKbiQNH6XjTfo0sWksNIO8K2iZXOgJtLGEMgAlUxl6V-oD1k_WNtXVbHuNin7i95q_-5D4zyPmd5Z7FCz8j0IYzVgGivKdx-kFwKJKeNYIc5rIbWccY2oP8HXtfF-XUJNbdHbDgnNlJvu7_FS9mYG1oJUApmjI25tDMLeVhSdspUEFkZcKSUeXjNwcOKhsHKTQmcXctzi_DnBJt9VddT037_Pllg&sai=AMfl-YQZBSbHZaVsS-Z3C0izwHag5ADJiCVYhbPNv6ycA5aOVUGEMzFTWs3xIHJ-kvMPauP8-O8SWr2qGJWjkpsFzyOk9nx8jYnWhSxFn-0aVagA5g9LODRL7YNrqM6uN6CQFGJz22wHXRq44iOa7Z1vJ1ZYkRGkd8dyKb2FcFCNBPHvpdTbbsQm9WW2pAkngJ4atKHwXlXKCvwQQ6O7snk2uCtQMQp9zyJRzrLR9qE6nF0QEXxAoh5Nix7kDQkJsH3hUOFeYqAkFKX0qPorUrjk4VyasTfKnVo3HiTHnSKPDCRAAFIyM5IXV4cnJ3a2KV15RKzvxCgeWgp8JNY9NrvZdQPtRXDvjutKtSgyFV-ee5Qnmv1thuILwTbtv89rrBhVu619WLH7_0YftPdKbKV4630&sig=Cg0ArKJSzPHN-_7QgFYa&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://www.origins.com/dr-weil-mega-mushroom
+            - img [ref=f194e6] [cursor=pointer]
+            - button [ref=f194e9] [cursor=pointer]:
+              - img [ref=f194e10]
+      - generic [ref=e17]: Report Ad
+  - main [ref=e18]:
+    - navigation [ref=e19]:
+      - navigation [ref=e20]:
+        - list "breadcrumb navigation" [ref=e21]:
+          - listitem [ref=e22]:
+            - link "Home" [ref=e23] [cursor=pointer]:
+              - /url: https://www.drweil.com/
+            - text: ">"
+          - listitem [ref=e24]: Page Not Found
+        - img [ref=e26] [cursor=pointer]
+      - heading [level=1]:
+        - link:
+          - /url: "#"
+    - generic [ref=e27]:
+      - generic [ref=e29]:
+        - heading [level=2]
+        - heading "Page Not Available" [level=2] [ref=e30]
+        - paragraph [ref=e31]:
+          - text: This page is feeling under the weather. Maybe it should have read Dr. Weil’s
+          - link "Q&A Library" [ref=e32] [cursor=pointer]:
+            - /url: /ask-dr-weil/
+          - text: of top health questions or signed up for the
+          - link "Tip of the Day" [ref=e33] [cursor=pointer]:
+            - /url: https://www.drweil.com/newsletters
+          - text: "! Or you can always go back"
+          - link "home" [ref=e34] [cursor=pointer]:
+            - /url: https://www.drweil.com
+          - text: for more advice.
+        - generic:
+          - text: ADVERTISEMENT
+          - generic [ref=e35]:
+            - iframe [ref=e36]:
+              - iframe [ref=f101e4]:
+                - generic [ref=f170e1]:
+                  - link [ref=f170e2] [cursor=pointer]:
+                    - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsu1Cq3w7v8RcGLabJg8xLGgPl57sXMPReFj4cd6Ru-vQ6OpNmADuCty9Pn6K1iYGG9hLUQ04Itl66-iKg-j3bpsra4MpgC0Nl_NNvi8YnQkiEPUNRW6xUAfD0_gmG7KrZdyZZptnFGwcmNZCQqkVBs7bebBWbZUejfdpWrSVYYM1KTMber2mHG-2ridrbQOGkWmtYDQpHgn4rIh2tHjuyaXpbIcKAavrN7etGHp6dlN2CBuapgHzCEN3wNu2TgDGaL8190xiBFZwV8KtXC_zVixKzDlg4-jEEiKJuh0yAuFXX_mMdNcQZAkSW99kmcHwzy23OHXhR3yKd1-ujiq3ZjW_hsM2tSNCITpS437la06dr5S-AallLtiTAHgcCauRepEOxkBdPqscdqKFvlag2BNb-1sZxRWo5HwTUA3y7t16dU&sai=AMfl-YSYXFBlLK5tdy6m10T-Pn5C_5piG6zl1QLZJuLmaQ1s-XWTn7X2Ggc0hFdifOOeVftlCzq3XyRG2RcONHfCmTgEzpWEvtc7hdzRDBdPHLzCZO5ZxSXiNTigLd8bNXHfJfb35sRdkDI_Whgg38QhFsG8T5st0PWI978Q11yFEhcKn9tu-pEZEOlMiQPn5zWvOaFKQShr28hf2IELUkb9Pa9DbwdHkaYt-NeiE4v7jhbtfivo7-JsGSc13dLr7BQ_pfnKJ9oazg-j2kM8-EVeeQr4n1KzUVwYi6Jw9G23_boiA5hiZZUW6Qk1YRUviTN0GV5DwfdtMpl10ppfhjQawj1yXSX5RbY7pK-6xn6umbt9e8rpgMUh2nEVkxUypm9px65sQ_1mlEmPGTYyhn8KT0E&sig=Cg0ArKJSzCIQnnHwB3i4&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://www.origins.com/dr-weil-mega-mushroom
+                  - img [ref=f170e6] [cursor=pointer]
+                  - button [ref=f170e9] [cursor=pointer]:
+                    - img [ref=f170e10]
+            - generic [ref=e37]: Report Ad
+          - generic [ref=e38]:
+            - iframe [ref=e39]:
+              - iframe [ref=f102e4]:
+                - generic [ref=f169e1]:
+                  - link [ref=f169e2] [cursor=pointer]:
+                    - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjstSraUnp-w5ZyF0CzDCWQLWp34TnU5J1422e920HibaKfyQ0IQ_W9fUxL_Y9jH3Jz4s-5IqklYJHPSmHJjZvZ3Mj0tbj73Qt14HgcY4dw3fepK24x-KXy18HAUVBeHpQBTShPGIk2o1t3lbwJcF_Zbe82zwTG71S2uwHrnCoeIBgk4srD8uAaaH28z1BV1U5vmY4wvP89kpc5luYA-_LeFDSE-YKhHqLLH-3MzRBeEqYwpuTZL-E1ZtGQ_iPNdxdUUX4_stHUZew5D2IcPVWHddvHmjfL3EaJSFyqb22ErvKHmNKymr2Z54qRXVBxDL1W1bd4Cy4xlOok7BX8spVqB1r9asMPWwoHjpnv7vw15mEakpyliPvKc51M7fPt2grlUX0viaUeyQLJKLVkRYJ6S6xWEUszOcmUtf__tS8jxsFIY&sai=AMfl-YSfoKcS_4cFEZ90jrtbzujsRdHyh7hKgB2Q8QpHSIeV-wV7n4nDVMr6HUkMYPqHgpX4Qa_glX2Us2MgoJpCTEX1a45VRm8tBEI1VoS5ccspU45po8U9QrGmYhUwF2tNaVOKBKkZ7JLyBQyfjZc3RFxo5WQIbqjVpjFNOjd_hz6LBDBQ0NVmzlAOfImaJrUAZ6nH7RN9WZh5QBgtby7H-p4dGz2MTziGHEuD5PDxsg-ICG26mMEXMLn2fSLWU0_Rff1gSLPMvTiT2dCuz_Z0HjDmS7t096Zw0fcvlfdPxAKQ1a0Ppl_e2OqHoQf8ADXaYsx4-qu68KVZE7Wq2-lT1LpZbX82MvpVWUkonf32IgW18dH_Nyn0c6CB970HZr7GZIr9iDA4MOxiUNwc7InY16Y&sig=Cg0ArKJSzB3ycPibBUO6&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://www.origins.com/dr-weil-mega-mushroom
+                  - img [ref=f169e6] [cursor=pointer]
+                  - button [ref=f169e9] [cursor=pointer]:
+                    - img [ref=f169e10]
+            - generic [ref=e40]: Report Ad
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - article [ref=e43]:
+            - link [ref=e44] [cursor=pointer]:
+              - /url: /weilnutritioncorner/
+              - img [ref=e45]
+            - generic [ref=e46]:
+              - link "Weil Nutrition Corner" [ref=e47] [cursor=pointer]:
+                - /url: /weilnutritioncorner/
+              - heading "Unlock Nutrition Tips and Delicious Recipes" [level=4] [ref=e48]:
+                - link "Unlock Nutrition Tips and Delicious Recipes" [ref=e49] [cursor=pointer]:
+                  - /url: /weilnutritioncorner/
+          - article [ref=e50]:
+            - link [ref=e51] [cursor=pointer]:
+              - /url: /diet-nutrition/anti-inflammatory-diet-pyramid/dr-weils-anti-inflammatory-diet/
+              - img [ref=e52]
+            - generic [ref=e53]:
+              - link "Anti-Inflammatory Diet" [ref=e54] [cursor=pointer]:
+                - /url: /diet-nutrition/anti-inflammatory-diet-pyramid/dr-weils-anti-inflammatory-diet/
+              - heading "Follow Dr. Weil’s Food Pyramid" [level=4] [ref=e55]:
+                - link "Follow Dr. Weil’s Food Pyramid" [ref=e56] [cursor=pointer]:
+                  - /url: /diet-nutrition/anti-inflammatory-diet-pyramid/dr-weils-anti-inflammatory-diet/
+          - article [ref=e57]:
+            - link [ref=e58] [cursor=pointer]:
+              - /url: http://www.drweilonhealthyaging.com/hya/ecs/a/home_ns.html?atc=DRW3-ROS-Gateway
+              - img [ref=e59]
+            - generic [ref=e60]:
+              - link "Dr. Weil on Healthy Aging" [ref=e61] [cursor=pointer]:
+                - /url: http://www.drweilonhealthyaging.com/hya/ecs/a/home_ns.html?atc=DRW3-ROS-Gateway
+              - heading "Start Your 14-Day Free Trial" [level=4] [ref=e62]:
+                - link "Start Your 14-Day Free Trial" [ref=e63] [cursor=pointer]:
+                  - /url: http://www.drweilonhealthyaging.com/hya/ecs/a/home_ns.html?atc=DRW3-ROS-Gateway
+        - generic [ref=e64]:
+          - img "Get Dr Weils Newsletter Updates" [ref=e65]
+          - paragraph [ref=e66]: Exclusive Lifestyle, Nutrition & Health Advice
+          - paragraph [ref=e67]: Dr. Weil's FREE health living advice delivered to you!
+          - generic [ref=e68]:
+            - generic [ref=e69]:
+              - checkbox "Daily Tips" [checked] [ref=e70]
+              - text: Daily Tips
+            - generic [ref=e71]:
+              - checkbox "Weekend Edition" [checked] [ref=e72]
+              - text: Weekend Edition
+            - generic [ref=e73]:
+              - checkbox "Weekly Bulletins" [checked] [ref=e74]
+              - text: Weekly Bulletins
+            - generic [ref=e75]:
+              - checkbox "Offers & Messages" [checked] [ref=e76]
+              - text: Offers & Messages
+            - generic [ref=e77]: Email address
+            - textbox "YourEmail@example.com" [ref=e78]
+            - button "Subscribe" [ref=e79] [cursor=pointer]:
+              - generic [ref=e80]: Subscribe
+          - paragraph [ref=e81]:
+            - text: By clicking "Subscribe," you agree to the DrWeil.com
+            - link "Terms and Conditions" [ref=e82] [cursor=pointer]:
+              - /url: https://www.drweil.com/terms-of-use/
+            - text: and
+            - link "Privacy Policy" [ref=e83] [cursor=pointer]:
+              - /url: https://www.drweil.com/privacy-policy/
+            - text: . You also agree to receive emails from DrWeil.com, and you may opt out of DrWeil.com subscriptions at any time.
+        - generic [ref=e84]:
+          - heading "Trending Now" [level=2] [ref=e86]
+          - article [ref=e87]:
+            - link "Clues To Depression May Be Found In The Gut | Dr. Weil" [ref=e88] [cursor=pointer]:
+              - /url: https://www.drweil.com/blog/bulletins/clues-to-depression-may-be-found-in-the-gut/
+              - img "Clues To Depression May Be Found In The Gut | Dr. Weil" [ref=e89]
+            - generic [ref=e90]:
+              - link "Bulletins" [ref=e91] [cursor=pointer]:
+                - /url: https://www.drweil.com/blog/bulletins/
+              - heading "Clues To Depression May Be Found In The Gut" [level=4] [ref=e92]:
+                - link "Clues To Depression May Be Found In The Gut" [ref=e93] [cursor=pointer]:
+                  - /url: https://www.drweil.com/blog/bulletins/clues-to-depression-may-be-found-in-the-gut/
+          - article [ref=e94]:
+            - link "Take Steps To Counteract Risks Of Sitting | Dr. Weil" [ref=e95] [cursor=pointer]:
+              - /url: https://www.drweil.com/blog/bulletins/take-steps-to-counteract-risks-of-sitting/
+              - img "Take Steps To Counteract Risks Of Sitting | Dr. Weil" [ref=e96]
+            - generic [ref=e97]:
+              - link "Bulletins" [ref=e98] [cursor=pointer]:
+                - /url: https://www.drweil.com/blog/bulletins/
+              - heading "Take Steps To Counteract Risks Of Sitting" [level=4] [ref=e99]:
+                - link "Take Steps To Counteract Risks Of Sitting" [ref=e100] [cursor=pointer]:
+                  - /url: https://www.drweil.com/blog/bulletins/take-steps-to-counteract-risks-of-sitting/
+          - article [ref=e101]:
+            - link "EVOO Supports The Brain — And Gut | Dr. Weil" [ref=e102] [cursor=pointer]:
+              - /url: https://www.drweil.com/blog/bulletins/evoo-supports-the-brain-and-gut/
+              - img "EVOO Supports The Brain — And Gut | Dr. Weil" [ref=e103]
+            - generic [ref=e104]:
+              - link "Bulletins" [ref=e105] [cursor=pointer]:
+                - /url: https://www.drweil.com/blog/bulletins/
+              - heading "EVOO Supports The Brain — And Gut" [level=4] [ref=e106]:
+                - link "EVOO Supports The Brain — And Gut" [ref=e107] [cursor=pointer]:
+                  - /url: https://www.drweil.com/blog/bulletins/evoo-supports-the-brain-and-gut/
+          - article [ref=e108]:
+            - link "Img_TucsonPhotoshoot_DrWeil_Bedroom2_Sleeping_WoolPillow_Purecare" [ref=e109] [cursor=pointer]:
+              - /url: https://www.drweil.com/blog/health-tips/3-easy-steps-towards-cooler-sleep/
+              - img "Img_TucsonPhotoshoot_DrWeil_Bedroom2_Sleeping_WoolPillow_Purecare" [ref=e110]
+            - generic [ref=e111]:
+              - link "Health Tips" [ref=e112] [cursor=pointer]:
+                - /url: https://www.drweil.com/blog/health-tips/
+              - heading "3 Easy Steps Towards Cooler Sleep" [level=4] [ref=e113]:
+                - link "3 Easy Steps Towards Cooler Sleep" [ref=e114] [cursor=pointer]:
+                  - /url: https://www.drweil.com/blog/health-tips/3-easy-steps-towards-cooler-sleep/
+  - contentinfo [ref=e115]:
+    - link "Dr. Weil Logo Weil™ Andrew Weil, M.D." [ref=e117] [cursor=pointer]:
+      - /url: https://www.drweil.com
+      - img "Dr. Weil Logo" [ref=e118]
+      - generic [ref=e119]: Weil™ Andrew Weil, M.D.
+    - img "Dr. Weil's Signature" [ref=e122]
+    - generic [ref=e124]:
+      - heading "Exclusive Lifestyle, Nutrition & Health Advice" [level=3] [ref=e125]
+      - generic [ref=e126]:
+        - generic [ref=e127]: Email address
+        - textbox "Email address" [ref=e128]:
+          - /placeholder: YourEmail@example.com
+        - button "Sign up" [ref=e129] [cursor=pointer]:
+          - generic [ref=e130]: Sign up
+    - list [ref=e133]:
+      - listitem [ref=e134]:
+        - link "Flickr" [ref=e135] [cursor=pointer]:
+          - /url: https://www.flickr.com/photos/drweil/
+          - img [ref=e136]
+      - listitem [ref=e138]:
+        - link "Facebook" [ref=e139] [cursor=pointer]:
+          - /url: https://www.facebook.com/DrWeil
+          - img [ref=e140]
+      - listitem [ref=e142]:
+        - link "Twitter" [ref=e143] [cursor=pointer]:
+          - /url: https://twitter.com/DrWeil
+          - img [ref=e144]
+      - listitem [ref=e146]:
+        - link "Youtube" [ref=e147] [cursor=pointer]:
+          - /url: https://www.youtube.com/user/DrWeil
+          - img [ref=e148]
+      - listitem [ref=e150]:
+        - link "Pinterest" [ref=e151] [cursor=pointer]:
+          - /url: https://www.pinterest.com/drweil/
+          - img [ref=e152]
+      - listitem [ref=e154]:
+        - link "Instagram" [ref=e155] [cursor=pointer]:
+          - /url: https://www.instagram.com/drweil/
+          - img [ref=e156]
+      - listitem [ref=e158]:
+        - link "TikTok" [ref=e159] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@doctorweil
+          - img [ref=e160]
+    - list [ref=e164]:
+      - listitem [ref=e165]:
+        - link "About Us" [ref=e166] [cursor=pointer]:
+          - /url: https://www.drweil.com/about/about-weil-lifestyle/
+        - text: "|"
+      - listitem [ref=e167]:
+        - link "Press Information" [ref=e168] [cursor=pointer]:
+          - /url: https://www.drweil.com/press-information/
+        - text: "|"
+      - listitem [ref=e169]:
+        - link "Advertising" [ref=e170] [cursor=pointer]:
+          - /url: https://www.drweil.com/about/advertising/
+        - text: "|"
+      - listitem [ref=e171]:
+        - link "Contact Us" [ref=e172] [cursor=pointer]:
+          - /url: https://www.drweil.com/contact/
+        - text: "|"
+      - listitem [ref=e173]:
+        - link "Terms of Use" [ref=e174] [cursor=pointer]:
+          - /url: https://www.drweil.com/terms-of-use/
+        - text: "|"
+      - listitem [ref=e175]:
+        - link "Privacy Policy" [ref=e176] [cursor=pointer]:
+          - /url: https://www.drweil.com/privacy-policy/
+        - text: "|"
+      - listitem [ref=e177]:
+        - link "Accessibility" [ref=e178] [cursor=pointer]:
+          - /url: /Accessibility
+    - generic [ref=e179]:
+      - paragraph [ref=e181]:
+        - link "Terms of Use" [ref=e182] [cursor=pointer]:
+          - /url: https://www.drweil.com/terms-of-use/
+        - text: "|"
+        - link "Privacy Policy" [ref=e183] [cursor=pointer]:
+          - /url: https://www.drweil.com/privacy-policy/
+      - paragraph [ref=e185]:
+        - text: Information on this website is provided for informational purposes only and is not intended as a substitute for the advice provided by your physician or other healthcare professional. You should not use the information on this website for diagnosing or treating a health problem or disease, or prescribing any medication or other treatment. Any third party offering or advertising on this website does not constitute an endorsement by Andrew Weil, M.D. or Healthy Lifestyle Brands.
+        - text: © Copyright 2026 Healthy Lifestyle Brands, LLC. All rights reserved. Reproduction in whole or in part without permission is prohibited. www.drweil.com
+  - iframe [ref=e188]:
+    - generic [ref=f90e6]:
+      - text: protected by
+      - strong [ref=f90e7]: reCAPTCHA
+  - iframe
+  - generic [ref=e193]:
+    - application "Connatix video player" [ref=e195]
+    - generic [ref=e196]:
+      - generic [ref=e199]:
+        - button:
+          - generic:
+            - generic:
+              - img
+      - generic:
+        - img:
+          - generic:
+            - img
+      - slider "Seek" [ref=e207] [cursor=pointer]: "0"
+      - generic [ref=e208]:
+        - button "Pause (SPACE)" [ref=e210] [cursor=pointer]:
+          - img [ref=e213]
+        - button "Unmute (m)" [ref=e216] [cursor=pointer]:
+          - img [ref=e219]
+        - button "Full Screen (f)" [ref=e223] [cursor=pointer]:
+          - img [ref=e226]
+      - button "Close Player" [ref=e230] [cursor=pointer]:
+        - img [ref=e232]
+      - button "More" [ref=e236] [cursor=pointer]:
+        - img [ref=e238]
+    - text: "Coming up:"
+    - generic:
+      - iframe [ref=e241]:
+        
+      - iframe [ref=e242]:
+        
+      - iframe [ref=e243]:
+        
+      - iframe [ref=e245]:
+        - iframe [ref=f200e3]:
+          

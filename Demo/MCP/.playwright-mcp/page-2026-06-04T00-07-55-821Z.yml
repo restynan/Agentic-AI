@@ -1,0 +1,329 @@
+- generic [ref=e5]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e11]:
+        - img "U.S. flag" [ref=e12]
+        - paragraph [ref=e13]: An official website of the United States government
+        - button "Here's how you know" [ref=e14] [cursor=pointer]
+      - banner [ref=e15]:
+        - generic [ref=e17]:
+          - link "NCBI Logo" [ref=e19] [cursor=pointer]:
+            - /url: /
+            - img "NIH NLM Logo" [ref=e20]
+          - link "Log in" [ref=e22] [cursor=pointer]:
+            - /url: https://account.ncbi.nlm.nih.gov?back_url=https%3A%2F%2Fwww.ncbi.nlm.nih.gov%2F
+      - navigation "access keys":
+        - link "Access keys" [ref=e23] [cursor=pointer]:
+          - /url: https://www.ncbi.nlm.nih.gov/guide/browsers/#ncbi_accesskeys
+        - link "NCBI Homepage" [ref=e24] [cursor=pointer]:
+          - /url: https://www.ncbi.nlm.nih.gov
+        - link "MyNCBI Homepage" [ref=e25] [cursor=pointer]:
+          - /url: /myncbi/
+        - link "Main Content" [ref=e26] [cursor=pointer]:
+          - /url: "#maincontent"
+        - link "Main Navigation" [ref=e27] [cursor=pointer]:
+          - /url: "#"
+    - generic [ref=e31]:
+      - generic: Search database
+      - combobox "Search database" [ref=e32]:
+        - option "All Databases" [selected]
+        - option "Assembly"
+        - option "Biocollections"
+        - option "BioProject"
+        - option "BioSample"
+        - option "Books"
+        - option "ClinVar"
+        - option "Conserved Domains"
+        - option "dbGaP"
+        - option "dbVar"
+        - option "Gene"
+        - option "Genome"
+        - option "GEO DataSets"
+        - option "GEO Profiles"
+        - option "GTR"
+        - option "Identical Protein Groups"
+        - option "MedGen"
+        - option "MeSH"
+        - option "NLM Catalog"
+        - option "Nucleotide"
+        - option "OMIM"
+        - option "PMC"
+        - option "Protein"
+        - option "Protein Clusters"
+        - option "Protein Family Models"
+        - option "PubChem BioAssay"
+        - option "PubChem Compound"
+        - option "PubChem Substance"
+        - option "PubMed"
+        - option "SNP"
+        - option "SRA"
+        - option "Structure"
+        - option "Taxonomy"
+        - option "ToolKit"
+        - option "ToolKitAll"
+        - option "ToolKitBookgh"
+      - generic [ref=e33]:
+        - generic: Search term
+        - textbox "Search term" [ref=e36]
+        - button "Search" [ref=e37] [cursor=pointer]
+  - generic [ref=e38]:
+    - generic [ref=e41]:
+      - generic [ref=e42]:
+        - heading "Welcome to NCBI" [level=1] [ref=e43]
+        - paragraph [ref=e44]: The National Center for Biotechnology Information advances science and health by providing access to biomedical and genomic information.
+        - list [ref=e45]:
+          - listitem [ref=e46]:
+            - link "About the NCBI" [ref=e47] [cursor=pointer]:
+              - /url: home/about/
+            - text: "|"
+          - listitem [ref=e48]:
+            - link "Mission" [ref=e49] [cursor=pointer]:
+              - /url: home/about/mission/
+            - text: "|"
+          - listitem [ref=e50]:
+            - link "Organization" [ref=e51] [cursor=pointer]:
+              - /url: home/about/structure/
+            - text: "|"
+          - listitem [ref=e52]:
+            - link "NCBI News & Blog" [ref=e53] [cursor=pointer]:
+              - /url: https://ncbiinsights.ncbi.nlm.nih.gov/
+            - text: "|"
+          - listitem [ref=e54]:
+            - link "Visit the Beta Homepage" [ref=e55] [cursor=pointer]:
+              - /url: https://beta.ncbi.nlm.nih.gov/
+      - generic:
+        - link "Submit Deposit data or manuscripts into NCBI databases Submit Icon":
+          - /url: https://submit.ncbi.nlm.nih.gov/
+          - generic [ref=e56] [cursor=pointer]:
+            - heading "Submit" [level=2] [ref=e57]
+            - paragraph [ref=e58]: Deposit data or manuscripts into NCBI databases
+            - img [ref=e59]
+            - generic [ref=e60]: Submit Icon
+        - link "Download Transfer NCBI data to your computer Download Icon":
+          - /url: home/download/
+          - generic [ref=e61] [cursor=pointer]:
+            - heading "Download" [level=2] [ref=e62]
+            - paragraph [ref=e63]: Transfer NCBI data to your computer
+            - img [ref=e64]
+            - generic [ref=e65]: Download Icon
+        - link "Learn Find help documents, attend a class or watch a tutorial Books Icon":
+          - /url: home/learn/
+          - generic [ref=e66] [cursor=pointer]:
+            - heading "Learn" [level=2] [ref=e67]
+            - paragraph [ref=e68]: Find help documents, attend a class or watch a tutorial
+            - img [ref=e69]
+            - generic [ref=e70]: Books Icon
+        - link "Develop Use NCBI APIs and code libraries to build applications Develop Icon":
+          - /url: home/develop/
+          - generic [ref=e71] [cursor=pointer]:
+            - heading "Develop" [level=2] [ref=e72]
+            - paragraph [ref=e73]: Use NCBI APIs and code libraries to build applications
+            - img [ref=e74]
+            - generic [ref=e75]: Develop Icon
+        - link "Analyze Identify an NCBI tool for your data analysis task Graph Icon":
+          - /url: home/analyze/
+          - generic [ref=e76] [cursor=pointer]:
+            - heading "Analyze" [level=2] [ref=e77]
+            - paragraph [ref=e78]: Identify an NCBI tool for your data analysis task
+            - img [ref=e79]
+            - generic [ref=e80]: Graph Icon
+        - link "Research Explore NCBI research and collaborative projects Microscope Icon":
+          - /url: /research/
+          - generic [ref=e81] [cursor=pointer]:
+            - heading "Research" [level=2] [ref=e82]
+            - paragraph [ref=e83]: Explore NCBI research and collaborative projects
+            - img [ref=e84]
+            - generic [ref=e85]: Microscope Icon
+    - navigation [ref=e87]:
+      - list [ref=e88]:
+        - listitem [ref=e89]:
+          - link "NCBI Home" [ref=e90] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e91]:
+          - link "Resource List (A-Z)" [ref=e92] [cursor=pointer]:
+            - /url: /guide/sitemap/
+        - listitem [ref=e93]
+        - listitem [ref=e94]:
+          - link "All Resources" [ref=e95] [cursor=pointer]:
+            - /url: /guide/all/
+        - listitem [ref=e96]:
+          - link "Chemicals & Bioassays" [ref=e97] [cursor=pointer]:
+            - /url: /guide/chemicals-bioassays/
+        - listitem [ref=e98]:
+          - link "Data & Software" [ref=e99] [cursor=pointer]:
+            - /url: /guide/data-software/
+        - listitem [ref=e100]:
+          - link "DNA & RNA" [ref=e101] [cursor=pointer]:
+            - /url: /guide/dna-rna/
+        - listitem [ref=e102]:
+          - link "Domains & Structures" [ref=e103] [cursor=pointer]:
+            - /url: /guide/domains-structures/
+        - listitem [ref=e104]:
+          - link "Genes & Expression" [ref=e105] [cursor=pointer]:
+            - /url: /guide/genes-expression/
+        - listitem [ref=e106]:
+          - link "Genetics & Medicine" [ref=e107] [cursor=pointer]:
+            - /url: /guide/genetics-medicine/
+        - listitem [ref=e108]:
+          - link "Genomes & Maps" [ref=e109] [cursor=pointer]:
+            - /url: /guide/genomes-maps/
+        - listitem [ref=e110]:
+          - link "Homology" [ref=e111] [cursor=pointer]:
+            - /url: /guide/homology/
+        - listitem [ref=e112]:
+          - link "Literature" [ref=e113] [cursor=pointer]:
+            - /url: /guide/literature/
+        - listitem [ref=e114]:
+          - link "Proteins" [ref=e115] [cursor=pointer]:
+            - /url: /guide/proteins/
+        - listitem [ref=e116]:
+          - link "Sequence Analysis" [ref=e117] [cursor=pointer]:
+            - /url: /guide/sequence-analysis/
+        - listitem [ref=e118]:
+          - link "Taxonomy" [ref=e119] [cursor=pointer]:
+            - /url: /guide/taxonomy/
+        - listitem [ref=e120]:
+          - link "Training & Tutorials" [ref=e121] [cursor=pointer]:
+            - /url: /guide/training-tutorials/
+        - listitem [ref=e122]:
+          - link "Variation" [ref=e123] [cursor=pointer]:
+            - /url: /guide/variation/
+    - generic [ref=e125]:
+      - generic [ref=e126]:
+        - heading "Popular Resources" [level=3] [ref=e129]
+        - list [ref=e131]:
+          - listitem [ref=e132]:
+            - link "PubMed" [ref=e133] [cursor=pointer]:
+              - /url: /pubmed/
+          - listitem [ref=e134]:
+            - link "Bookshelf" [ref=e135] [cursor=pointer]:
+              - /url: /books/
+          - listitem [ref=e136]:
+            - link "PubMed Central" [ref=e137] [cursor=pointer]:
+              - /url: /pmc/
+          - listitem [ref=e138]:
+            - link "BLAST" [ref=e139] [cursor=pointer]:
+              - /url: https://blast.ncbi.nlm.nih.gov/
+          - listitem [ref=e140]:
+            - link "Nucleotide" [ref=e141] [cursor=pointer]:
+              - /url: /nucleotide/
+          - listitem [ref=e142]:
+            - link "Genome" [ref=e143] [cursor=pointer]:
+              - /url: /genome/
+          - listitem [ref=e144]:
+            - link "SNP" [ref=e145] [cursor=pointer]:
+              - /url: /snp/
+          - listitem [ref=e146]:
+            - link "Gene" [ref=e147] [cursor=pointer]:
+              - /url: /gene/
+          - listitem [ref=e148]:
+            - link "Protein" [ref=e149] [cursor=pointer]:
+              - /url: /protein/
+          - listitem [ref=e150]:
+            - link "PubChem" [ref=e151] [cursor=pointer]:
+              - /url: https://pubchem.ncbi.nlm.nih.gov/
+      - generic [ref=e155]:
+        - heading "NCBI News & Blog" [level=3] [ref=e157]
+        - generic [ref=e158]:
+          - list [ref=e159]:
+            - listitem [ref=e160]:
+              - generic [ref=e161]:
+                - 'link "BankIt Submitters: GenBank Submission Update" [ref=e162] [cursor=pointer]':
+                  - /url: https://ncbiinsights.ncbi.nlm.nih.gov/2026/05/26/bankit-genbank-submission-update/
+                - paragraph [ref=e163]: 26 May 2026
+                - paragraph [ref=e164]:
+                  - text: As previously announced, major changes are being made to enhance your GenBank submission experience. As of April 2026, you can submit to GenBank using our new simplified wizards in Submission Portal-GenBank. What now? Use Submission Portal-GenBank for all GenBank sequence submissions, except for sequence alignments Use BankIt only if you are submitting aligned sequences for feature propagation What’s next? Later in 2026, all GenBank submissions, including …
+                  - 'link "Continue reading BankIt Submitters: GenBank Submission Update →" [ref=e165] [cursor=pointer]':
+                    - /url: https://ncbiinsights.ncbi.nlm.nih.gov/2026/05/26/bankit-genbank-submission-update/
+            - listitem [ref=e169]:
+              - generic [ref=e170]:
+                - 'link "Now Available: RefSeq Release 235" [ref=e171] [cursor=pointer]':
+                  - /url: https://ncbiinsights.ncbi.nlm.nih.gov/2026/05/21/refseq-release-235/
+                - paragraph [ref=e172]: 21 May 2026
+                - paragraph [ref=e173]:
+                  - text: "RefSeq release 235 is now available online and from the FTP site! You can access RefSeq data through NCBI Datasets. The release is provided in several directories as a complete dataset and also as divided by logical groupings. What’s included in this release? As of May 11, 2026, this full release incorporates genomic, transcript, and protein data containing: 616,942,961 records 473,570,633 proteins 81,124,747 RNAs Sequences from 180,620 organisms New eukaryotic …"
+                  - 'link "Continue reading Now Available: RefSeq Release 235 →" [ref=e174] [cursor=pointer]':
+                    - /url: https://ncbiinsights.ncbi.nlm.nih.gov/2026/05/21/refseq-release-235/
+            - listitem [ref=e178]:
+              - generic [ref=e179]:
+                - link "New Data Available! Access Hantavirus Sequences at NCBI" [ref=e180] [cursor=pointer]:
+                  - /url: https://ncbiinsights.ncbi.nlm.nih.gov/2026/05/20/access-hantavirus-sequences-ncbi/
+                - paragraph [ref=e181]: 20 May 2026
+                - paragraph [ref=e182]:
+                  - text: Sequence data from the recent Andes hantavirus outbreak are now available through NLM’s NCBI resources, NCBI Virus web interface and NCBI Datasets command-line tool. These data were submitted by the University Hospitals of Geneva. Access through NCBI Virus To find sequence records from 2026, search for “Orthohantavirus andesense” in NCBI Virus and apply the “Collection Date” filter. To get a quick overview …
+                  - link "Continue reading New Data Available! Access Hantavirus Sequences at NCBI →" [ref=e183] [cursor=pointer]:
+                    - /url: https://ncbiinsights.ncbi.nlm.nih.gov/2026/05/20/access-hantavirus-sequences-ncbi/
+          - link "More..." [ref=e187] [cursor=pointer]:
+            - /url: https://ncbiinsights.ncbi.nlm.nih.gov/
+  - generic [ref=e189]:
+    - generic [ref=e190]:
+      - generic [ref=e191]: Follow NCBI
+      - generic [ref=e193]:
+        - link "Twitter" [ref=e194] [cursor=pointer]:
+          - /url: https://twitter.com/ncbi
+          - img "Twitter" [ref=e195]
+        - link "Facebook" [ref=e198] [cursor=pointer]:
+          - /url: https://www.facebook.com/ncbi.nlm
+          - img "Facebook" [ref=e199]
+        - link "LinkedIn" [ref=e200] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/ncbinlm
+          - img "LinkedIn" [ref=e201]
+        - link "GitHub" [ref=e202] [cursor=pointer]:
+          - /url: https://github.com/ncbi
+          - img "GitHub" [ref=e203]
+        - link "Blog" [ref=e206] [cursor=pointer]:
+          - /url: https://ncbiinsights.ncbi.nlm.nih.gov/
+          - img "NCBI Insights Blog" [ref=e207]
+    - generic [ref=e210]:
+      - generic [ref=e211]:
+        - generic [ref=e212]:
+          - paragraph [ref=e213]:
+            - link "Connect with NLM" [ref=e214] [cursor=pointer]:
+              - /url: https://www.nlm.nih.gov/socialmedia/index.html
+          - list [ref=e215]:
+            - listitem [ref=e216]:
+              - link "Twitter" [ref=e217] [cursor=pointer]:
+                - /url: https://twitter.com/NLM_NIH
+                - img "Twitter" [ref=e218]
+            - listitem [ref=e222]:
+              - link "Facebook" [ref=e223] [cursor=pointer]:
+                - /url: https://www.facebook.com/nationallibraryofmedicine
+                - img "Facebook" [ref=e224]
+            - listitem [ref=e228]:
+              - link "Youtube" [ref=e229] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/NLMNIH
+                - img "Youtube" [ref=e230]
+        - paragraph [ref=e235]:
+          - text: National Library of Medicine
+          - link "8600 Rockville Pike Bethesda, MD 20894" [ref=e236] [cursor=pointer]:
+            - /url: https://www.google.com/maps/place/8600+Rockville+Pike,+Bethesda,+MD+20894/@38.9959508,-77.101021,17z/data=!3m1!4b1!4m5!3m4!1s0x89b7c95e25765ddb:0x19156f88b27635b8!8m2!3d38.9959508!4d-77.0988323
+            - text: 8600 Rockville Pike
+            - text: Bethesda, MD 20894
+        - paragraph [ref=e238]:
+          - link "Web Policies" [ref=e239] [cursor=pointer]:
+            - /url: https://www.nlm.nih.gov/web_policies.html
+          - link "FOIA" [ref=e240] [cursor=pointer]:
+            - /url: https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office
+          - link "HHS Vulnerability Disclosure" [ref=e241] [cursor=pointer]:
+            - /url: https://www.hhs.gov/vulnerability-disclosure-policy/index.html
+        - paragraph [ref=e243]:
+          - link "Help" [ref=e244] [cursor=pointer]:
+            - /url: https://support.nlm.nih.gov/?pagename=guide%3ANONE%3AHomePage%3ANONE
+          - link "Accessibility" [ref=e245] [cursor=pointer]:
+            - /url: https://www.nlm.nih.gov/accessibility.html
+          - link "Careers" [ref=e246] [cursor=pointer]:
+            - /url: https://www.nlm.nih.gov/careers/careers.html
+      - navigation [ref=e249]:
+        - list [ref=e250]:
+          - listitem [ref=e251]:
+            - link "NLM" [ref=e252] [cursor=pointer]:
+              - /url: //www.nlm.nih.gov/
+          - listitem [ref=e253]:
+            - link "NIH" [ref=e254] [cursor=pointer]:
+              - /url: https://www.nih.gov/
+          - listitem [ref=e255]:
+            - link "HHS" [ref=e256] [cursor=pointer]:
+              - /url: https://www.hhs.gov/
+          - listitem [ref=e257]:
+            - link "USA.gov" [ref=e258] [cursor=pointer]:
+              - /url: https://www.usa.gov/

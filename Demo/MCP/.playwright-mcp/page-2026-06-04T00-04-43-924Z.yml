@@ -1,0 +1,95 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - link "Skip directly to site content" [ref=e2] [cursor=pointer]:
+      - /url: "#content"
+    - link "Skip directly to search" [ref=e3] [cursor=pointer]:
+      - /url: "#cdc-search"
+  - generic "Official website of the United States government" [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - img [ref=e9]
+          - text: An official website of the United States government
+        - button "Here's how you know" [ref=e11] [cursor=pointer]:
+          - text: Here's how you know
+          - generic [ref=e12]: 
+      - text: 
+  - banner [ref=e13]:
+    - generic [ref=e15]:
+      - link "Centers for Disease Control and Prevention. CDC twenty four seven. Saving Lives, Protecting People" [ref=e17] [cursor=pointer]:
+        - /url: /
+        - img "Centers for Disease Control and Prevention. CDC twenty four seven. Saving Lives, Protecting People" [ref=e18]
+      - generic [ref=e19]:
+        - link "Centers for Disease Control and Prevention" [ref=e21] [cursor=pointer]:
+          - /url: /
+        - search [ref=e23]:
+          - link " Search" [ref=e24] [cursor=pointer]:
+            - /url: "#"
+          - text: 
+    - text:   
+  - main "Main Content Area" [ref=e25]:
+    - generic [ref=e27]:
+      - generic [ref=e33]:
+        - heading "The page you were looking for has moved." [level=2] [ref=e34]
+        - paragraph [ref=e35]: "Please see:"
+        - list [ref=e36]:
+          - listitem [ref=e37]:
+            - link "How to Have Healthier Meals and Snacks" [ref=e38] [cursor=pointer]:
+              - /url: /healthy-weight-growth/healthy-eating/meals-snacks.html?CDC_AAref_Val=https://www.cdc.gov/healthyweight/healthy_eating/index.html
+          - listitem [ref=e39]:
+            - link "Tips for Healthy Eating for a Healthy Weight" [ref=e40] [cursor=pointer]:
+              - /url: /healthy-weight-growth/healthy-eating/?CDC_AAref_Val=https://www.cdc.gov/healthyweight/healthy_eating/index.html
+        - paragraph [ref=e41]: Please update any bookmarks you may have saved for this page.
+      - text: 
+  - contentinfo [ref=e42]:
+    - navigation [ref=e44]:
+      - generic [ref=e46]:
+        - button "Contact Us " [ref=e47] [cursor=pointer]:
+          - text: Contact Us
+          - generic [ref=e48]: 
+        - button "About CDC " [ref=e49] [cursor=pointer]:
+          - text: About CDC
+          - generic [ref=e50]: 
+        - button "Policies " [ref=e51] [cursor=pointer]:
+          - text: Policies
+          - generic [ref=e52]: 
+        - button "Archive " [ref=e53] [cursor=pointer]:
+          - text: Archive
+          - generic [ref=e54]: 
+    - text:     
+    - generic [ref=e56]:
+      - link "Centers for Disease Control and Prevention" [ref=e58] [cursor=pointer]:
+        - /url: /
+        - img "Centers for Disease Control and Prevention" [ref=e59]
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - link "facebook icon" [ref=e62] [cursor=pointer]:
+            - /url: https://www.facebook.com/CDC
+            - img "facebook icon" [ref=e63]:  
+          - link "x icon" [ref=e64] [cursor=pointer]:
+            - /url: https://twitter.com/CDCgov
+            - img "x icon" [ref=e65]:  
+          - link "instagram icon" [ref=e66] [cursor=pointer]:
+            - /url: https://www.instagram.com/CDCgov
+            - img "instagram icon" [ref=e67]:  
+          - link "linkedin icon" [ref=e68] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/centers-for-disease-control-and-prevention
+            - img "linkedin icon" [ref=e69]:  
+        - generic [ref=e70]:
+          - link "youtube icon" [ref=e71] [cursor=pointer]:
+            - /url: https://www.youtube.com/cdc
+            - img "youtube icon" [ref=e72]:  
+          - link "pinterest icon" [ref=e73] [cursor=pointer]:
+            - /url: https://www.pinterest.com/cdcgov
+            - img "pinterest icon" [ref=e74]:  
+          - link "snapchat icon" [ref=e75] [cursor=pointer]:
+            - /url: https://www.snapchat.com/add/cdcgov
+            - img "snapchat icon" [ref=e76]:  
+          - link "rss icon" [ref=e77] [cursor=pointer]:
+            - /url: https://www.cdc.gov/rss
+            - img "rss icon" [ref=e78]:  
+    - generic [ref=e81]:
+      - link "HHS.gov" [ref=e82] [cursor=pointer]:
+        - /url: https://hhs.gov
+      - link "USA.gov" [ref=e83] [cursor=pointer]:
+        - /url: https://usa.gov

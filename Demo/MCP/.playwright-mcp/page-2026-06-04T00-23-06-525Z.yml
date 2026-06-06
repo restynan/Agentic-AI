@@ -1,0 +1,235 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://lifespan.io/
+      - link "Donate" [ref=e14] [cursor=pointer]:
+        - /url: /how-you-can-help/
+        - generic [ref=e16]: Donate
+      - link "Login" [ref=e21] [cursor=pointer]:
+        - /url: https://lifespan.io/wp-login.php
+        - generic [ref=e23]: Login
+    - generic [ref=e33]:
+      - navigation "Menu" [ref=e34]:
+        - list [ref=e35]:
+          - listitem [ref=e36]:
+            - link "About" [ref=e37] [cursor=pointer]:
+              - /url: /about-us/
+          - listitem [ref=e38]:
+            - link "Research" [ref=e39] [cursor=pointer]:
+              - /url: /our-research/
+          - listitem [ref=e40]:
+            - link "Education" [ref=e41] [cursor=pointer]:
+              - /url: /education-opportunities/
+          - listitem [ref=e42]:
+            - link "News Outlet" [ref=e43] [cursor=pointer]:
+              - /url: https://lifespan.io/news/
+          - listitem [ref=e44]:
+            - link "Investor Network" [ref=e45] [cursor=pointer]:
+              - /url: /longevity-investor-network/
+          - listitem [ref=e46]:
+            - link "Advocacy" [ref=e47] [cursor=pointer]:
+              - /url: /advocacy/
+          - listitem [ref=e48]:
+            - link "Resources" [ref=e49] [cursor=pointer]:
+              - /url: https://lifespan.io/resources/
+          - listitem [ref=e50]:
+            - link "Get Involved" [ref=e51] [cursor=pointer]:
+              - /url: https://lifespan.io/get-involved/
+      - text:  
+    - text:  
+  - generic [ref=e56]:
+    - heading "404" [level=2] [ref=e59]
+    - heading "It looks like the page you’re looking for no longer exists or has moved to a new location." [level=2] [ref=e62]
+    - generic [ref=e63]:
+      - link "My Account" [ref=e67] [cursor=pointer]:
+        - /url: /your-account/
+        - generic [ref=e69]: My Account
+      - link "Lifespan Homepage" [ref=e73] [cursor=pointer]:
+        - /url: http://lifespan.io/
+        - generic [ref=e75]: Lifespan Homepage
+      - link "Support LRI Research" [ref=e79] [cursor=pointer]:
+        - /url: /donate
+        - generic [ref=e81]: Support LRI Research
+      - link "Our Latest News" [ref=e85] [cursor=pointer]:
+        - /url: /news
+        - generic [ref=e87]: Our Latest News
+    - heading "Or Search Here" [level=2] [ref=e90]
+    - generic [ref=e95]:
+      - generic [ref=e96]:
+        - text: 
+        - generic:
+          - generic: 
+        - textbox "Enter Search Keyword" [ref=e97]
+      - button "Search" [ref=e98] [cursor=pointer]
+  - contentinfo [ref=e99]:
+    - generic [ref=e101]:
+      - generic [ref=e102]:
+        - heading "Receive our NewslEtter" [level=4] [ref=e105]
+        - paragraph [ref=e108]: Sign up to stay informed about the latest news and opportunities with LRI!
+      - form "New Form" [ref=e112]:
+        - generic [ref=e113]:
+          - textbox "Email" [ref=e115]
+          - button "Send" [ref=e117] [cursor=pointer]:
+            - generic [ref=e119]: Send
+    - generic [ref=e121]:
+      - link [ref=e125] [cursor=pointer]:
+        - /url: https://lifespan.io/
+      - list [ref=e129]:
+        - listitem [ref=e130]:
+          - link "Facebook-f" [ref=e131] [cursor=pointer]:
+            - /url: https://www.facebook.com/LifespanResearchInstitute/
+            - generic [ref=e132]: Facebook-f
+            - generic [ref=e133]: 
+        - listitem [ref=e134]:
+          - link "X-twitter" [ref=e135] [cursor=pointer]:
+            - /url: https://x.com/LifespanRI/
+            - generic [ref=e136]: X-twitter
+        - listitem [ref=e138]:
+          - link [ref=e139] [cursor=pointer]:
+            - /url: https://bsky.app/profile/lifespanri.bsky.social
+            - img [ref=e141]
+        - listitem [ref=e143]:
+          - link "Discord" [ref=e144] [cursor=pointer]:
+            - /url: https://discord.gg/NRvWdM53cb
+            - generic [ref=e145]: Discord
+            - generic [ref=e146]: 
+        - listitem [ref=e147]:
+          - link "Youtube" [ref=e148] [cursor=pointer]:
+            - /url: https://www.youtube.com/lifespanio
+            - generic [ref=e149]: Youtube
+            - generic [ref=e150]: 
+        - listitem [ref=e151]:
+          - link "Instagram" [ref=e152] [cursor=pointer]:
+            - /url: https://www.instagram.com/lifespanresearchinstitute/
+            - generic [ref=e153]: Instagram
+            - generic [ref=e154]: 
+        - listitem [ref=e155]:
+          - link "Linkedin-in" [ref=e156] [cursor=pointer]:
+            - /url: http://linkedin.com/company/lifespanresearchinstitute/
+            - generic [ref=e157]: Linkedin-in
+            - generic [ref=e158]: 
+    - generic [ref=e160]:
+      - link [ref=e164] [cursor=pointer]:
+        - /url: https://lifespan.io/
+      - list [ref=e168]:
+        - listitem [ref=e169]:
+          - link "Facebook-f" [ref=e170] [cursor=pointer]:
+            - /url: https://www.facebook.com/lifespannews/
+            - generic [ref=e171]: Facebook-f
+            - generic [ref=e172]: 
+        - listitem [ref=e173]:
+          - link "X-twitter" [ref=e174] [cursor=pointer]:
+            - /url: https://x.com/LifespanNews
+            - generic [ref=e175]: X-twitter
+        - listitem [ref=e177]:
+          - link [ref=e178] [cursor=pointer]:
+            - /url: https://bsky.app/profile/lifespannews.bsky.social
+            - img [ref=e180]
+        - listitem [ref=e182]:
+          - link "Linkedin-in" [ref=e183] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/lifespannews/
+            - generic [ref=e184]: Linkedin-in
+            - generic [ref=e185]: 
+    - generic [ref=e188]:
+      - generic [ref=e189]:
+        - heading "About Us" [level=4] [ref=e192]:
+          - link "About Us" [ref=e193] [cursor=pointer]:
+            - /url: /about-us
+        - list [ref=e196]:
+          - listitem [ref=e197]:
+            - link "LRI Leadership" [ref=e198] [cursor=pointer]:
+              - /url: /about-us/board-of-directors/
+              - generic [ref=e199]: LRI Leadership
+          - listitem [ref=e200]:
+            - link "LRI Team" [ref=e201] [cursor=pointer]:
+              - /url: /about-us/team/
+              - generic [ref=e202]: LRI Team
+          - listitem [ref=e203]:
+            - link "Organizational Reports" [ref=e204] [cursor=pointer]:
+              - /url: /about-us#organizational-reports
+              - generic [ref=e205]: Organizational Reports
+          - listitem [ref=e206]:
+            - link "Contact Us" [ref=e207] [cursor=pointer]:
+              - /url: /get-involved/#connect
+              - generic [ref=e208]: Contact Us
+          - listitem [ref=e209]:
+            - 'link "Tax EIN: 94-3473864" [ref=e210] [cursor=pointer]':
+              - /url: https://www.guidestar.org/profile/94-3473864
+              - generic [ref=e211]: "Tax EIN: 94-3473864"
+      - generic [ref=e212]:
+        - heading "Our Research" [level=4] [ref=e215]:
+          - link "Our Research" [ref=e216] [cursor=pointer]:
+            - /url: /our-research
+        - list [ref=e219]:
+          - listitem [ref=e220]:
+            - link "Research Directions" [ref=e221] [cursor=pointer]:
+              - /url: /our-research/
+              - generic [ref=e222]: Research Directions
+          - listitem [ref=e223]:
+            - link "Supported Projects" [ref=e224] [cursor=pointer]:
+              - /url: /our-research/supported-research/
+              - generic [ref=e225]: Supported Projects
+          - listitem [ref=e226]:
+            - link "Investments" [ref=e227] [cursor=pointer]:
+              - /url: /our-research/investments/
+              - generic [ref=e228]: Investments
+          - listitem [ref=e229]:
+            - link "LRI Publications" [ref=e230] [cursor=pointer]:
+              - /url: /about/lri-publications/
+              - generic [ref=e231]: LRI Publications
+      - generic [ref=e232]:
+        - heading "Education Opportunities" [level=4] [ref=e235]:
+          - link "Education Opportunities" [ref=e236] [cursor=pointer]:
+            - /url: /education-opportunities
+        - list [ref=e239]:
+          - listitem [ref=e240]:
+            - link "Summer Scholars Program" [ref=e241] [cursor=pointer]:
+              - /url: /education-opportunities/summer-scholars
+              - generic [ref=e242]: Summer Scholars Program
+          - listitem [ref=e243]:
+            - link "Post-Baccalaureate" [ref=e244] [cursor=pointer]:
+              - /url: /education-opportunities/postbacc-fellowship
+              - generic [ref=e245]: Post-Baccalaureate
+          - listitem [ref=e246]:
+            - link "Host Lab Signup" [ref=e247] [cursor=pointer]:
+              - /url: /host-hub-signup/
+              - generic [ref=e248]: Host Lab Signup
+      - generic [ref=e249]:
+        - heading "Get Involved" [level=4] [ref=e252]:
+          - link "Get Involved" [ref=e253] [cursor=pointer]:
+            - /url: /get-involved/
+        - list [ref=e256]:
+          - listitem [ref=e257]:
+            - link "Connect" [ref=e258] [cursor=pointer]:
+              - /url: /get-involved/#connect
+              - generic [ref=e259]: Connect
+          - listitem [ref=e260]:
+            - link "Work With Us" [ref=e261] [cursor=pointer]:
+              - /url: https://lifespan.io/get-involved/work-with-us/
+              - generic [ref=e262]: Work With Us
+          - listitem [ref=e263]:
+            - link "Subscribe" [ref=e264] [cursor=pointer]:
+              - /url: /newsletter-sign-up/
+              - generic [ref=e265]: Subscribe
+          - listitem [ref=e266]:
+            - link "Lifespan Alliance" [ref=e267] [cursor=pointer]:
+              - /url: /get-involved/become-a-sponsor/
+              - generic [ref=e268]: Lifespan Alliance
+          - listitem [ref=e269]:
+            - link "Donate" [ref=e270] [cursor=pointer]:
+              - /url: /how-you-can-help/
+              - generic [ref=e271]: Donate
+    - generic [ref=e274]:
+      - paragraph [ref=e277]: © 2026 Lifespan Research Institute – ALL RIGHTS RESERVED
+      - list [ref=e280]:
+        - listitem [ref=e281]:
+          - link "Terms of Use" [ref=e282] [cursor=pointer]:
+            - /url: /terms-of-use/
+            - generic [ref=e283]: Terms of Use
+        - listitem [ref=e284]:
+          - link "Privacy Policy" [ref=e285] [cursor=pointer]:
+            - /url: /privacy-policy/
+            - generic [ref=e286]: Privacy Policy
+  - generic [ref=e287]: desktop
+  - text: 

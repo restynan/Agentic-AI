@@ -1,0 +1,6 @@
+[     507ms] [LOG] JQMIGRATE: Migrate is installed with logging active, version 1.4.1 @ https://www.ncbi.nlm.nih.gov/core/jig/1.15.6/js/jig.min.js:0
+[     610ms] [WARNING] Element #term is initialized with deprecated class, 'jig-ncbiclearbutton jig-ncbiautocomplete'. Use data-jig="ncbiclearbutton" instead. @ https://www.ncbi.nlm.nih.gov/core/jig/1.15.6/js/jig.min.js:0
+[     611ms] [WARNING] Element #term is initialized with deprecated class, 'jig-ncbiclearbutton jig-ncbiautocomplete'. Use data-jig="ncbiautocomplete" instead. @ https://www.ncbi.nlm.nih.gov/core/jig/1.15.6/js/jig.min.js:0
+[     671ms] [WARNING] Element #ui-ncbiexpander-2 is initialized with deprecated class, 'jig-ncbiexpander'. Use data-jig="ncbiexpander" instead. @ https://www.ncbi.nlm.nih.gov/core/jig/1.15.6/js/jig.min.js:0
+[     674ms] [WARNING] Element #ui-ncbiexpander-3 is initialized with deprecated class, 'jig-ncbiexpander'. Use data-jig="ncbiexpander" instead. @ https://www.ncbi.nlm.nih.gov/core/jig/1.15.6/js/jig.min.js:0
+[     675ms] [WARNING] Element #ui-ncbiexpander-4 is initialized with deprecated class, 'jig-ncbiexpander'. Use data-jig="ncbiexpander" instead. @ https://www.ncbi.nlm.nih.gov/core/jig/1.15.6/js/jig.min.js:0

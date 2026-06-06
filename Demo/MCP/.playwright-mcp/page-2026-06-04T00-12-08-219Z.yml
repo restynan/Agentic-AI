@@ -1,0 +1,81 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#MainContent"
+  - banner [ref=e3]:
+    - generic [ref=e6]:
+      - link [ref=e7] [cursor=pointer]:
+        - /url: /
+        - img [ref=e9]
+      - generic:
+        - generic:
+          - list
+  - main [ref=e17]:
+    - generic [ref=e21]:
+      - heading "The page you’re looking for can’t be found." [level=1] [ref=e22]:
+        - generic [ref=e24]: The page you’re looking for
+        - generic [ref=e26]: can’t be found.
+      - link "Return to Home" [ref=e28] [cursor=pointer]:
+        - /url: /
+  - contentinfo [ref=e29]:
+    - generic [ref=e30]:
+      - generic [ref=e32]:
+        - generic [ref=e34]:
+          - heading "Join the Longevity Revolution" [level=2] [ref=e35]
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - generic [ref=e39]: Email
+              - textbox "Email" [ref=e40]
+              - button "Subscribe" [ref=e41] [cursor=pointer]: Join Early Access
+            - paragraph [ref=e42]: No spam, ever.
+        - generic [ref=e44]:
+          - link [ref=e46] [cursor=pointer]:
+            - /url: /
+            - img [ref=e47]
+          - generic [ref=e49]:
+            - generic [ref=e50]: Join us on
+            - list [ref=e51]:
+              - listitem [ref=e52]:
+                - link "Instagram" [ref=e53] [cursor=pointer]:
+                  - /url: https://www.instagram.com/lifespan
+                  - img "Instagram"
+              - listitem [ref=e54]:
+                - link "X" [ref=e55] [cursor=pointer]:
+                  - /url: https://x.com/JoinLifespan
+                  - img "X"
+              - listitem [ref=e56]:
+                - link "Youtube" [ref=e57] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCwD5YYkbYmN2iFHON9FyDXg
+                  - img "Youtube"
+              - listitem [ref=e58]:
+                - link "Apple Podcasts" [ref=e59] [cursor=pointer]:
+                  - /url: https://podcasts.apple.com/au/podcast/lifespan-with-dr-david-sinclair/id1601709306
+                  - img "Apple Podcasts"
+              - listitem [ref=e60]:
+                - link "Spotify" [ref=e61] [cursor=pointer]:
+                  - /url: https://open.spotify.com/show/3PkkSdQE8DfeiKvSk1Mg1J
+                  - img "Spotify"
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - paragraph [ref=e66]: © 2026 Lifespan Group LLC. All rights reserved. Unauthorized use, reproduction, or distribution is prohibited.
+          - paragraph [ref=e67]:
+            - link "Terms of Use" [ref=e68] [cursor=pointer]:
+              - /url: /pages/terms-of-use
+            - text: "|"
+            - link "Privacy Policy" [ref=e69] [cursor=pointer]:
+              - /url: /pages/privacy-policy
+            - text: "|"
+            - link "Your Privacy Choices" [ref=e70] [cursor=pointer]:
+              - /url: /pages/data-sharing-opt-out
+            - text: "|"
+            - link "Disclaimers" [ref=e71] [cursor=pointer]:
+              - /url: /pages/disclaimers
+            - text: "|"
+            - link "Accessibility" [ref=e72] [cursor=pointer]:
+              - /url: /pages/accessibility
+            - text: "|"
+            - link "Cookie Policy" [ref=e73] [cursor=pointer]:
+              - /url: /pages/cookies
+        - generic [ref=e74]:
+          - text: Designed in partnership with
+          - link "Create Ape" [ref=e75] [cursor=pointer]:
+            - /url: https://www.createape.com

@@ -1,0 +1,64 @@
+[     439ms] [WARNING] <link rel=preload> must have a valid `as` value @ https://www.citigroup.com/global:0
+[     577ms] [LOG] Cookie Consent manifest retrieved for www.citigroup.com {responseBody: Object, responseHeaders: Headers} @ https://www.citigroup.com/global/cookieconsent/static/eppublic/cookieConsent.js:0
+[     577ms] [LOG] Loading OneTrust scripts with domainId c29d3ff4-8548-4e74-8398-9a2583ccf52d @ https://www.citigroup.com/global/cookieconsent/static/eppublic/cookieConsent.js:0
+[     909ms] [LOG] Tracker loading started. @ https://www.citigroup.com/global/epfdigitaltracking/eppublic/glassboxcontrol/gbSaaS_Api_tracker_v2.js:23
+[     909ms] [LOG] Tracker has been injected. @ https://www.citigroup.com/global/epfdigitaltracking/eppublic/glassboxcontrol/gbSaaS_Api_tracker_v2.js:776
+[     920ms] [LOG] PORTLET TYPE:  GpaMenu @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     926ms] [LOG] PORTLET TYPE:  AdaSkip @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     926ms] [LOG] PORTLET TYPE:  GpaPureText @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     927ms] [LOG] PORTLET TYPE:  GpaHeroBanner @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     930ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     931ms] [LOG] PORTLET TYPE:  GpaCard @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     935ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     935ms] [LOG] PORTLET TYPE:  GpaArticle @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     936ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     936ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     937ms] [LOG] PORTLET TYPE:  GpaCardCarousel @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     943ms] [LOG] PORTLET TYPE:  GpaArticlesCarousel @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     949ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     949ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     950ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     950ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     950ms] [LOG] PORTLET TYPE:  GpaHighlights @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     954ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     954ms] [LOG] PORTLET TYPE:  GpaVisitedLink @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     955ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     955ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     955ms] [LOG] PORTLET TYPE:  GpaNewSubscribe @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     960ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     960ms] [LOG] PORTLET TYPE:  GpaFooter @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[     963ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1052ms] Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at Xe (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:82:222)
+    at Rk (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:253:283)
+    at Si (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:195:185)
+    at Lk (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:195:158)
+    at Oi (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:185:271)
+    at S (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react.production.min.js?v=18.2.0:17:25)
+    at MessagePort.U (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react.production.min.js?v=18.2.0:21:60)
+[    1052ms] Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at Xe (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:82:222)
+    at Rk (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:253:283)
+    at Si (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:195:185)
+    at Lk (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:195:158)
+    at Oi (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:185:271)
+    at S (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react.production.min.js?v=18.2.0:17:25)
+    at MessagePort.U (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react.production.min.js?v=18.2.0:21:60)
+[    1052ms] Error: Minified React error #418; visit https://reactjs.org/docs/error-decoder.html?invariant=418 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at Xe (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:82:222)
+    at Rk (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:253:283)
+    at Si (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:195:185)
+    at Lk (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:195:158)
+    at Oi (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:185:271)
+    at S (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react.production.min.js?v=18.2.0:17:25)
+    at MessagePort.U (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react.production.min.js?v=18.2.0:21:60)
+[    1052ms] Error: Minified React error #422; visit https://reactjs.org/docs/error-decoder.html?invariant=422 for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at vk (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:137:301)
+    at vi (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:135:237)
+    at Rk (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:253:486)
+    at Si (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:195:185)
+    at Lk (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:195:158)
+    at Oi (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react-dom.production.min.js?v=18.2.0:185:271)
+    at S (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react.production.min.js?v=18.2.0:17:25)
+    at MessagePort.U (https://www.citigroup.com/global/citigroup-ui/akpublic/libs/js/react.production.min.js?v=18.2.0:21:60)
+[    1173ms] [LOG] Loading detector. @ https://www.citigroup.com/global/epfdigitaltracking/eppublic/glassboxcontrol/gbSaaS_Api_tracker_v2.js:515

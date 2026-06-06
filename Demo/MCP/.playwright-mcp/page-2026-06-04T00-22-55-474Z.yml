@@ -1,0 +1,387 @@
+- generic [active] [ref=e1]:
+  - iframe [ref=e2]:
+    
+  - generic [ref=e5]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - list
+    - banner [ref=e9]:
+      - link "Skip to content" [ref=e10] [cursor=pointer]:
+        - /url: "#main-content"
+      - navigation "Primary" [ref=e13]:
+        - generic [ref=e14]:
+          - link "Mayo Clinic Home Page" [ref=e20] [cursor=pointer]:
+            - /url: /
+            - img "Mayo Clinic Home Page" [ref=e21]
+          - generic [ref=e27]:
+            - list [ref=e29]:
+              - listitem [ref=e30]:
+                - button "Care at Mayo Clinic" [ref=e33] [cursor=pointer]:
+                  - generic [ref=e34]:
+                    - generic [ref=e35]: Care at Mayo Clinic
+                    - img [ref=e37]
+              - listitem [ref=e39]:
+                - button "Health Library" [ref=e42] [cursor=pointer]:
+                  - generic [ref=e43]:
+                    - generic [ref=e44]: Health Library
+                    - img [ref=e46]
+              - listitem [ref=e48]:
+                - button "For Medical Professionals" [ref=e51] [cursor=pointer]:
+                  - generic [ref=e52]:
+                    - generic [ref=e53]: For Medical Professionals
+                    - img [ref=e55]
+              - listitem [ref=e57]:
+                - button "Research & Education at Mayo Clinic" [ref=e60] [cursor=pointer]:
+                  - generic [ref=e61]:
+                    - generic [ref=e62]: Research & Education at Mayo Clinic
+                    - img [ref=e64]
+              - listitem [ref=e66]:
+                - button "Giving to Mayo Clinic" [ref=e69] [cursor=pointer]:
+                  - generic [ref=e70]:
+                    - generic [ref=e71]: Giving to Mayo Clinic
+                    - img [ref=e73]
+            - list [ref=e78]:
+              - listitem [ref=e79]:
+                - link "Request appointment" [ref=e81] [cursor=pointer]:
+                  - /url: /appointments
+                  - generic [ref=e86]: Request appointment
+              - listitem [ref=e87]:
+                - link "Register/Log in" [ref=e90] [cursor=pointer]:
+                  - /url: /account
+                  - generic [ref=e93]:
+                    - img [ref=e95]
+                    - generic [ref=e99]: Register/Log in
+              - listitem [ref=e100]:
+                - button "Search" [ref=e102] [cursor=pointer]:
+                  - generic [ref=e104]:
+                    - img [ref=e105]
+                    - generic [ref=e108]: Search
+    - main [ref=e110]:
+      - generic [ref=e111]:
+        - generic [ref=e119]:
+          - heading "Page Not Found" [level=1] [ref=e121]
+          - generic [ref=e122]:
+            - paragraph [ref=e123]: The page you are trying to reach is not available on our site.
+            - paragraph [ref=e124]: We are sorry for this inconvenience. The page name may have changed, you may have happened upon a broken link, or the URL may be entered incorrectly.
+            - paragraph [ref=e125]: Regardless of the problem, we'd like to help you find what you're looking for.
+            - paragraph [ref=e126]: "Here are some alternatives for finding the information you seek:"
+            - list [ref=e127]:
+              - listitem [ref=e128]: Our site search is located at the top of this page.
+              - listitem [ref=e129]:
+                - text: View our
+                - link "site map" [ref=e130] [cursor=pointer]:
+                  - /url: /site-help/site-map
+                - text: .
+              - listitem [ref=e131]:
+                - text: Begin at our
+                - link "home page" [ref=e132] [cursor=pointer]:
+                  - /url: /
+                - text: and navigate through.
+              - listitem [ref=e133]:
+                - link "Contact us" [ref=e134] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/about-mayo-clinic/contact
+                - text: with your question.
+        - generic [ref=e140]:
+          - heading "Fuel groundbreaking medical research!" [level=2] [ref=e145]
+          - link "Give Today" [ref=e148] [cursor=pointer]:
+            - /url: https://give.mayoclinic.org/campaign/741667/donate?utm_source=devorgtilead&utm_medium=devweb&utm_campaign=devevergreen/#!/donation/checkout?amount=100&preset1=50&preset2=100&preset3=250&preset4=1000%3Fcurrency%3DUSD&c_src=25R001WG1MWV90Z24B
+            - generic [ref=e152]: Give Today
+          - paragraph [ref=e156]: Your donation powers the future of medicine and helps save lives.
+    - navigation "Secondary" [ref=e160]:
+      - generic [ref=e163]:
+        - generic [ref=e165]:
+          - list [ref=e169]:
+            - listitem [ref=e170]:
+              - link "Find a doctor" [ref=e172] [cursor=pointer]:
+                - /url: https://www.mayoclinic.org/appointments/find-a-doctor
+                - generic [ref=e174]:
+                  - generic [ref=e175]:
+                    - img [ref=e177]
+                    - generic [ref=e181]: Find a doctor
+                  - img [ref=e183]
+            - listitem [ref=e185]:
+              - link "Explore careers" [ref=e187] [cursor=pointer]:
+                - /url: https://jobs.mayoclinic.org
+                - generic [ref=e189]:
+                  - generic [ref=e190]:
+                    - img [ref=e192]
+                    - generic [ref=e193]: Explore careers
+                  - img [ref=e195]
+            - listitem [ref=e197]:
+              - link "Sign up for free e-newsletters" [ref=e199] [cursor=pointer]:
+                - /url: https://links.e.response.mayoclinic.org/preferencecenter
+                - generic [ref=e201]:
+                  - generic [ref=e202]:
+                    - img [ref=e204]
+                    - generic [ref=e205]: Sign up for free e-newsletters
+                  - img [ref=e207]
+          - generic [ref=e210]:
+            - heading "About Mayo Clinic" [level=2] [ref=e213]:
+              - link "About Mayo Clinic" [ref=e215] [cursor=pointer]:
+                - /url: /about-mayo-clinic
+                - generic [ref=e216]:
+                  - text: About Mayo Clinic
+                  - img [ref=e219]
+            - list [ref=e222]:
+              - listitem [ref=e223]:
+                - link "About this Site" [ref=e225] [cursor=pointer]:
+                  - /url: /about-this-site
+                  - generic [ref=e229]: About this Site
+              - listitem [ref=e230]:
+                - link "Contact Us" [ref=e232] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/contact
+                  - generic [ref=e236]: Contact Us
+              - listitem [ref=e237]:
+                - link "Locations" [ref=e239] [cursor=pointer]:
+                  - /url: /locations
+                  - generic [ref=e243]: Locations
+              - listitem [ref=e244]:
+                - link "Health Information Policy" [ref=e246] [cursor=pointer]:
+                  - /url: /about-this-site/health-information-policy
+                  - generic [ref=e250]: Health Information Policy
+              - listitem [ref=e251]:
+                - link "Medicare Accountable Care Organization (ACO)" [ref=e253] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/aco
+                  - generic [ref=e257]: Medicare Accountable Care Organization (ACO)
+              - listitem [ref=e258]:
+                - link "Media Requests" [ref=e260] [cursor=pointer]:
+                  - /url: https://newsnetwork.mayoclinic.org/newsroom/
+                  - generic [ref=e264]: Media Requests
+              - listitem [ref=e265]:
+                - link "News Network" [ref=e267] [cursor=pointer]:
+                  - /url: https://newsnetwork.mayoclinic.org/
+                  - generic [ref=e271]: News Network
+              - listitem [ref=e272]:
+                - link "Price Transparency" [ref=e274] [cursor=pointer]:
+                  - /url: /billing-insurance/price-estimates/chargemaster
+                  - generic [ref=e278]: Price Transparency
+        - generic [ref=e280]:
+          - generic [ref=e282]:
+            - heading "Medical Professionals" [level=2] [ref=e285]:
+              - link "Medical Professionals" [ref=e287] [cursor=pointer]:
+                - /url: https://www.mayoclinic.org/medical-professionals
+                - generic [ref=e288]:
+                  - text: Medical
+                  - generic [ref=e289]:
+                    - text: Professionals
+                    - img [ref=e291]
+            - list [ref=e294]:
+              - listitem [ref=e295]:
+                - link "AskMayoExpert" [ref=e297] [cursor=pointer]:
+                  - /url: https://askmayoexpert.mayoclinic.org/
+                  - generic [ref=e301]: AskMayoExpert
+              - listitem [ref=e302]:
+                - link "Clinical Trials" [ref=e304] [cursor=pointer]:
+                  - /url: https://www.mayo.edu/research/clinical-trials
+                  - generic [ref=e308]: Clinical Trials
+              - listitem [ref=e309]:
+                - link "Mayo Clinic Alumni Association" [ref=e311] [cursor=pointer]:
+                  - /url: https://alumniassociation.mayo.edu
+                  - generic [ref=e315]: Mayo Clinic Alumni Association
+              - listitem [ref=e316]:
+                - link "Refer a Patient" [ref=e318] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/medical-professionals/provider-relations/refer-patient
+                  - generic [ref=e322]: Refer a Patient
+          - generic [ref=e324]:
+            - heading "Businesses" [level=2] [ref=e327]:
+              - link "Businesses" [ref=e329] [cursor=pointer]:
+                - /url: https://businessdevelopment.mayoclinic.org
+                - generic [ref=e330]:
+                  - text: Businesses
+                  - img [ref=e333]
+            - list [ref=e336]:
+              - listitem [ref=e337]:
+                - link "Executive Health Program" [ref=e339] [cursor=pointer]:
+                  - /url: /executive-health
+                  - generic [ref=e343]: Executive Health Program
+              - listitem [ref=e344]:
+                - link "International Business Collaborations" [ref=e346] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/international-business-collaborations
+                  - generic [ref=e350]: International Business Collaborations
+              - listitem [ref=e351]:
+                - link "Facilities & Real Estate" [ref=e353] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/facilities-and-real-estate
+                  - generic [ref=e357]: Facilities & Real Estate
+              - listitem [ref=e358]:
+                - link "Supplier Information" [ref=e360] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/supplier-information
+                  - generic [ref=e364]: Supplier Information
+          - generic [ref=e366]:
+            - heading "Students" [level=2] [ref=e369]:
+              - link "Students" [ref=e371] [cursor=pointer]:
+                - /url: https://college.mayo.edu
+                - generic [ref=e372]:
+                  - text: Students
+                  - img [ref=e375]
+            - list [ref=e378]:
+              - listitem [ref=e379]:
+                - link "Admissions Requirements" [ref=e381] [cursor=pointer]:
+                  - /url: https://college.mayo.edu/admissions-and-tuition/
+                  - generic [ref=e385]: Admissions Requirements
+              - listitem [ref=e386]:
+                - link "Degree Programs" [ref=e388] [cursor=pointer]:
+                  - /url: https://college.mayo.edu/academics/
+                  - generic [ref=e392]: Degree Programs
+              - listitem [ref=e393]:
+                - link "Student & Faculty Portal" [ref=e395] [cursor=pointer]:
+                  - /url: https://edlinkplus.mayo.edu/
+                  - generic [ref=e399]: Student & Faculty Portal
+        - generic [ref=e401]:
+          - generic [ref=e403]:
+            - heading "Researchers" [level=2] [ref=e406]:
+              - link "Researchers" [ref=e408] [cursor=pointer]:
+                - /url: https://www.mayo.edu/research
+                - generic [ref=e409]:
+                  - text: Researchers
+                  - img [ref=e412]
+            - list [ref=e415]:
+              - listitem [ref=e416]:
+                - link "Research Faculty" [ref=e418] [cursor=pointer]:
+                  - /url: https://www.mayo.edu/research/faculty
+                  - generic [ref=e422]: Research Faculty
+              - listitem [ref=e423]:
+                - link "Laboratories" [ref=e425] [cursor=pointer]:
+                  - /url: https://www.mayo.edu/research/labs
+                  - generic [ref=e429]: Laboratories
+          - generic [ref=e431]:
+            - heading "International Patients" [level=2] [ref=e434]:
+              - link "International Patients" [ref=e436] [cursor=pointer]:
+                - /url: /international
+                - generic [ref=e437]:
+                  - text: International
+                  - generic [ref=e438]:
+                    - text: Patients
+                    - img [ref=e440]
+            - list [ref=e443]:
+              - listitem [ref=e444]:
+                - link "Appointments" [ref=e446] [cursor=pointer]:
+                  - /url: /international/contact
+                  - generic [ref=e450]: Appointments
+              - listitem [ref=e451]:
+                - link "Financial Services" [ref=e453] [cursor=pointer]:
+                  - /url: /international/costs-and-insurance
+                  - generic [ref=e457]: Financial Services
+              - listitem [ref=e458]:
+                - link "Representative Offices" [ref=e460] [cursor=pointer]:
+                  - /url: /international/support/representative-offices
+                  - generic [ref=e464]: Representative Offices
+          - generic [ref=e466]:
+            - heading "Charitable Care & Financial Assistance" [level=2] [ref=e469]:
+              - link "Charitable Care & Financial Assistance" [ref=e471] [cursor=pointer]:
+                - /url: /billing-insurance/financial-assistance
+                - generic [ref=e472]:
+                  - text: Charitable Care & Financial
+                  - generic [ref=e473]:
+                    - text: Assistance
+                    - img [ref=e475]
+            - link "Community Health Needs Assessment" [ref=e479] [cursor=pointer]:
+              - /url: https://www.communityengagement.mayoclinic.org/community-health-needs-assessment
+              - generic [ref=e483]: Community Health Needs Assessment
+            - list [ref=e485]:
+              - listitem [ref=e486]:
+                - link "Financial Assistance Documents – Arizona" [ref=e488] [cursor=pointer]:
+                  - /url: /billing-insurance/financial-assistance/arizona-documents
+                  - generic [ref=e492]: Financial Assistance Documents – Arizona
+              - listitem [ref=e493]:
+                - link "Financial Assistance Documents – Florida" [ref=e495] [cursor=pointer]:
+                  - /url: /billing-insurance/financial-assistance/florida-documents
+                  - generic [ref=e499]: Financial Assistance Documents – Florida
+              - listitem [ref=e500]:
+                - link "Financial Assistance Documents – Minnesota" [ref=e502] [cursor=pointer]:
+                  - /url: /billing-insurance/financial-assistance/minnesota-documents
+                  - generic [ref=e506]: Financial Assistance Documents – Minnesota
+        - separator [ref=e509]
+        - generic [ref=e513]:
+          - heading "Follow Mayo Clinic" [level=2] [ref=e516]
+          - list [ref=e518]:
+            - listitem [ref=e519]:
+              - link "X" [ref=e521] [cursor=pointer]:
+                - /url: https://x.com/mayoclinic
+                - generic [ref=e524]:
+                  - img [ref=e526]
+                  - generic [ref=e528]: X
+            - listitem [ref=e529]:
+              - link "YouTube" [ref=e531] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/mayoclinic
+                - generic [ref=e534]:
+                  - img [ref=e536]
+                  - generic [ref=e538]: YouTube
+            - listitem [ref=e539]:
+              - link "Facebook" [ref=e541] [cursor=pointer]:
+                - /url: https://www.facebook.com/MayoClinic
+                - generic [ref=e544]:
+                  - img [ref=e546]
+                  - generic [ref=e548]: Facebook
+            - listitem [ref=e549]:
+              - link "LinkedIn" [ref=e551] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/mayo-clinic
+                - generic [ref=e554]:
+                  - img [ref=e556]
+                  - generic [ref=e558]: LinkedIn
+            - listitem [ref=e559]:
+              - link "Instagram" [ref=e561] [cursor=pointer]:
+                - /url: https://www.instagram.com/mayoclinic/
+                - generic [ref=e564]:
+                  - img [ref=e566]
+                  - generic [ref=e570]: Instagram
+        - generic [ref=e574]:
+          - heading "Get the Mayo Clinic app" [level=2] [ref=e577]
+          - list [ref=e579]:
+            - listitem [ref=e580]:
+              - link "Android App on Google Play" [ref=e583] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.mayoclinic.patient&hl=en%27
+                - img "Android App on Google Play" [ref=e584]
+            - listitem [ref=e585]:
+              - link "Apple Download on the App Store" [ref=e588] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/mayo-clinic/id523220194
+                - img "Apple Download on the App Store" [ref=e589]
+    - contentinfo [ref=e593]:
+      - generic [ref=e596]:
+        - navigation "legal" [ref=e598]:
+          - list [ref=e601]:
+            - listitem [ref=e602]:
+              - link "Terms & Conditions" [ref=e604] [cursor=pointer]:
+                - /url: /about-this-site/terms-conditions-use-policy
+                - generic [ref=e608]: Terms & Conditions
+            - listitem [ref=e609]:
+              - link "Privacy Policy" [ref=e611] [cursor=pointer]:
+                - /url: /about-this-site/privacy-policy
+                - generic [ref=e615]: Privacy Policy
+            - listitem [ref=e616]:
+              - link "Notice of Privacy Practices" [ref=e618] [cursor=pointer]:
+                - /url: https://mcforms.mayo.edu/mc5200-mc5299/mc5256-01.pdf
+                - generic [ref=e622]: Notice of Privacy Practices
+            - listitem [ref=e623]:
+              - link "Notice of Nondiscrimination" [ref=e625] [cursor=pointer]:
+                - /url: https://mcforms.mayo.edu/mc2500-mc2599/mc2570-61.pdf
+                - generic [ref=e629]: Notice of Nondiscrimination
+            - listitem [ref=e630]:
+              - link "Digital Accessibility Statement" [ref=e632] [cursor=pointer]:
+                - /url: /about-this-site/accessibility-statement
+                - generic [ref=e636]: Digital Accessibility Statement
+            - listitem [ref=e637]:
+              - link "Advertising & Sponsorship Policy" [ref=e639] [cursor=pointer]:
+                - /url: /about-this-site/advertising-sponsorship-policy
+                - generic [ref=e643]: Advertising & Sponsorship Policy
+            - listitem [ref=e644]:
+              - link "Site Map" [ref=e646] [cursor=pointer]:
+                - /url: /site-help/site-map
+                - generic [ref=e650]: Site Map
+            - listitem [ref=e651]:
+              - link "Manage Cookies" [ref=e653] [cursor=pointer]:
+                - /url: https://www.mayoclinic.org/#
+                - generic [ref=e657]: Manage Cookies
+        - separator [ref=e662]
+        - generic [ref=e664]:
+          - paragraph [ref=e668]: © 1998-2026 Mayo Foundation for Medical Education and Research (MFMER). All rights reserved.
+          - navigation "language selector" [ref=e670]:
+            - generic [ref=e671]:
+              - generic [ref=e672]: "Language:"
+              - 'button "Language: English" [ref=e673] [cursor=pointer]':
+                - generic [ref=e674]:
+                  - generic [ref=e675]: English
+                  - generic:
+                    - img
+  - alert [ref=e676]

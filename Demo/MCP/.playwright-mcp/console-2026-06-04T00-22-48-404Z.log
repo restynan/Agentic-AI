@@ -1,0 +1,5 @@
+[     298ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api.sail-personalize.com/v1/personalize/simple?pageviews=2&isMobile=0:0
+[     298ms] [ERROR] Personalize call failed. SyntaxError: Unexpected token 'C', "Credential"... is not valid JSON @ https://ak.sail-horizon.com/spm/spm.v1.min.js:0
+[     564ms] [LOG] %c%s color: red; background: yellow; font-size: 24px; WARNING! @ https://www.gstatic.com/_/mss/boq-recaptcha/_/js/k=boq-recaptcha.RecaptchaChallengePageUi.en_US.zQ98IAlXUMM.2018.O/am=AAAAAGAm/d=1/excm=_b,_tp,challengeview/ed=1/dg=0/wt=2/ujg=1/rs=AP105Zi5_1qF2GEJUSnPEsQns11LKR5bPA/dti=1/m=_b,_tp:204
+[     564ms] [LOG] %c%s font-size: 18px; Using this console may allow attackers to impersonate you and steal your information using an attack called Self-XSS.
+Do not enter or paste code that you do not understand. @ https://www.gstatic.com/_/mss/boq-recaptcha/_/js/k=boq-recaptcha.RecaptchaChallengePageUi.en_US.zQ98IAlXUMM.2018.O/am=AAAAAGAm/d=1/excm=_b,_tp,challengeview/ed=1/dg=0/wt=2/ujg=1/rs=AP105Zi5_1qF2GEJUSnPEsQns11LKR5bPA/dti=1/m=_b,_tp:204

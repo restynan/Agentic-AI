@@ -1,0 +1,222 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner "Johns Hopkins Medicine" [ref=e4]:
+      - generic [ref=e5]:
+        - link "Skip to Main Content" [ref=e6] [cursor=pointer]:
+          - /url: "#skip"
+        - link "Johns Hopkins Medicine" [ref=e7] [cursor=pointer]:
+          - /url: https://www.hopkinsmedicine.org
+          - img "Johns Hopkins Medicine" [ref=e8]
+        - navigation "Johns Hopkins Medicine" [ref=e9]:
+          - button "Johns Hopkins Medicine Menu" [ref=e10] [cursor=pointer]:
+            - generic [ref=e11]: Johns Hopkins Medicine
+            - text: Menu
+        - search [ref=e12]:
+          - button "Search" [ref=e13] [cursor=pointer]:
+            - generic [ref=e14]: Search
+        - link "MyChart Login" [ref=e16] [cursor=pointer]:
+          - /url: https://mychart.hopkinsmedicine.org/
+          - generic [ref=e17]: MyChart Login
+    - banner "Health" [ref=e19]:
+      - generic [ref=e20]:
+        - heading "Health" [level=1] [ref=e22]:
+          - link "Health" [ref=e23] [cursor=pointer]:
+            - /url: /health
+        - navigation "Health" [ref=e25]:
+          - button "Health Menu" [ref=e27] [cursor=pointer]:
+            - generic [ref=e28]: Menu
+  - main [ref=e32]:
+    - article [ref=e35]:
+      - heading "Sorry, Page Not Found" [level=1] [ref=e36]
+      - generic [ref=e37]:
+        - paragraph [ref=e38]:
+          - strong [ref=e40]: If you have a medical emergency, please dial 911 on your phone.
+        - paragraph [ref=e41]
+        - paragraph [ref=e42]:
+          - generic [ref=e43]:
+            - text: We could not find the page you requested.
+            - text: Please visit our
+            - link "homepage" [ref=e44] [cursor=pointer]:
+              - /url: https://hopkinsmedicine.org/
+            - text: or search.
+        - search [ref=e45]:
+          - generic [ref=e46]: Search Johns Hopkins Medicine
+          - searchbox "Search Johns Hopkins Medicine" [ref=e47]
+          - button "Submit Search" [ref=e48] [cursor=pointer]:
+            - generic [ref=e49]: Submit Search
+  - contentinfo "Hopkins Page Footer" [ref=e51]:
+    - generic [ref=e53]:
+      - heading "Health" [level=2] [ref=e54]
+      - list [ref=e55]:
+        - listitem [ref=e56]:
+          - link "Conditions and Diseases" [ref=e57] [cursor=pointer]:
+            - /url: /health/conditions-and-diseases
+        - listitem [ref=e58]:
+          - link "Treatments, Tests and Therapies" [ref=e59] [cursor=pointer]:
+            - /url: /health/treatment-tests-and-therapies
+        - listitem [ref=e60]:
+          - link "Wellness and Prevention" [ref=e61] [cursor=pointer]:
+            - /url: /health/wellness-and-prevention
+        - listitem [ref=e62]:
+          - link "Caregiving" [ref=e63] [cursor=pointer]:
+            - /url: /health/caregiving
+    - generic [ref=e64]:
+      - generic [ref=e66]:
+        - heading "Johns Hopkins Medicine" [level=2] [ref=e68]:
+          - link "Johns Hopkins Medicine" [ref=e69] [cursor=pointer]:
+            - /url: https://www.hopkinsmedicine.org
+            - img "Johns Hopkins Medicine" [ref=e70]
+        - generic [ref=e71]:
+          - generic [ref=e73]:
+            - generic [ref=e74]: "Language Assistance Available:"
+            - list [ref=e75]:
+              - listitem [ref=e76]:
+                - link "Español" [ref=e77] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#spanish
+              - listitem [ref=e78]:
+                - link "አማርኛ" [ref=e79] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#amharic
+              - listitem [ref=e80]:
+                - link "繁體中文" [ref=e81] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#chinese
+              - listitem [ref=e82]:
+                - link "Français" [ref=e83] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#french
+              - listitem [ref=e84]:
+                - link "Tagalog" [ref=e85] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#tagalog
+              - listitem [ref=e86]:
+                - link "Русский" [ref=e87] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#russian
+              - listitem [ref=e88]:
+                - link "Português" [ref=e89] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#portugese
+              - listitem [ref=e90]:
+                - link "Italiano" [ref=e91] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#italian
+              - listitem [ref=e92]:
+                - link "Tiếng Việt" [ref=e93] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#vietnamese
+              - listitem [ref=e94]:
+                - link "Ɓàsɔ́ɔ̀-wùɖù-po-nyɔ̀" [ref=e95] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#KruBassa
+              - listitem [ref=e96]:
+                - link "Igbo asusu" [ref=e97] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#ibo
+              - listitem [ref=e98]:
+                - link "èdè Yorùbá" [ref=e99] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Yoruba
+              - listitem [ref=e100]:
+                - link "বাংলা" [ref=e101] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Bengali
+              - listitem [ref=e102]:
+                - link "日本語" [ref=e103] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#japanese
+              - listitem [ref=e104]:
+                - link "한국어" [ref=e105] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#korean
+              - listitem [ref=e106]:
+                - link "Kreyòl Ayisyen" [ref=e107] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Creole
+              - listitem [ref=e108]:
+                - link "العربية" [ref=e109] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Arabic
+              - listitem [ref=e110]:
+                - link "Deutsch" [ref=e111] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#German
+              - listitem [ref=e112]:
+                - link "Polski" [ref=e113] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Polish
+              - listitem [ref=e114]:
+                - link "Ελληνικά" [ref=e115] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Greek
+              - listitem [ref=e116]:
+                - link "ગુજરાતી" [ref=e117] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Gujarati
+              - listitem [ref=e118]:
+                - link "ภาษาไทย" [ref=e119] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Thai
+              - listitem [ref=e120]:
+                - link "اُردُو" [ref=e121] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Urdu
+              - listitem [ref=e122]:
+                - link "فارسی" [ref=e123] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Persian
+              - listitem [ref=e124]:
+                - link "हिंदी" [ref=e125] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Hindi
+              - listitem [ref=e126]:
+                - link "Deitsch" [ref=e127] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#PennDutch
+              - listitem [ref=e128]:
+                - link "ខ្មែរ" [ref=e129] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Cambodian
+              - listitem [ref=e130]:
+                - link "myanmar icon" [ref=e131] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#Burmese
+                  - img "myanmar icon" [ref=e132]
+              - listitem [ref=e133]:
+                - link "american sign language icon" [ref=e134] [cursor=pointer]:
+                  - /url: https://www.hopkinsmedicine.org/patient-care/patients-visitors/language-assistance-services#English
+                  - img "american sign language icon" [ref=e135]
+          - generic [ref=e136]:
+            - generic [ref=e137]:
+              - generic [ref=e138]: Contact & Privacy Information
+              - link "Contact Johns Hopkins Medicine" [ref=e140] [cursor=pointer]:
+                - /url: /patient-care/patients-visitors/contact-us
+              - generic [ref=e141]:
+                - link "Price Transparency" [ref=e142] [cursor=pointer]:
+                  - /url: /patient-care/patients-visitors/billing-insurance/pay-bill/charges-fees
+                - text: "|"
+                - link "Patient Care Locations" [ref=e143] [cursor=pointer]:
+                  - /url: /patient-care/locations
+              - generic [ref=e144]:
+                - link "Notice of Privacy Practices" [ref=e145] [cursor=pointer]:
+                  - /url: /patient-privacy-information
+                - text: "|"
+                - link "Privacy Statement" [ref=e146] [cursor=pointer]:
+                  - /url: https://it.johnshopkins.edu/policies/privacystatement
+              - generic [ref=e147]:
+                - link "Terms & Conditions of Use" [ref=e148] [cursor=pointer]:
+                  - /url: /terms-and-conditions-of-use
+                - text: "|"
+                - link "Non-Discrimination Notice" [ref=e149] [cursor=pointer]:
+                  - /url: /patient-care/patients-visitors/non-discrimination-notice
+              - generic [ref=e150]: Manage Cookie Preferences
+            - generic [ref=e153]:
+              - link "Follow Johns Hopkins Medicine on Facebook" [ref=e155] [cursor=pointer]:
+                - /url: https://www.facebook.com/Johns.Hopkins.Medicine
+                - generic [ref=e157]: Follow Johns Hopkins Medicine on Facebook
+              - link "Follow Johns Hopkins Medicine on X" [ref=e159] [cursor=pointer]:
+                - /url: https://x.com/HopkinsMedicine
+                - generic [ref=e161]: Follow Johns Hopkins Medicine on X
+              - link "Follow Johns Hopkins Medicine on Linkedin" [ref=e163] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/johns-hopkins-medicine
+                - generic [ref=e165]: Follow Johns Hopkins Medicine on Linkedin
+              - link "Follow Johns Hopkins Medicine on Instagram" [ref=e167] [cursor=pointer]:
+                - /url: https://www.instagram.com/HopkinsMedicine/
+                - generic [ref=e169]: Follow Johns Hopkins Medicine on Instagram
+              - link "Follow Johns Hopkins Medicine on YouTube" [ref=e171] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/JohnsHopkinsMedicine?sub_confirmation=1
+                - generic [ref=e173]: Follow Johns Hopkins Medicine on YouTube
+              - link "Follow Johns Hopkins Medicine on Weibo" [ref=e175] [cursor=pointer]:
+                - /url: https://www.weibo.com/hopkinsmedicine
+                - generic [ref=e177]: Follow Johns Hopkins Medicine on Weibo
+      - generic [ref=e180]:
+        - text: Copyright ©
+        - generic [ref=e181]: "2026"
+        - text: The Johns Hopkins University, The Johns Hopkins Hospital, and Johns Hopkins Health System. All rights reserved.
+  - dialog "Cookie Preferences" [ref=e183]:
+    - generic [ref=e185]:
+      - generic [ref=e186]:
+        - img "Johns Hopkins Medicine Logo" [ref=e187]
+        - generic [ref=e188]:
+          - heading "Cookie Preferences" [level=2] [ref=e189]
+          - generic [ref=e190]:
+            - text: By clicking “Accept All Cookies”, you agree to storing cookies on your device to enhance your browsing experience, provide website traffic analytics, and assist in our marketing efforts. You may also customize your cookie settings at any time or learn more about how we use cookies by visiting our
+            - link "privacy statement, opens in a new tab" [ref=e191] [cursor=pointer]:
+              - /url: https://it.johnshopkins.edu/policies-privacystatement/
+              - text: privacy statement.
+      - generic [ref=e193]:
+        - button "Cookies Settings, Opens the preference center dialog" [ref=e194] [cursor=pointer]: Cookies Settings
+        - button "Accept All Cookies" [ref=e195] [cursor=pointer]

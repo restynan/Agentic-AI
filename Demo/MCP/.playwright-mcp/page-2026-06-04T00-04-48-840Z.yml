@@ -1,0 +1,179 @@
+- generic [active] [ref=e1]:
+  - img:
+    - generic:
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+  - banner [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+      - generic [ref=e4]: Skip to content
+    - generic [ref=e5]:
+      - link "Visit Health's homepage" [ref=e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e8]: Health
+        - img [ref=e9]
+      - list [ref=e12]:
+        - listitem [ref=e13]:
+          - button "Search" [ref=e15] [cursor=pointer]:
+            - img [ref=e16]
+        - listitem [ref=e18]:
+          - button "Newsletters" [ref=e19] [cursor=pointer]
+    - navigation "Header" [ref=e20]:
+      - list [ref=e22]:
+        - listitem [ref=e23]:
+          - link "News" [ref=e24] [cursor=pointer]:
+            - /url: https://www.health.com/news
+        - listitem [ref=e25]:
+          - link "Conditions A - Z" [ref=e26] [cursor=pointer]:
+            - /url: https://www.health.com/diseases-conditions
+        - listitem [ref=e27]:
+          - link "Nutrition" [ref=e28] [cursor=pointer]:
+            - /url: https://www.health.com/nutrition
+        - listitem [ref=e29]:
+          - link "Wellness" [ref=e30] [cursor=pointer]:
+            - /url: https://www.health.com/wellness
+        - listitem [ref=e31]:
+          - link "What to Buy" [ref=e32] [cursor=pointer]:
+            - /url: https://www.health.com/what-to-buy-6951517
+      - link "About Us" [ref=e34] [cursor=pointer]:
+        - /url: /about-us-8415145
+  - main [ref=e35]:
+    - generic [ref=e36]:
+      - img [ref=e37]
+      - heading "Page Not Found" [level=2] [ref=e39]
+      - paragraph [ref=e40]: The page you're looking for is unavailable. You might find what you're looking for by using our menu or search options.
+  - contentinfo [ref=e41]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - link "Visit Health's homepage" [ref=e45] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e46]: Health
+          - img [ref=e47]
+        - button "Newsletters" [ref=e50] [cursor=pointer]:
+          - generic [ref=e51]: Newsletters
+        - generic [ref=e53]:
+          - generic [ref=e54]: Follow Us
+          - list [ref=e55]:
+            - listitem [ref=e56]:
+              - link "Visit Health.com's Facebook" [ref=e57] [cursor=pointer]:
+                - /url: https://www.facebook.com/Health/
+                - img [ref=e58]
+            - listitem [ref=e60]:
+              - link "Visit Health.com's Instagram" [ref=e61] [cursor=pointer]:
+                - /url: https://www.instagram.com/health/
+                - img [ref=e62]
+            - listitem [ref=e64]:
+              - link "Visit Health.com's Pinterest" [ref=e65] [cursor=pointer]:
+                - /url: https://www.pinterest.com/health/
+                - img [ref=e66]
+            - listitem [ref=e68]:
+              - link "Visit Health.com's YouTube" [ref=e69] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCF11Yrx9bAy2Q6j6lgo0JwQ
+                - img [ref=e70]
+      - generic [ref=e72]:
+        - navigation "Footer" [ref=e73]:
+          - list [ref=e74]:
+            - listitem [ref=e75]:
+              - link "News" [ref=e76] [cursor=pointer]:
+                - /url: https://www.health.com/news
+            - listitem [ref=e77]:
+              - link "Conditions A-Z" [ref=e78] [cursor=pointer]:
+                - /url: https://www.health.com/diseases-conditions
+            - listitem [ref=e79]:
+              - link "Nutrition" [ref=e80] [cursor=pointer]:
+                - /url: https://www.health.com/nutrition
+            - listitem [ref=e81]:
+              - link "Wellness" [ref=e82] [cursor=pointer]:
+                - /url: https://www.health.com/wellness
+        - list [ref=e83]:
+          - listitem [ref=e84]:
+            - link "About Us" [ref=e85] [cursor=pointer]:
+              - /url: /about-us-8415145
+          - listitem [ref=e86]:
+            - link "Medical Expert Board" [ref=e87] [cursor=pointer]:
+              - /url: /health-com-s-medical-expert-board-5224047
+          - listitem [ref=e88]:
+            - link "Editorial Process" [ref=e89] [cursor=pointer]:
+              - /url: /health-com-s-editorial-process-5224046
+          - listitem [ref=e90]:
+            - link "Privacy Policy" [ref=e91] [cursor=pointer]:
+              - /url: https://www.people.inc/brands-privacy
+          - listitem [ref=e92]:
+            - link "Product Vetting" [ref=e93] [cursor=pointer]:
+              - /url: /how-health-com-test-products-5224057
+          - listitem [ref=e94]:
+            - link "Terms of Service" [ref=e95] [cursor=pointer]:
+              - /url: https://www.people.inc/brands-termsofservice
+          - listitem [ref=e96]:
+            - link "Careers" [ref=e97] [cursor=pointer]:
+              - /url: https://www.people.inc/careers
+          - listitem [ref=e98]:
+            - link "Advertise" [ref=e99] [cursor=pointer]:
+              - /url: https://www.people.inc/advertising
+          - listitem [ref=e100]:
+            - link "Contact" [ref=e101] [cursor=pointer]:
+              - /url: /about-us-8415145#toc-contact-us
+          - listitem [ref=e102]:
+            - button "Your Privacy Choices Manage Your Privacy Choices" [ref=e103] [cursor=pointer]:
+              - text: Your Privacy Choices
+              - img "Manage Your Privacy Choices" [ref=e105]
+      - generic [ref=e107]: Health's content is for informational and educational purposes only. Our website is not intended to be a substitute for professional medical advice, diagnosis, or treatment.
+    - generic [ref=e110]:
+      - img [ref=e111]
+      - generic [ref=e114]:
+        - text: Health is part of the
+        - link "People Inc." [ref=e115] [cursor=pointer]:
+          - /url: https://www.people.inc
+        - text: publishing family.

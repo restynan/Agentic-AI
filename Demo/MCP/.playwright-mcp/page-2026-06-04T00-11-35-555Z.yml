@@ -1,0 +1,179 @@
+- generic [active] [ref=e1]:
+  - img:
+    - generic:
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+      - generic:
+        - img
+  - banner [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#skip-to-content"
+    - link "Visit Verywell Health's homepage" [ref=e4] [cursor=pointer]:
+      - /url: /
+      - img [ref=e5]
+    - generic [ref=e8]:
+      - list [ref=e9]:
+        - listitem [ref=e10]:
+          - link "Health A-Z" [ref=e12] [cursor=pointer]:
+            - /url: https://www.verywellhealth.com/health-a-z-4014770
+        - listitem [ref=e13]:
+          - link "Prevention & Treatment" [ref=e15] [cursor=pointer]:
+            - /url: https://www.verywellhealth.com/prevention-and-treatment-4158390
+        - listitem [ref=e16]:
+          - link "Health Care" [ref=e18] [cursor=pointer]:
+            - /url: https://www.verywellhealth.com/health-care-4014769
+        - listitem [ref=e19]:
+          - link "News" [ref=e21] [cursor=pointer]:
+            - /url: https://www.verywellhealth.com/news-4846412
+        - listitem [ref=e22]:
+          - button "Tools & Resources" [ref=e23] [cursor=pointer]
+        - listitem [ref=e24]:
+          - link "About Us" [ref=e26] [cursor=pointer]:
+            - /url: /about-us-5180305
+      - button "Search" [ref=e28] [cursor=pointer]:
+        - generic [ref=e29]: Search
+        - img [ref=e30]
+  - main [ref=e32]:
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - heading "404 Page Not Found" [level=1] [ref=e38]
+        - generic [ref=e39]:
+          - paragraph [ref=e40]: Sorry, we're not feeling very well.
+          - paragraph [ref=e41]: The page you're looking for is unavailable. You might find what you're looking for by using our menu or search options.
+          - link "HOME" [ref=e42] [cursor=pointer]:
+            - /url: /
+            - button "HOME" [ref=e43]:
+              - generic [ref=e44]:
+                - generic [ref=e45]: HOME
+                - img [ref=e46]
+      - img "404 Page Not Found" [ref=e49]
+  - contentinfo [ref=e50]:
+    - generic [ref=e51]:
+      - link "Visit Verywell Health's homepage" [ref=e53] [cursor=pointer]:
+        - /url: /
+        - img [ref=e54]
+      - generic [ref=e58]:
+        - generic [ref=e59]: Daily Health Tips to Your Inbox
+        - paragraph
+        - generic [ref=e60]:
+          - generic [ref=e61] [cursor=pointer]: Email Address
+          - generic [ref=e62]:
+            - textbox "Enter your email" [ref=e63]
+            - button "Sign Up" [ref=e64] [cursor=pointer]
+      - navigation [ref=e65]:
+        - list [ref=e66]:
+          - listitem [ref=e67]:
+            - link "Health A-Z" [ref=e68] [cursor=pointer]:
+              - /url: https://www.verywellhealth.com/health-a-z-4014770
+          - listitem [ref=e69]:
+            - link "Prevention & Treatment" [ref=e70] [cursor=pointer]:
+              - /url: https://www.verywellhealth.com/prevention-and-treatment-4158390
+          - listitem [ref=e71]:
+            - link "Health Care" [ref=e72] [cursor=pointer]:
+              - /url: https://www.verywellhealth.com/health-care-4014769
+          - listitem [ref=e73]:
+            - link "News" [ref=e74] [cursor=pointer]:
+              - /url: https://www.verywellhealth.com/news-4846412
+      - list [ref=e75]:
+        - listitem [ref=e76]:
+          - link "Meet Our Review Board" [ref=e77] [cursor=pointer]:
+            - /url: /meet-our-medical-expert-board-11762003
+        - listitem [ref=e78]:
+          - link "About Us" [ref=e79] [cursor=pointer]:
+            - /url: /about-us-5180305
+        - listitem [ref=e80]:
+          - link "Editorial Process" [ref=e81] [cursor=pointer]:
+            - /url: /verywell-editorial-process-4777042
+        - listitem [ref=e82]:
+          - link "Privacy Policy" [ref=e83] [cursor=pointer]:
+            - /url: https://www.people.inc/brands-privacy
+        - listitem [ref=e84]:
+          - link "In the News" [ref=e85] [cursor=pointer]:
+            - /url: /in-the-news-4778971
+        - listitem [ref=e86]:
+          - link "Advertise" [ref=e87] [cursor=pointer]:
+            - /url: https://www.people.inc/advertising
+        - listitem [ref=e88]:
+          - link "Terms of Service" [ref=e89] [cursor=pointer]:
+            - /url: https://www.people.inc/brands-termsofservice
+        - listitem [ref=e90]:
+          - link "Careers" [ref=e91] [cursor=pointer]:
+            - /url: https://www.people.inc/careers
+        - listitem [ref=e92]:
+          - link "Contact" [ref=e93] [cursor=pointer]:
+            - /url: /about-us-5180305#toc-contact-us
+        - listitem [ref=e94]:
+          - button "Your Privacy Choices Manage your privacy choices" [ref=e95] [cursor=pointer]:
+            - text: Your Privacy Choices
+            - img "Manage your privacy choices" [ref=e97]
+      - generic [ref=e99]:
+        - generic [ref=e100]: Follow Us
+        - list [ref=e101]:
+          - listitem [ref=e102]:
+            - link "Visit Verywell Health's Instagram" [ref=e103] [cursor=pointer]:
+              - /url: https://www.instagram.com/verywellhealth/
+              - img [ref=e104]
+          - listitem [ref=e106]:
+            - link "Visit Verywell Health's Facebook" [ref=e107] [cursor=pointer]:
+              - /url: https://www.facebook.com/verywell/
+              - img [ref=e108]
+          - listitem [ref=e110]:
+            - link "Visit Verywell Health's Pinterest" [ref=e111] [cursor=pointer]:
+              - /url: https://www.pinterest.com/verywell/
+              - img [ref=e112]
+          - listitem [ref=e114]:
+            - link "Visit Verywell Health's Flipboard" [ref=e115] [cursor=pointer]:
+              - /url: https://flipboard.com/@verywell
+              - img [ref=e116]
+      - generic [ref=e118]:
+        - generic [ref=e119]: Verywell Health's content is for informational and educational purposes only. Our website is not intended to be a substitute for professional medical advice, diagnosis, or treatment.
+        - generic [ref=e120]: Ⓒ 2026 People Inc. — All rights reserved
+    - generic [ref=e122]:
+      - img [ref=e123]
+      - generic [ref=e126]:
+        - text: Verywell Health is part of the
+        - link "People Inc." [ref=e127] [cursor=pointer]:
+          - /url: https://www.people.inc
+        - text: publishing family.

@@ -1,0 +1,71 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - navigation "Companion APA websites" [ref=e6]:
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - link "APA.org" [ref=e9] [cursor=pointer]:
+              - /url: https://www.apa.org
+          - listitem [ref=e10]:
+            - link "APA Style" [ref=e11] [cursor=pointer]:
+              - /url: https://apastyle.apa.org/?utm_source=apa.org&utm_medium=referral&utm_content=/topics/healthy-living&utm_term=header
+          - listitem [ref=e12]:
+            - link "APA Services" [ref=e13] [cursor=pointer]:
+              - /url: https://www.apaservices.org/?utm_source=apa.org&utm_medium=referral&utm_content=/topics/healthy-living&utm_term=header
+          - listitem [ref=e14]:
+            - link "Corporate Solutions" [ref=e15] [cursor=pointer]:
+              - /url: https://workplacewellbeing.apaservices.org/?utm_source=apa.org&utm_medium=referral&utm_content=/topics/healthy-living
+          - listitem [ref=e16]:
+            - link "Divisions" [ref=e17] [cursor=pointer]:
+              - /url: https://www.apadivisions.org
+      - navigation "Inside APA" [ref=e19]:
+        - list [ref=e20]:
+          - listitem [ref=e21]:
+            - link "About APA" [ref=e22] [cursor=pointer]:
+              - /url: https://www.apa.org/about
+          - listitem [ref=e23]:
+            - link "Events" [ref=e24] [cursor=pointer]:
+              - /url: https://www.apa.org/events
+          - listitem [ref=e25]:
+            - link "Membership" [ref=e26] [cursor=pointer]:
+              - /url: https://www.apa.org/members
+          - listitem [ref=e27]:
+            - link "Join APA" [ref=e28] [cursor=pointer]:
+              - /url: https://www.apa.org/members/your-membership/join
+    - link "American Psychological Association Logo" [ref=e32] [cursor=pointer]:
+      - /url: /
+      - img "American Psychological Association Logo" [ref=e33]
+  - main [ref=e35]:
+    - generic [ref=e36]:
+      - heading "This page is not available" [level=1] [ref=e37]
+      - paragraph [ref=e38]:
+        - text: We apologize, but we can't find that file or page. You can try
+        - link "searching the APA website" [ref=e39] [cursor=pointer]:
+          - /url: https://www.apa.org/search
+        - text: "or one of the following links:"
+      - list [ref=e40]:
+        - listitem [ref=e41]:
+          - paragraph [ref=e42]:
+            - link "Homepage" [ref=e43] [cursor=pointer]:
+              - /url: https://www.apa.org
+        - listitem [ref=e44]:
+          - paragraph [ref=e45]:
+            - link "Site Map" [ref=e46] [cursor=pointer]:
+              - /url: https://www.apa.org/sitemap
+        - listitem [ref=e47]:
+          - paragraph [ref=e48]:
+            - link "APA Publications and Databases" [ref=e49] [cursor=pointer]:
+              - /url: https://www.apa.org/pubs
+        - listitem [ref=e50]:
+          - paragraph [ref=e51]:
+            - link "Psychology Topics" [ref=e52] [cursor=pointer]:
+              - /url: https://www.apa.org/topics
+      - paragraph [ref=e53]:
+        - text: If you can't find what you're looking for, you can visit
+        - link "Customer Support" [ref=e54] [cursor=pointer]:
+          - /url: https://www.apa.org/support
+        - text: or
+        - link "Contact APA" [ref=e55] [cursor=pointer]:
+          - /url: https://www.apa.org/about/contact
+        - text: .
+      - separator [ref=e56]

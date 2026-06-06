@@ -1,0 +1,100 @@
+- generic [ref=e2]:
+  - link "Skip to Main Content":
+    - /url: "#main"
+  - navigation [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - button "Open main menu" [ref=e9] [cursor=pointer]:
+          - img [ref=e10]
+        - button [ref=e21] [cursor=pointer]:
+          - img [ref=e22]
+        - link "Search" [ref=e25] [cursor=pointer]:
+          - /url: /search
+          - img [ref=e26]
+        - link "21 Years of The Huffington Post" [ref=e29] [cursor=pointer]:
+          - /url: /entry/21-years-of-the-huffington-post_n_6a0dcecde4b079e4ea34bbe9
+      - generic [ref=e31]:
+        - generic [ref=e32]: Twenty Years of Fearless Reporting
+        - link "Support The Free Press" [ref=e33] [cursor=pointer]:
+          - /url: /support
+        - link "Log In" [ref=e35] [cursor=pointer]:
+          - /url: https://login.huffpost.com/login?dest=https%3A%2F%2Fwww.huffpost.com%2Fentry%2Fhow-to-live-longer_n_604e1f8bc5b6a05a2de0970c%3Fhp_auth_done%3D1&src=huffpost-nav&ncid=huffpost_othernavof_pxl22sljo4m
+  - generic [ref=e36]:
+    - link [ref=e38] [cursor=pointer]:
+      - /url: https://www.huffpost.com
+      - img [ref=e39]
+    - navigation [ref=e48]:
+      - generic [ref=e50]:
+        - link "NEWS" [ref=e51] [cursor=pointer]:
+          - /url: /news/
+        - link "POLITICS" [ref=e52] [cursor=pointer]:
+          - /url: /news/politics
+        - link "ENTERTAINMENT" [ref=e53] [cursor=pointer]:
+          - /url: /entertainment/
+        - link "LIFE" [ref=e54] [cursor=pointer]:
+          - /url: /life/
+        - link "SHOPPING" [ref=e55] [cursor=pointer]:
+          - /url: /life/huffpost-shopping
+        - link "PERSONAL" [ref=e56] [cursor=pointer]:
+          - /url: /section/huffpost-personal
+        - link "VOICES" [ref=e57] [cursor=pointer]:
+          - /url: /voices/
+        - link "GAMES" [ref=e58] [cursor=pointer]:
+          - /url: https://www.huffpost.com/games
+  - main [ref=e59]:
+    - generic [ref=e60]:
+      - generic [ref=e61]: "404"
+      - generic [ref=e62]: Page not found!
+      - link "TAKE ME TO THE FRONT PAGE" [ref=e63] [cursor=pointer]:
+        - /url: /
+    - generic [ref=e66]:
+      - generic [ref=e67]:
+        - link "HuffPost homepage" [ref=e68] [cursor=pointer]:
+          - /url: /
+          - img [ref=e69]
+        - generic [ref=e71]:
+          - link "NEWS" [ref=e72] [cursor=pointer]:
+            - /url: /news/
+          - link "POLITICS" [ref=e73] [cursor=pointer]:
+            - /url: /news/politics
+          - link "ENTERTAINMENT" [ref=e74] [cursor=pointer]:
+            - /url: /entertainment/
+          - link "LIFE" [ref=e75] [cursor=pointer]:
+            - /url: /life/
+          - link "VOICES" [ref=e76] [cursor=pointer]:
+            - /url: /voices/
+          - link "HUFFPOST PERSONAL" [ref=e77] [cursor=pointer]:
+            - /url: /section/huffpost-personal
+          - link "SHOPPING" [ref=e78] [cursor=pointer]:
+            - /url: /life/huffpost-shopping
+          - link "NEWSLETTERS" [ref=e79] [cursor=pointer]:
+            - /url: /newsletters
+        - generic [ref=e80]:
+          - link "About Us" [ref=e81] [cursor=pointer]:
+            - /url: https://www.huffpost.com/static/about-us
+          - link "Advertise" [ref=e82] [cursor=pointer]:
+            - /url: https://advertise.buzzfeed.com/
+          - link "Contact Us" [ref=e83] [cursor=pointer]:
+            - /url: https://www.huffpost.com/static/contact-us
+          - link "RSS" [ref=e84] [cursor=pointer]:
+            - /url: https://www.huffpost.com/syndication
+          - link "FAQ" [ref=e85] [cursor=pointer]:
+            - /url: https://www.huffpost.com/static/faq
+          - link "Careers" [ref=e86] [cursor=pointer]:
+            - /url: https://www.buzzfeed.com/about/jobs
+          - link "User Agreement" [ref=e87] [cursor=pointer]:
+            - /url: https://www.huffpost.com/static/user-agreement
+          - link "Comment Policy" [ref=e88] [cursor=pointer]:
+            - /url: https://www.huffpost.com/static/comment-policy
+          - link "DMCA Policy" [ref=e89] [cursor=pointer]:
+            - /url: https://www.huffpost.com/static/huffpost-dmca-copyright-policy
+          - link "Accessibility Statement" [ref=e90] [cursor=pointer]:
+            - /url: https://www.huffpost.com/static/accessibility-statement
+          - link "Privacy Policy" [ref=e91] [cursor=pointer]:
+            - /url: https://www.huffpost.com/static/privacy-policy
+          - link "Consent Preferences" [ref=e92] [cursor=pointer]:
+            - /url: https://www.huffpost.com/static/consent-preferences
+          - button "Privacy Settings" [ref=e93] [cursor=pointer]
+      - generic [ref=e94]:
+        - generic [ref=e95]: Part of HuffPost News. ©2026 BuzzFeed, Inc. All rights reserved.
+        - generic [ref=e96]: The Huffington Post

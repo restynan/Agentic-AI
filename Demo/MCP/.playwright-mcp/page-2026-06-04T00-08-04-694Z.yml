@@ -1,0 +1,671 @@
+- generic [active] [ref=e1]:
+  - iframe [ref=e2]:
+    
+  - generic [ref=e5]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - list
+    - banner [ref=e9]:
+      - link "Skip to content" [ref=e10] [cursor=pointer]:
+        - /url: "#main-content"
+      - navigation "Primary" [ref=e13]:
+        - generic [ref=e14]:
+          - link "Mayo Clinic Home Page" [ref=e20] [cursor=pointer]:
+            - /url: /
+            - img "Mayo Clinic Home Page" [ref=e21]
+          - generic [ref=e27]:
+            - list [ref=e29]:
+              - listitem [ref=e30]:
+                - button "Care at Mayo Clinic" [ref=e33] [cursor=pointer]:
+                  - generic [ref=e34]:
+                    - generic [ref=e35]: Care at Mayo Clinic
+                    - img [ref=e37]
+              - listitem [ref=e39]:
+                - button "Health Library" [ref=e42] [cursor=pointer]:
+                  - generic [ref=e43]:
+                    - generic [ref=e44]: Health Library
+                    - img [ref=e46]
+              - listitem [ref=e48]:
+                - button "For Medical Professionals" [ref=e51] [cursor=pointer]:
+                  - generic [ref=e52]:
+                    - generic [ref=e53]: For Medical Professionals
+                    - img [ref=e55]
+              - listitem [ref=e57]:
+                - button "Research & Education at Mayo Clinic" [ref=e60] [cursor=pointer]:
+                  - generic [ref=e61]:
+                    - generic [ref=e62]: Research & Education at Mayo Clinic
+                    - img [ref=e64]
+              - listitem [ref=e66]:
+                - button "Giving to Mayo Clinic" [ref=e69] [cursor=pointer]:
+                  - generic [ref=e70]:
+                    - generic [ref=e71]: Giving to Mayo Clinic
+                    - img [ref=e73]
+            - list [ref=e78]:
+              - listitem [ref=e79]:
+                - link "Request appointment" [ref=e81] [cursor=pointer]:
+                  - /url: /appointments
+                  - generic [ref=e86]: Request appointment
+              - listitem
+              - listitem [ref=e87]:
+                - button "Search" [ref=e89] [cursor=pointer]:
+                  - generic [ref=e91]:
+                    - img [ref=e92]
+                    - generic [ref=e95]: Search
+    - main [ref=e97]:
+      - generic [ref=e98]:
+        - generic [ref=e100]:
+          - generic [ref=e102]:
+            - button "Play video" [ref=e108] [cursor=pointer]:
+              - generic [ref=e109]:
+                - img [ref=e110]
+                - generic [ref=e112]: Play video
+            - generic [ref=e114]:
+              - heading "Transforming your care" [level=1] [ref=e117]
+              - generic [ref=e118]:
+                - link "Learn how we drive innovation" [ref=e120] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/possible
+                  - generic [ref=e122]:
+                    - generic [ref=e124]: Learn how we drive innovation
+                    - img [ref=e126]
+                - link "Request appointment" [ref=e129] [cursor=pointer]:
+                  - /url: /appointments
+                  - generic [ref=e133]: Request appointment
+          - generic [ref=e139]:
+            - generic [ref=e141]:
+              - link "Skip this Section" [ref=e142] [cursor=pointer]:
+                - /url: "#cmp-skip-alphabet-facet"
+              - heading "Find diseases & conditions by first letter" [level=2] [ref=e144]
+              - list [ref=e145]:
+                - listitem [ref=e146]:
+                  - link "A. Find a disease or condition that starts with the letter A" [ref=e148] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=A
+                    - generic [ref=e152]: A
+                - listitem [ref=e153]:
+                  - link "B. Find a disease or condition that starts with the letter B" [ref=e155] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=B
+                    - generic [ref=e159]: B
+                - listitem [ref=e160]:
+                  - link "C. Find a disease or condition that starts with the letter C" [ref=e162] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=C
+                    - generic [ref=e166]: C
+                - listitem [ref=e167]:
+                  - link "D. Find a disease or condition that starts with the letter D" [ref=e169] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=D
+                    - generic [ref=e173]: D
+                - listitem [ref=e174]:
+                  - link "E. Find a disease or condition that starts with the letter E" [ref=e176] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=E
+                    - generic [ref=e180]: E
+                - listitem [ref=e181]:
+                  - link "F. Find a disease or condition that starts with the letter F" [ref=e183] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=F
+                    - generic [ref=e187]: F
+                - listitem [ref=e188]:
+                  - link "G. Find a disease or condition that starts with the letter G" [ref=e190] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=G
+                    - generic [ref=e194]: G
+                - listitem [ref=e195]:
+                  - link "H. Find a disease or condition that starts with the letter H" [ref=e197] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=H
+                    - generic [ref=e201]: H
+                - listitem [ref=e202]:
+                  - link "I. Find a disease or condition that starts with the letter I" [ref=e204] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=I
+                    - generic [ref=e208]: I
+                - listitem [ref=e209]:
+                  - link "J. Find a disease or condition that starts with the letter J" [ref=e211] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=J
+                    - generic [ref=e215]: J
+                - listitem [ref=e216]:
+                  - link "K. Find a disease or condition that starts with the letter K" [ref=e218] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=K
+                    - generic [ref=e222]: K
+                - listitem [ref=e223]:
+                  - link "L. Find a disease or condition that starts with the letter L" [ref=e225] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=L
+                    - generic [ref=e229]: L
+                - listitem [ref=e230]:
+                  - link "M. Find a disease or condition that starts with the letter M" [ref=e232] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=M
+                    - generic [ref=e236]: M
+                - listitem [ref=e237]:
+                  - link "N. Find a disease or condition that starts with the letter N" [ref=e239] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=N
+                    - generic [ref=e243]: "N"
+                - listitem [ref=e244]:
+                  - link "O. Find a disease or condition that starts with the letter O" [ref=e246] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=O
+                    - generic [ref=e250]: O
+                - listitem [ref=e251]:
+                  - link "P. Find a disease or condition that starts with the letter P" [ref=e253] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=P
+                    - generic [ref=e257]: P
+                - listitem [ref=e258]:
+                  - link "R. Find a disease or condition that starts with the letter R" [ref=e260] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=R
+                    - generic [ref=e264]: R
+                - listitem [ref=e265]:
+                  - link "S. Find a disease or condition that starts with the letter S" [ref=e267] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=S
+                    - generic [ref=e271]: S
+                - listitem [ref=e272]:
+                  - link "T. Find a disease or condition that starts with the letter T" [ref=e274] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=T
+                    - generic [ref=e278]: T
+                - listitem [ref=e279]:
+                  - link "U. Find a disease or condition that starts with the letter U" [ref=e281] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=U
+                    - generic [ref=e285]: U
+                - listitem [ref=e286]:
+                  - link "V. Find a disease or condition that starts with the letter V" [ref=e288] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=V
+                    - generic [ref=e292]: V
+                - listitem [ref=e293]:
+                  - link "W. Find a disease or condition that starts with the letter W" [ref=e295] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=W
+                    - generic [ref=e299]: W
+                - listitem [ref=e300]:
+                  - link "X. Find a disease or condition that starts with the letter X" [ref=e302] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=X
+                    - generic [ref=e306]: X
+                - listitem [ref=e307]:
+                  - link "Y. Find a disease or condition that starts with the letter Y" [ref=e309] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=Y
+                    - generic [ref=e313]: "Y"
+                - listitem [ref=e314]:
+                  - link "Z. Find a disease or condition that starts with the letter Z" [ref=e316] [cursor=pointer]:
+                    - /url: /diseases-conditions/index?letter=Z
+                    - generic [ref=e320]: Z
+                - listitem [ref=e321]:
+                  - 'link "#. Find a disease or condition that starts with the letter #" [ref=e323] [cursor=pointer]':
+                    - /url: /diseases-conditions/index?letter=%23
+                    - generic [ref=e327]: "#"
+            - generic [ref=e331]:
+              - generic [ref=e333]:
+                - text: Search diseases & conditions
+                - generic [ref=e334]: .
+              - generic [ref=e335]:
+                - img [ref=e338] [cursor=pointer]
+                - generic [ref=e341]:
+                  - status
+                  - status
+                - combobox "Search diseases & conditions ." [ref=e342]
+                - generic: Search
+          - separator [ref=e349]
+          - generic [ref=e360]:
+            - heading "Healing starts here" [level=2] [ref=e362]
+            - generic [ref=e363]:
+              - paragraph [ref=e364]: The right answers the first time
+              - paragraph [ref=e365]: Effective treatment depends on getting the right diagnosis. Our experts diagnose and treat the toughest medical challenges.
+              - paragraph [ref=e366]: The world's best hospital
+              - paragraph [ref=e367]:
+                - text: Mayo Clinic is the No. 1 hospital in the world according to Newsweek.
+                - link "Learn more about our top-ranked specialties." [ref=e368] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/quality/top-ranked
+            - link "Why choose Mayo Clinic" [ref=e371] [cursor=pointer]:
+              - /url: /patient-centered-care
+              - generic [ref=e375]: Why choose Mayo Clinic
+          - generic [ref=e397]:
+            - heading "World-class care for global patients" [level=2] [ref=e399]
+            - paragraph [ref=e401]: We make it easy for patients around the world to get care from Mayo Clinic.
+            - link "International services" [ref=e404] [cursor=pointer]:
+              - /url: /international
+              - generic [ref=e408]: International services
+          - generic [ref=e413]:
+            - generic [ref=e415]:
+              - heading "Locations" [level=2] [ref=e417]
+              - paragraph [ref=e419]: Learn more about Mayo Clinic locations or choose a specific location.
+              - link "Explore all locations" [ref=e422] [cursor=pointer]:
+                - /url: /locations
+                - generic [ref=e426]: Explore all locations
+            - generic [ref=e429]:
+              - img "Buildings on the Mayo Clinic campus in Phoenix, Arizona." [ref=e433]
+              - generic [ref=e435]:
+                - heading "Mayo Clinic in Arizona" [level=3] [ref=e437]:
+                  - link "Mayo Clinic in Arizona" [ref=e439] [cursor=pointer]:
+                    - /url: /patient-visitor-guide/arizona
+                    - generic [ref=e440]:
+                      - text: Mayo Clinic in
+                      - generic [ref=e441]:
+                        - text: Arizona
+                        - img [ref=e443]
+                - generic [ref=e445]: Phoenix & Scottsdale
+            - generic [ref=e448]:
+              - img "Buildings on the Mayo Clinic campus in Jacksonville, Florida." [ref=e452]
+              - generic [ref=e454]:
+                - heading "Mayo Clinic in Florida" [level=3] [ref=e456]:
+                  - link "Mayo Clinic in Florida" [ref=e458] [cursor=pointer]:
+                    - /url: /patient-visitor-guide/florida
+                    - generic [ref=e459]:
+                      - text: Mayo Clinic in
+                      - generic [ref=e460]:
+                        - text: Florida
+                        - img [ref=e462]
+                - generic [ref=e464]: Jacksonville
+            - generic [ref=e467]:
+              - img "Buildings on the Mayo Clinic campus in Rochester, Minnesota." [ref=e471]
+              - generic [ref=e473]:
+                - heading "Mayo Clinic in Minnesota" [level=3] [ref=e475]:
+                  - link "Mayo Clinic in Minnesota" [ref=e477] [cursor=pointer]:
+                    - /url: /patient-visitor-guide/minnesota
+                    - generic [ref=e478]:
+                      - text: Mayo Clinic in
+                      - generic [ref=e479]:
+                        - text: Minnesota
+                        - img [ref=e481]
+                - generic [ref=e483]: Rochester
+            - generic [ref=e486]:
+              - img "A Mayo Clinic Health System building." [ref=e490]
+              - generic [ref=e492]:
+                - heading "Mayo Clinic Health System" [level=3] [ref=e494]:
+                  - link "Mayo Clinic Health System" [ref=e496] [cursor=pointer]:
+                    - /url: https://www.mayoclinichealthsystem.org
+                    - generic [ref=e497]:
+                      - text: Mayo Clinic Health
+                      - generic [ref=e498]:
+                        - text: System
+                        - img [ref=e500]
+                - generic [ref=e502]: Iowa, Minnesota, Wisconsin
+            - generic [ref=e505]:
+              - img "A building in London, United Kingdom." [ref=e509]
+              - generic [ref=e511]:
+                - heading "Mayo Clinic Healthcare" [level=3] [ref=e513]:
+                  - link "Mayo Clinic Healthcare" [ref=e515] [cursor=pointer]:
+                    - /url: /uk
+                    - generic [ref=e516]:
+                      - text: Mayo Clinic
+                      - generic [ref=e517]:
+                        - text: Healthcare
+                        - img [ref=e519]
+                - generic [ref=e521]: London, United Kingdom
+          - generic [ref=e525]:
+            - generic [ref=e527]:
+              - heading "Featured care areas" [level=2] [ref=e529]
+              - paragraph [ref=e531]: We solve the world's most serious and complex medical challenges.
+            - list [ref=e536]:
+              - listitem [ref=e537]:
+                - link "Bone marrow transplant" [ref=e539] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/tests-procedures/bone-marrow-transplant/care-at-mayo-clinic/pcc-20384858
+                  - generic [ref=e540]:
+                    - generic [ref=e541]: Bone marrow transplant
+                    - img [ref=e543]
+              - listitem [ref=e545]:
+                - link "Brain aneurysm" [ref=e547] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/brain-aneurysm/care-at-mayo-clinic/mac-20361689
+                  - generic [ref=e548]:
+                    - generic [ref=e549]: Brain aneurysm
+                    - img [ref=e551]
+              - listitem [ref=e553]:
+                - link "Brain tumor" [ref=e555] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/brain-tumor/care-at-mayo-clinic/mac-20350092
+                  - generic [ref=e556]:
+                    - generic [ref=e557]: Brain tumor
+                    - img [ref=e559]
+              - listitem [ref=e561]:
+                - link "Breast cancer" [ref=e563] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/breast-cancer/care-at-mayo-clinic/mac-20352479
+                  - generic [ref=e564]:
+                    - generic [ref=e565]: Breast cancer
+                    - img [ref=e567]
+              - listitem [ref=e569]:
+                - link "Colon cancer" [ref=e571] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/colon-cancer/care-at-mayo-clinic/mac-20353678
+                  - generic [ref=e572]:
+                    - generic [ref=e573]: Colon cancer
+                    - img [ref=e575]
+              - listitem [ref=e577]:
+                - link "Congenital heart disease" [ref=e579] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/adult-congenital-heart-disease/care-at-mayo-clinic/mac-20355464
+                  - generic [ref=e580]:
+                    - generic [ref=e581]: Congenital heart disease
+                    - img [ref=e583]
+              - listitem [ref=e585]:
+                - link "Glioma" [ref=e587] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/glioma/care-at-mayo-clinic/mac-20350259
+                  - generic [ref=e588]:
+                    - generic [ref=e589]: Glioma
+                    - img [ref=e591]
+              - listitem [ref=e593]:
+                - link "Heart arrhythmia" [ref=e595] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/heart-arrhythmia/care-at-mayo-clinic/mac-20350678
+                  - generic [ref=e596]:
+                    - generic [ref=e597]: Heart arrhythmia
+                    - img [ref=e599]
+              - listitem [ref=e601]:
+                - link "Heart valve disease" [ref=e603] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/heart-valve-disease/care-at-mayo-clinic/mac-20353736
+                  - generic [ref=e604]:
+                    - generic [ref=e605]: Heart valve disease
+                    - img [ref=e607]
+              - listitem [ref=e609]:
+                - link "Living-donor transplant" [ref=e611] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/tests-procedures/living-donor-transplant/care-at-mayo-clinic/pcc-20384790
+                  - generic [ref=e612]:
+                    - generic [ref=e613]: Living-donor transplant
+                    - img [ref=e615]
+              - listitem [ref=e617]:
+                - link "Lung transplant" [ref=e619] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/tests-procedures/lung-transplant/care-at-mayo-clinic/pcc-20384757
+                  - generic [ref=e620]:
+                    - generic [ref=e621]: Lung transplant
+                    - img [ref=e623]
+              - listitem [ref=e625]:
+                - link "Sarcoma" [ref=e627] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/sarcoma/care-at-mayo-clinic/mac-20351051
+                  - generic [ref=e628]:
+                    - generic [ref=e629]: Sarcoma
+                    - img [ref=e631]
+              - listitem [ref=e633]:
+                - link "Testicular cancer" [ref=e635] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/diseases-conditions/testicular-cancer-care/care-at-mayo-clinic/mac-20352994
+                  - generic [ref=e636]:
+                    - generic [ref=e637]: Testicular cancer
+                    - img [ref=e639]
+        - generic [ref=e646]:
+          - heading "Fuel groundbreaking medical research!" [level=2] [ref=e651]
+          - link "Give Today" [ref=e654] [cursor=pointer]:
+            - /url: https://give.mayoclinic.org/campaign/741667/donate?utm_source=devorgtilead&utm_medium=devweb&utm_campaign=devevergreen/#!/donation/checkout?amount=100&preset1=50&preset2=100&preset3=250&preset4=1000%3Fcurrency%3DUSD&c_src=25R001WG1MWV90Z24B
+            - generic [ref=e658]: Give Today
+          - paragraph [ref=e662]: Your donation powers the future of medicine and helps save lives.
+    - navigation "Secondary" [ref=e666]:
+      - generic [ref=e669]:
+        - generic [ref=e671]:
+          - list [ref=e675]:
+            - listitem [ref=e676]:
+              - link "Find a doctor" [ref=e678] [cursor=pointer]:
+                - /url: https://www.mayoclinic.org/appointments/find-a-doctor
+                - generic [ref=e680]:
+                  - generic [ref=e681]:
+                    - img [ref=e683]
+                    - generic [ref=e684]: Find a doctor
+                  - img [ref=e686]
+            - listitem [ref=e688]:
+              - link "Explore careers" [ref=e690] [cursor=pointer]:
+                - /url: https://jobs.mayoclinic.org
+                - generic [ref=e692]:
+                  - generic [ref=e693]:
+                    - img [ref=e695]
+                    - generic [ref=e696]: Explore careers
+                  - img [ref=e698]
+            - listitem [ref=e700]:
+              - link "Sign up for free e-newsletters" [ref=e702] [cursor=pointer]:
+                - /url: https://links.e.response.mayoclinic.org/preferencecenter
+                - generic [ref=e704]:
+                  - generic [ref=e705]:
+                    - img [ref=e707]
+                    - generic [ref=e708]: Sign up for free e-newsletters
+                  - img [ref=e710]
+          - generic [ref=e713]:
+            - heading "About Mayo Clinic" [level=2] [ref=e716]:
+              - link "About Mayo Clinic" [ref=e718] [cursor=pointer]:
+                - /url: /about-mayo-clinic
+                - generic [ref=e719]:
+                  - text: About Mayo Clinic
+                  - img [ref=e722]
+            - list [ref=e725]:
+              - listitem [ref=e726]:
+                - link "About this Site" [ref=e728] [cursor=pointer]:
+                  - /url: /about-this-site
+                  - generic [ref=e732]: About this Site
+              - listitem [ref=e733]:
+                - link "Contact Us" [ref=e735] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/contact
+                  - generic [ref=e739]: Contact Us
+              - listitem [ref=e740]:
+                - link "Locations" [ref=e742] [cursor=pointer]:
+                  - /url: /locations
+                  - generic [ref=e746]: Locations
+              - listitem [ref=e747]:
+                - link "Health Information Policy" [ref=e749] [cursor=pointer]:
+                  - /url: /about-this-site/health-information-policy
+                  - generic [ref=e753]: Health Information Policy
+              - listitem [ref=e754]:
+                - link "Medicare Accountable Care Organization (ACO)" [ref=e756] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/aco
+                  - generic [ref=e760]: Medicare Accountable Care Organization (ACO)
+              - listitem [ref=e761]:
+                - link "Media Requests" [ref=e763] [cursor=pointer]:
+                  - /url: https://newsnetwork.mayoclinic.org/newsroom/
+                  - generic [ref=e767]: Media Requests
+              - listitem [ref=e768]:
+                - link "News Network" [ref=e770] [cursor=pointer]:
+                  - /url: https://newsnetwork.mayoclinic.org/
+                  - generic [ref=e774]: News Network
+              - listitem [ref=e775]:
+                - link "Price Transparency" [ref=e777] [cursor=pointer]:
+                  - /url: /billing-insurance/price-estimates/chargemaster
+                  - generic [ref=e781]: Price Transparency
+        - generic [ref=e783]:
+          - generic [ref=e785]:
+            - heading "Medical Professionals" [level=2] [ref=e788]:
+              - link "Medical Professionals" [ref=e790] [cursor=pointer]:
+                - /url: https://www.mayoclinic.org/medical-professionals
+                - generic [ref=e791]:
+                  - text: Medical
+                  - generic [ref=e792]:
+                    - text: Professionals
+                    - img [ref=e794]
+            - list [ref=e797]:
+              - listitem [ref=e798]:
+                - link "AskMayoExpert" [ref=e800] [cursor=pointer]:
+                  - /url: https://askmayoexpert.mayoclinic.org/
+                  - generic [ref=e804]: AskMayoExpert
+              - listitem [ref=e805]:
+                - link "Clinical Trials" [ref=e807] [cursor=pointer]:
+                  - /url: https://www.mayo.edu/research/clinical-trials
+                  - generic [ref=e811]: Clinical Trials
+              - listitem [ref=e812]:
+                - link "Mayo Clinic Alumni Association" [ref=e814] [cursor=pointer]:
+                  - /url: https://alumniassociation.mayo.edu
+                  - generic [ref=e818]: Mayo Clinic Alumni Association
+              - listitem [ref=e819]:
+                - link "Refer a Patient" [ref=e821] [cursor=pointer]:
+                  - /url: https://www.mayoclinic.org/medical-professionals/provider-relations/refer-patient
+                  - generic [ref=e825]: Refer a Patient
+          - generic [ref=e827]:
+            - heading "Businesses" [level=2] [ref=e830]:
+              - link "Businesses" [ref=e832] [cursor=pointer]:
+                - /url: https://businessdevelopment.mayoclinic.org
+                - generic [ref=e833]:
+                  - text: Businesses
+                  - img [ref=e836]
+            - list [ref=e839]:
+              - listitem [ref=e840]:
+                - link "Executive Health Program" [ref=e842] [cursor=pointer]:
+                  - /url: /executive-health
+                  - generic [ref=e846]: Executive Health Program
+              - listitem [ref=e847]:
+                - link "International Business Collaborations" [ref=e849] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/international-business-collaborations
+                  - generic [ref=e853]: International Business Collaborations
+              - listitem [ref=e854]:
+                - link "Facilities & Real Estate" [ref=e856] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/facilities-and-real-estate
+                  - generic [ref=e860]: Facilities & Real Estate
+              - listitem [ref=e861]:
+                - link "Supplier Information" [ref=e863] [cursor=pointer]:
+                  - /url: /about-mayo-clinic/supplier-information
+                  - generic [ref=e867]: Supplier Information
+          - generic [ref=e869]:
+            - heading "Students" [level=2] [ref=e872]:
+              - link "Students" [ref=e874] [cursor=pointer]:
+                - /url: https://college.mayo.edu
+                - generic [ref=e875]:
+                  - text: Students
+                  - img [ref=e878]
+            - list [ref=e881]:
+              - listitem [ref=e882]:
+                - link "Admissions Requirements" [ref=e884] [cursor=pointer]:
+                  - /url: https://college.mayo.edu/admissions-and-tuition/
+                  - generic [ref=e888]: Admissions Requirements
+              - listitem [ref=e889]:
+                - link "Degree Programs" [ref=e891] [cursor=pointer]:
+                  - /url: https://college.mayo.edu/academics/
+                  - generic [ref=e895]: Degree Programs
+              - listitem [ref=e896]:
+                - link "Student & Faculty Portal" [ref=e898] [cursor=pointer]:
+                  - /url: https://edlinkplus.mayo.edu/
+                  - generic [ref=e902]: Student & Faculty Portal
+        - generic [ref=e904]:
+          - generic [ref=e906]:
+            - heading "Researchers" [level=2] [ref=e909]:
+              - link "Researchers" [ref=e911] [cursor=pointer]:
+                - /url: https://www.mayo.edu/research
+                - generic [ref=e912]:
+                  - text: Researchers
+                  - img [ref=e915]
+            - list [ref=e918]:
+              - listitem [ref=e919]:
+                - link "Research Faculty" [ref=e921] [cursor=pointer]:
+                  - /url: https://www.mayo.edu/research/faculty
+                  - generic [ref=e925]: Research Faculty
+              - listitem [ref=e926]:
+                - link "Laboratories" [ref=e928] [cursor=pointer]:
+                  - /url: https://www.mayo.edu/research/labs
+                  - generic [ref=e932]: Laboratories
+          - generic [ref=e934]:
+            - heading "International Patients" [level=2] [ref=e937]:
+              - link "International Patients" [ref=e939] [cursor=pointer]:
+                - /url: /international
+                - generic [ref=e940]:
+                  - text: International
+                  - generic [ref=e941]:
+                    - text: Patients
+                    - img [ref=e943]
+            - list [ref=e946]:
+              - listitem [ref=e947]:
+                - link "Appointments" [ref=e949] [cursor=pointer]:
+                  - /url: /international/contact
+                  - generic [ref=e953]: Appointments
+              - listitem [ref=e954]:
+                - link "Financial Services" [ref=e956] [cursor=pointer]:
+                  - /url: /international/costs-and-insurance
+                  - generic [ref=e960]: Financial Services
+              - listitem [ref=e961]:
+                - link "Representative Offices" [ref=e963] [cursor=pointer]:
+                  - /url: /international/support/representative-offices
+                  - generic [ref=e967]: Representative Offices
+          - generic [ref=e969]:
+            - heading "Charitable Care & Financial Assistance" [level=2] [ref=e972]:
+              - link "Charitable Care & Financial Assistance" [ref=e974] [cursor=pointer]:
+                - /url: /billing-insurance/financial-assistance
+                - generic [ref=e975]:
+                  - text: Charitable Care & Financial
+                  - generic [ref=e976]:
+                    - text: Assistance
+                    - img [ref=e978]
+            - link "Community Health Needs Assessment" [ref=e982] [cursor=pointer]:
+              - /url: https://www.communityengagement.mayoclinic.org/community-health-needs-assessment
+              - generic [ref=e986]: Community Health Needs Assessment
+            - list [ref=e988]:
+              - listitem [ref=e989]:
+                - link "Financial Assistance Documents – Arizona" [ref=e991] [cursor=pointer]:
+                  - /url: /billing-insurance/financial-assistance/arizona-documents
+                  - generic [ref=e995]: Financial Assistance Documents – Arizona
+              - listitem [ref=e996]:
+                - link "Financial Assistance Documents – Florida" [ref=e998] [cursor=pointer]:
+                  - /url: /billing-insurance/financial-assistance/florida-documents
+                  - generic [ref=e1002]: Financial Assistance Documents – Florida
+              - listitem [ref=e1003]:
+                - link "Financial Assistance Documents – Minnesota" [ref=e1005] [cursor=pointer]:
+                  - /url: /billing-insurance/financial-assistance/minnesota-documents
+                  - generic [ref=e1009]: Financial Assistance Documents – Minnesota
+        - separator [ref=e1012]
+        - generic [ref=e1016]:
+          - heading "Follow Mayo Clinic" [level=2] [ref=e1019]
+          - list [ref=e1021]:
+            - listitem [ref=e1022]:
+              - link "X" [ref=e1024] [cursor=pointer]:
+                - /url: https://x.com/mayoclinic
+                - generic [ref=e1027]:
+                  - img [ref=e1029]
+                  - generic [ref=e1031]: X
+            - listitem [ref=e1032]:
+              - link "YouTube" [ref=e1034] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/mayoclinic
+                - generic [ref=e1037]:
+                  - img [ref=e1039]
+                  - generic [ref=e1041]: YouTube
+            - listitem [ref=e1042]:
+              - link "Facebook" [ref=e1044] [cursor=pointer]:
+                - /url: https://www.facebook.com/MayoClinic
+                - generic [ref=e1047]:
+                  - img [ref=e1049]
+                  - generic [ref=e1051]: Facebook
+            - listitem [ref=e1052]:
+              - link "LinkedIn" [ref=e1054] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/mayo-clinic
+                - generic [ref=e1057]:
+                  - img [ref=e1059]
+                  - generic [ref=e1061]: LinkedIn
+            - listitem [ref=e1062]:
+              - link "Instagram" [ref=e1064] [cursor=pointer]:
+                - /url: https://www.instagram.com/mayoclinic/
+                - generic [ref=e1067]:
+                  - img [ref=e1069]
+                  - generic [ref=e1073]: Instagram
+        - generic [ref=e1077]:
+          - heading "Get the Mayo Clinic app" [level=2] [ref=e1080]
+          - list [ref=e1082]:
+            - listitem:
+              - generic:
+                - generic:
+                  - link "Android App on Google Play":
+                    - /url: https://play.google.com/store/apps/details?id=com.mayoclinic.patient&hl=en%27
+                    - img "Android App on Google Play"
+            - listitem:
+              - generic:
+                - generic:
+                  - link "Apple Download on the App Store":
+                    - /url: https://apps.apple.com/us/app/mayo-clinic/id523220194
+                    - img "Apple Download on the App Store"
+    - contentinfo [ref=e1086]:
+      - generic [ref=e1089]:
+        - navigation "legal" [ref=e1091]:
+          - list [ref=e1094]:
+            - listitem [ref=e1095]:
+              - link "Terms & Conditions" [ref=e1097] [cursor=pointer]:
+                - /url: /about-this-site/terms-conditions-use-policy
+                - generic [ref=e1101]: Terms & Conditions
+            - listitem [ref=e1102]:
+              - link "Privacy Policy" [ref=e1104] [cursor=pointer]:
+                - /url: /about-this-site/privacy-policy
+                - generic [ref=e1108]: Privacy Policy
+            - listitem [ref=e1109]:
+              - link "Notice of Privacy Practices" [ref=e1111] [cursor=pointer]:
+                - /url: https://mcforms.mayo.edu/mc5200-mc5299/mc5256-01.pdf
+                - generic [ref=e1115]: Notice of Privacy Practices
+            - listitem [ref=e1116]:
+              - link "Notice of Nondiscrimination" [ref=e1118] [cursor=pointer]:
+                - /url: https://mcforms.mayo.edu/mc2500-mc2599/mc2570-61.pdf
+                - generic [ref=e1122]: Notice of Nondiscrimination
+            - listitem [ref=e1123]:
+              - link "Digital Accessibility Statement" [ref=e1125] [cursor=pointer]:
+                - /url: /about-this-site/accessibility-statement
+                - generic [ref=e1129]: Digital Accessibility Statement
+            - listitem [ref=e1130]:
+              - link "Advertising & Sponsorship Policy" [ref=e1132] [cursor=pointer]:
+                - /url: /about-this-site/advertising-sponsorship-policy
+                - generic [ref=e1136]: Advertising & Sponsorship Policy
+            - listitem [ref=e1137]:
+              - link "Site Map" [ref=e1139] [cursor=pointer]:
+                - /url: /site-help/site-map
+                - generic [ref=e1143]: Site Map
+            - listitem [ref=e1144]:
+              - link "Manage Cookies" [ref=e1146] [cursor=pointer]:
+                - /url: https://www.mayoclinic.org/#
+                - generic [ref=e1150]: Manage Cookies
+        - separator [ref=e1155]
+        - generic [ref=e1157]:
+          - paragraph [ref=e1161]: © 1998-2026 Mayo Foundation for Medical Education and Research (MFMER). All rights reserved.
+          - navigation "language selector" [ref=e1163]:
+            - generic [ref=e1164]:
+              - generic [ref=e1165]: "Language:"
+              - 'button "Language: English" [ref=e1166] [cursor=pointer]':
+                - generic [ref=e1167]:
+                  - generic [ref=e1168]: English
+                  - generic:
+                    - img
+  - alert [ref=e1169]

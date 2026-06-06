@@ -1,0 +1,172 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e12]:
+      - link "Citigroup.com Homepage" [ref=e14] [cursor=pointer]:
+        - /url: /global
+        - img "Citigroup.com Homepage" [ref=e15]
+      - text: 
+      - generic [ref=e16]:
+        - img "search" [ref=e17]: 
+        - img "menu" [ref=e18]: 
+    - generic [ref=e21]:
+      - generic [ref=e31]:
+        - generic [ref=e32]: About US
+        - heading "A bank built for a world of complexity" [level=1] [ref=e33]:
+          - generic [ref=e34]: A bank built for a world of complexity
+      - generic [ref=e47]: We live in an increasingly complex world. Companies these days are either born global or are going global at record speed. Business and geopolitics are forging an entirely new dynamic and consumers now expect financial services to be a seamless part of their digital lives. Citi is a bank that’s uniquely positioned for this moment. Through our vast global network and our on-the-ground expertise, we can connect the dots, anticipate change and empathize the needs of our clients in ways that other banks simply cannot.
+      - generic [ref=e57]:
+        - heading "Our Global Impact" [level=2] [ref=e60]
+        - list [ref=e64]:
+          - listitem [ref=e65]:
+            - generic [ref=e66]:
+              - heading "Nearly $6 trillion" [level=3] [ref=e67]:
+                - generic [ref=e68]:
+                  - text: Nearly
+                  - text: $6 trillion
+              - generic [ref=e69]: financial flows
+              - generic [ref=e70]: Our global network allows us to move the equivalent of Germany’s GDP each day across borders, currencies and asset classes.
+          - listitem [ref=e71]:
+            - generic [ref=e72]:
+              - heading "19,000" [level=3] [ref=e73]:
+                - generic [ref=e74]: 19,000
+              - generic [ref=e75]: institutional clients
+              - generic [ref=e76]: Our clients include 85% of Fortune 500 companies.
+          - listitem [ref=e77]:
+            - generic [ref=e78]:
+              - heading "More than 180 countries and jurisdictions" [level=3] [ref=e79]:
+                - generic [ref=e80]: More than 180 countries and jurisdictions
+              - generic [ref=e81]: where we serve our clients
+              - generic [ref=e82]: With a physical presence in 90+ markets, no other bank has the vantage point we do or the ability to connect the dots in the same way.
+          - listitem [ref=e83]:
+            - generic [ref=e84]:
+              - heading "$1+ trillion" [level=3] [ref=e85]:
+                - generic [ref=e86]: $1+ trillion
+              - generic [ref=e87]: committed to ESG
+              - generic [ref=e88]: We believe in playing a leading role in solving increasingly interconnected societal challenges. We set goals and we hold ourselves accountable to reaching them.
+      - 'article "Article: Our Mission" [ref=e102] [cursor=pointer]':
+        - generic [ref=e104]:
+          - heading "Our Mission" [level=2] [ref=e105]
+          - paragraph [ref=e107]: Citi's mission is to serve as a trusted partner to our clients by responsibly providing financial services that enable growth and economic progress. We have set expectations for how we must act to bring our mission to life. These expectations are at the heart of our Leadership Principles – we take ownership, we deliver with pride and we succeed together.
+          - link "Learn more about Our Mission" [ref=e108]:
+            - /url: https://www.citigroup.com/global/about-us/mission
+            - generic [ref=e109]: Learn more
+      - generic [ref=e125]:
+        - heading "In this section" [level=2] [ref=e126]
+        - generic [ref=e127]:
+          - generic [ref=e130]:
+            - heading "Strategy" [level=3] [ref=e131]
+            - generic [ref=e132]: We are transforming Citi into a modern, simpler, more efficient bank.
+            - link "Learn More Strategy" [ref=e133] [cursor=pointer]:
+              - /url: https://www.citigroup.com/global/about-us/strategy
+              - generic [ref=e134]: Learn More
+          - generic [ref=e137]:
+            - heading "Leadership" [level=3] [ref=e138]
+            - generic [ref=e139]: Our diverse leadership team is committed to stewarding a firm known for excellence.
+            - link "Learn More Leadership" [ref=e140] [cursor=pointer]:
+              - /url: https://www.citigroup.com/global/about-us/leadership
+              - generic [ref=e141]: Learn More
+          - generic [ref=e144]:
+            - heading "Global Presence" [level=3] [ref=e145]
+            - generic [ref=e146]: Citi has a global network of financial services that stretches across more than 180 countries.
+            - link "Learn More Global Presence" [ref=e147] [cursor=pointer]:
+              - /url: https://www.citigroup.com/global/about-us/global-presence
+              - generic [ref=e148]: Learn More
+          - generic [ref=e151]:
+            - heading "Heritage" [level=3] [ref=e152]
+            - generic [ref=e153]: Citi has more than 200 years of experience growing businesses and supporting communities.
+            - link "Learn More Heritage" [ref=e154] [cursor=pointer]:
+              - /url: https://www.citigroup.com/global/about-us/heritage
+              - generic [ref=e155]: Learn More
+      - article [ref=e170]:
+        - generic [ref=e174]:
+          - heading "Our Businesses" [level=2] [ref=e175]
+          - paragraph [ref=e176]: Through our five businesses, we have the experience and capabilities to meet the banking needs of our clients and customers as they grow across borders and adapt to the digital age.
+          - link "Read More Our Businesses" [ref=e179] [cursor=pointer]:
+            - /url: /global/businesses
+            - generic [ref=e180]: Read More
+      - article [ref=e196]:
+        - generic [ref=e198]:
+          - img "A decorative graphic for the Citi 2025 Annual Report, featuring the number 25 in a large, stylized outline font against a background of wavy lines" [ref=e200]
+          - generic [ref=e201]:
+            - heading "2025 Annual Report" [level=2] [ref=e202]
+            - paragraph [ref=e203]: 2025 marked a turning point for Citi and for the world around us. We have proven that a stronger Citi has the right to compete. The next chapter is about demonstrating, consistently and confidently, that we have the right to win.
+            - link "Learn More 2025 Annual Report" [ref=e206] [cursor=pointer]:
+              - /url: /global/investors/annual-reports-and-proxy-statements/2026/annual-report
+              - generic [ref=e207]: Learn More
+      - article [ref=e223]:
+        - generic [ref=e227]:
+          - heading "Citi Infographics" [level=2] [ref=e228]
+          - list [ref=e230]:
+            - listitem [ref=e231]:
+              - link "1Q26 Citi at a Glance - Citi Infographics" [ref=e232] [cursor=pointer]:
+                - /url: /rcs/citigpa/storage/public/Earnings/citigroup-at-a-glance.pdf
+                - generic [ref=e233]:
+                  - img "download" [ref=e234]: 
+                  - generic [ref=e235]: 1Q26 Citi at a Glance
+            - listitem [ref=e236]:
+              - link "Financial Strength - Citi Infographics" [ref=e237] [cursor=pointer]:
+                - /url: /rcs/citigpa/storage/public/Earnings/citigroup-financial-strength.pdf
+                - generic [ref=e238]:
+                  - img "download" [ref=e239]: 
+                  - generic [ref=e240]: Financial Strength
+      - generic [ref=e250]:
+        - heading "Recent news" [level=2] [ref=e251]
+        - generic [ref=e254]:
+          - link "PRESS RELEASE Citi to Present at the 2026 Morgan Stanley U.S. Financials Conference June 02, 2026" [ref=e257] [cursor=pointer]:
+            - /url: https://www.citigroup.com/global/news/press-release/2026/citi-2026-morgan-stanley-us-financials-conference-gonzalo-luchetti
+            - generic [ref=e259]:
+              - generic [ref=e260]: PRESS RELEASE
+              - heading "Citi to Present at the 2026 Morgan Stanley U.S. Financials Conference" [level=3] [ref=e261]
+              - generic [ref=e262]: June 02, 2026
+          - link "PRESS RELEASE Citi Opens Representative Office in Guyana May 29, 2026" [ref=e265] [cursor=pointer]:
+            - /url: https://www.citigroup.com/global/news/press-release/2026/citi-opens-representative-office-guyana
+            - generic [ref=e267]:
+              - generic [ref=e268]: PRESS RELEASE
+              - heading "Citi Opens Representative Office in Guyana" [level=3] [ref=e269]
+              - generic [ref=e270]: May 29, 2026
+          - 'link "PRESS RELEASE Citi Ranked #1 U.S. Affordable Housing Lender for the 16th Consecutive Year May 19, 2026" [ref=e273] [cursor=pointer]':
+            - /url: https://www.citigroup.com/global/news/press-release/2026/citi-ranked-number-one-us-affordable-housing-lender-sixteenth-consecutive-year
+            - generic [ref=e275]:
+              - generic [ref=e276]: PRESS RELEASE
+              - 'heading "Citi Ranked #1 U.S. Affordable Housing Lender for the 16th Consecutive Year" [level=3] [ref=e277]'
+              - generic [ref=e278]: May 19, 2026
+          - link "PERSPECTIVES The New Capital Controllers May 13, 2026" [ref=e281] [cursor=pointer]:
+            - /url: https://www.citigroup.com/global/news/perspectives/2026/new-capital-controllers-women-shift-global-wealth-decision-making
+            - generic [ref=e284]:
+              - generic [ref=e285]: PERSPECTIVES
+              - heading "The New Capital Controllers" [level=3] [ref=e286]
+              - generic [ref=e287]: May 13, 2026
+          - link "PRESS RELEASE Citi Wealth and Advyzon Announce Strategic Agreement to Deliver a Global Unified Managed Account Program for Clients April 21, 2026" [ref=e290] [cursor=pointer]:
+            - /url: https://www.citigroup.com/global/news/press-release/2026/citi-wealth-and-advyzon-announce-strategic-agreement-to-deliver-global-unified-managed-account-program-for-clients
+            - generic [ref=e292]:
+              - generic [ref=e293]: PRESS RELEASE
+              - heading "Citi Wealth and Advyzon Announce Strategic Agreement to Deliver a Global Unified Managed Account Program for Clients" [level=3] [ref=e294]
+              - generic [ref=e295]: April 21, 2026
+          - link "PRESS RELEASE AT&T and Citi Enhance the AT&T Points Plus Card April 20, 2026" [ref=e298] [cursor=pointer]:
+            - /url: https://www.citigroup.com/global/news/press-release/2026/att-and-citi-enhance-att-points-plus-card
+            - generic [ref=e301]:
+              - generic [ref=e302]: PRESS RELEASE
+              - heading "AT&T and Citi Enhance the AT&T Points Plus Card" [level=3] [ref=e303]
+              - generic [ref=e304]: April 20, 2026
+          - 'link "PERSPECTIVES Making It Real: Digital Assets April 09, 2026" [ref=e307] [cursor=pointer]':
+            - /url: https://www.citigroup.com/global/news/perspectives/2026/making-it-real-digital-assets
+            - generic [ref=e309]:
+              - generic [ref=e310]: PERSPECTIVES
+              - 'heading "Making It Real: Digital Assets" [level=3] [ref=e311]'
+              - generic [ref=e312]: April 09, 2026
+          - link "PRESS RELEASE Citi Joins America250 as Sponsor of the Nation’s 250th Anniversary Celebration April 01, 2026" [ref=e315] [cursor=pointer]:
+            - /url: https://www.citigroup.com/global/news/press-release/2026/citi-joins-america250-sponsor-united-states-250th-anniversary-celebration
+            - generic [ref=e317]:
+              - generic [ref=e318]: PRESS RELEASE
+              - heading "Citi Joins America250 as Sponsor of the Nation’s 250th Anniversary Celebration" [level=3] [ref=e319]
+              - generic [ref=e320]: April 01, 2026
+      - generic [ref=e337]:
+        - heading "Sign up to receive the latest insights from Citi." [level=2] [ref=e338]
+        - generic [ref=e339]:
+          - generic [ref=e340]:
+            - generic [ref=e341]: Email Address*
+            - textbox "Email Address*" [ref=e342]:
+              - /placeholder: Your Email Address
+          - button "Next" [ref=e344] [cursor=pointer]:
+            - generic [ref=e345]: Next
+  - alert [ref=e358]

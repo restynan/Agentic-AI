@@ -1,0 +1,19 @@
+[     292ms] Uncaught ReferenceError: ContextHub is not defined
+    at <anonymous> (https://cdn.aarp.net/etc/cloudsettings/default/contexthub.kernel.rev2026.min.js:681:428)
+[     309ms] Uncaught ReferenceError: ContextHub is not defined
+    at <anonymous> (https://cdn.aarp.net/etc/cloudsettings/default/contexthub.kernel.rev2026.min.js:681:428)
+[     365ms] Uncaught ReferenceError: ContextHub is not defined
+    at <anonymous> (https://cdn.aarp.net/etc/cloudsettings/default/contexthub.kernel.rev2026.min.js:681:428)
+[     413ms] Uncaught ReferenceError: ContextHub is not defined
+    at <anonymous> (https://cdn.aarp.net/etc/cloudsettings/default/contexthub.kernel.rev2026.min.js:681:428)
+[     413ms] Uncaught ReferenceError: ContextHub is not defined
+    at <anonymous> (https://cdn.aarp.net/etc/cloudsettings/default/contexthub.kernel.rev2026.min.js:681:428)
+[     416ms] Uncaught ReferenceError: ContextHub is not defined
+    at <anonymous> (https://cdn.aarp.net/etc/cloudsettings/default/contexthub.kernel.rev2026.min.js:681:428)
+[     426ms] Uncaught ReferenceError: ContextHub is not defined
+    at <anonymous> (https://cdn.aarp.net/etc/cloudsettings/default/contexthub.kernel.rev2026.min.js:681:428)
+[     465ms] Uncaught ReferenceError: ContextHub is not defined
+    at <anonymous> (https://cdn.aarp.net/etc/cloudsettings/default/contexthub.kernel.rev2026.min.js:681:428)
+[     539ms] [LOG] %c%s color: red; background: yellow; font-size: 24px; WARNING! @ https://www.gstatic.com/_/mss/boq-recaptcha/_/js/k=boq-recaptcha.RecaptchaChallengePageUi.en_US.zQ98IAlXUMM.2018.O/am=AAAAAGAm/d=1/excm=_b,_tp,challengeview/ed=1/dg=0/wt=2/ujg=1/rs=AP105Zi5_1qF2GEJUSnPEsQns11LKR5bPA/dti=1/m=_b,_tp:204
+[     539ms] [LOG] %c%s font-size: 18px; Using this console may allow attackers to impersonate you and steal your information using an attack called Self-XSS.
+Do not enter or paste code that you do not understand. @ https://www.gstatic.com/_/mss/boq-recaptcha/_/js/k=boq-recaptcha.RecaptchaChallengePageUi.en_US.zQ98IAlXUMM.2018.O/am=AAAAAGAm/d=1/excm=_b,_tp,challengeview/ed=1/dg=0/wt=2/ujg=1/rs=AP105Zi5_1qF2GEJUSnPEsQns11LKR5bPA/dti=1/m=_b,_tp:204

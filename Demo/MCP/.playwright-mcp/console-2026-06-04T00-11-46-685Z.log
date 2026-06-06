@@ -1,0 +1,14 @@
+[    1985ms] [LOG] ---init yahoo--- @ :0
+[    2153ms] [INFO] Pinterest Tag Error: 'load' command was called multiple times.  Previously for tag id '%s', now for tag id '%s'. 2621248555376 2615550190644 @ https://s.pinimg.com/ct/lib/main.0fc62dfe.js:0
+[    2284ms] [LOG] aimpv @ :1
+[    2745ms] [LOG] aim-success {aim_version: 4.57.0, event_timestamp: 2026-06-04 00:11:49, country_code: , country_description: , dgid: } @ :0
+[    4373ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.mayoclinic.org/healthy-lifestyle/healthy-aging/in-depth/longevity/art-20046371:0
+[    4880ms] [LOG] Performance: Web Vital {name: Next.js-hydration, value: 26, id: 1780531911564-8575106738758, label: custom, startTime: 4793.79999999702} @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[    4900ms] [INFO] [LaunchDarkly] LaunchDarkly client initialized @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:17
+[    4900ms] [INFO] [LaunchDarkly] Opening stream connection to https://clientstream.launchdarkly.com/eval/65801b740c1ee60f44aadf37/eyJraW5kIjoidXNlciIsImtleSI6ImFub24tdXNlciJ9 @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:17
+[    4906ms] [INFO] [consent-provider] mount {host: www.mayoclinic.org, transcend: object, airgap: object, transcendHasReady: true, airgapHasReady: true} @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[    4906ms] [INFO] [consent-provider] APIs already resolved, committing immediately @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[    4909ms] [LOG] Performance: Web Vital {name: FCP, value: 4600, id: v3-1780531911594-3590773761104, label: web-vital, startTime: 4600} @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0
+[    5447ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.mayoclinic.org/healthy-lifestyle/healthy-aging/in-depth/longevity/art-20046371:0
+[    5468ms] [LOG] begin processing _transcend_http_request {"tealium_account":"mc","tealium_profile":"main","tealium_environment":"prod","tealium_visitor_id":"019e8ff8dbdd0016492ab8f0220405075005a06d00b3b","transcend_consents":"{\"cookieConsentSite\":\"MC\",\"cookieConsentTimestamp\":\"2026-06-04T00:11:51.510Z\",\"cookieConsentAdvertising\":true,\"cookieConsentAnalytics\":true,\"cookieConsentFunctional\":true,\"cookieConsentVideo\":true}","tealium_timestamp_utc":"2026-06-04T00:11:52.153Z","aep_ecid":"91618336561385473394540765709094266514"} @ https://tagdelivery.mayoclinic.org/dotorg-aem/prod/utag.js:594
+[    5533ms] [LOG] Performance: Web Vital {name: TTFB, value: 4304.89999999851, id: v3-1780531911594-1737927097341, label: web-vital, startTime: 0} @ https://www.mayoclinic.org/_next/static/chunks/pages/_app-3db3e896d9d96384.js:0

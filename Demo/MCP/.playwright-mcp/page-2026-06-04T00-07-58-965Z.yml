@@ -1,0 +1,215 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - link "Skip to site content" [ref=e2] [cursor=pointer]:
+      - /url: "#content"
+    - link "Skip to search" [ref=e3] [cursor=pointer]:
+      - /url: "#headerSearch"
+  - banner
+  - banner "Official website of the United States government" [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - img [ref=e7]
+        - text: An official website of the United States government.
+        - button "Here's how you know" [expanded] [ref=e9] [cursor=pointer]:
+          - text: Here's how you know
+          - generic [ref=e10]: 
+      - link "Español" [ref=e12] [cursor=pointer]:
+        - /url: https://www.cdc.gov/spanish/
+    - text: 
+  - banner [ref=e13]:
+    - text:   
+    - navigation [ref=e14]:
+      - generic [ref=e15]:
+        - link "Centers for Disease Control and Prevention" [ref=e16] [cursor=pointer]:
+          - /url: https://www.cdc.gov/
+          - img "Centers for Disease Control and Prevention" [ref=e17]
+        - text: 
+        - list [ref=e19]:
+          - listitem [ref=e20]:
+            - button "Health Topics" [ref=e21] [cursor=pointer]
+            - text:  
+          - listitem [ref=e22]:
+            - button "outbreaks" [ref=e23] [cursor=pointer]
+            - text:  
+          - listitem [ref=e24]:
+            - button "About CDC" [ref=e25] [cursor=pointer]
+            - text:  
+          - listitem [ref=e26]:
+            - text:  
+            - link " Search" [ref=e27] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e28]: 
+              - text: Search
+  - generic [ref=e30]:
+    - generic [ref=e31]:
+      - generic [ref=e32] [cursor=pointer]:
+        - img "'Stop Ebola' written on a chalkboard" [ref=e33]
+        - generic [ref=e37]:
+          - generic [ref=e38]: Ebola Outbreak
+          - link "Learn More " [ref=e39]:
+            - /url: /ebola/situation-summary/index.html
+            - text: Learn More
+            - generic [ref=e40]: 
+      - generic [ref=e41] [cursor=pointer]:
+        - img "Cruise ship railing with the ocean as a background" [ref=e42]
+        - generic [ref=e46]:
+          - generic [ref=e47]: Hantavirus Outbreak
+          - link "Learn More " [ref=e48]:
+            - /url: /hantavirus/situation-summary/index.html
+            - text: Learn More
+            - generic [ref=e49]: 
+      - generic [ref=e50] [cursor=pointer]:
+        - img "CDC Prepare shield logo with a soccer ball and the word “PREPARE”" [ref=e51]
+        - generic [ref=e55]:
+          - generic [ref=e56]: Soccer Safety
+          - link "Learn More " [ref=e57]:
+            - /url: /soccer/index.html
+            - text: Learn More
+            - generic [ref=e58]: 
+    - generic [ref=e60]:
+      - generic "Ebola Outbreak" [ref=e61] [cursor=pointer]:
+        - generic [ref=e63]:
+          - link "Ebola Outbreak" [ref=e64]:
+            - /url: /ebola/situation-summary/index.html
+          - text: 
+      - generic "Hantavirus Outbreak" [ref=e65] [cursor=pointer]:
+        - generic [ref=e66]:
+          - link "Hantavirus Outbreak" [ref=e67]:
+            - /url: /hantavirus/situation-summary/index.html
+          - text: 
+      - generic "Soccer Safety" [ref=e68] [cursor=pointer]:
+        - generic [ref=e69]:
+          - link "Soccer Safety" [ref=e70]:
+            - /url: /soccer/index.html
+          - text: 
+      - button " Pause carousel" [ref=e71] [cursor=pointer]:
+        - text: 
+        - generic [ref=e72]: Pause carousel
+  - navigation [ref=e73]:
+    - generic [ref=e74]:
+      - link "Centers for Disease Control and Prevention" [ref=e75] [cursor=pointer]:
+        - /url: https://www.cdc.gov/
+        - img "Centers for Disease Control and Prevention" [ref=e76]
+      - text: 
+      - list [ref=e78]:
+        - listitem [ref=e79]:
+          - button "Health Topics" [ref=e80] [cursor=pointer]
+          - text:  
+        - listitem [ref=e81]:
+          - button "outbreaks" [ref=e82] [cursor=pointer]
+          - text:  
+        - listitem [ref=e83]:
+          - button "About CDC" [ref=e84] [cursor=pointer]
+          - text:  
+        - listitem [ref=e85]:
+          - text:  
+          - link " Search" [ref=e86] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e87]: 
+            - text: Search
+  - main [ref=e88]:
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - heading "Featured Topics" [level=2] [ref=e93]
+        - link "Preventing Mosquito Bites" [ref=e94] [cursor=pointer]:
+          - /url: /mosquitoes/prevention/index.html
+        - link "Swimming and Your Health" [ref=e95] [cursor=pointer]:
+          - /url: /healthy-swimming/about/index.html
+        - link "Wildfires" [ref=e96] [cursor=pointer]:
+          - /url: /wildfires/about/index.html
+        - link "Work-related Asthma" [ref=e97] [cursor=pointer]:
+          - /url: /niosh/asthma/about/index.html
+        - link "Ear Infection" [ref=e98] [cursor=pointer]:
+          - /url: /ear-infection/about/index.html
+        - link "High Blood Pressure" [ref=e99] [cursor=pointer]:
+          - /url: /high-blood-pressure/about/index.html
+      - text:   
+  - contentinfo [ref=e100]:
+    - contentinfo [ref=e101]:
+      - generic [ref=e104]:
+        - generic [ref=e106]:
+          - link "About CDC" [ref=e107] [cursor=pointer]:
+            - /url: https://www.cdc.gov/about/
+          - paragraph [ref=e108]: CDC is the nation's leading science-based, data-driven, service organization that protects the public's health. CDC works 24/7 to protect America from health, safety and security threats, both foreign and in the U.S.
+        - list [ref=e110]:
+          - listitem [ref=e111]:
+            - link "About CDC" [ref=e112] [cursor=pointer]:
+              - /url: https://www.cdc.gov/about/
+          - listitem [ref=e113]:
+            - link "Pressroom" [ref=e114] [cursor=pointer]:
+              - /url: https://www.cdc.gov/media/
+          - listitem [ref=e115]:
+            - link "Organization" [ref=e116] [cursor=pointer]:
+              - /url: https://www.cdc.gov/about/organization/
+          - listitem [ref=e117]:
+            - link "Leadership" [ref=e118] [cursor=pointer]:
+              - /url: https://www.cdc.gov/about/leadership/
+          - listitem [ref=e119]:
+            - link "Lab Safety" [ref=e120] [cursor=pointer]:
+              - /url: https://www.cdc.gov/labs/strong-lab-safety/
+          - listitem [ref=e121]:
+            - link "Funding and Grants" [ref=e122] [cursor=pointer]:
+              - /url: https://www.cdc.gov/budget/
+          - listitem [ref=e123]:
+            - link "Careers at CDC" [ref=e124] [cursor=pointer]:
+              - /url: https://jobs.cdc.gov/index.html
+          - listitem [ref=e125]:
+            - link "Fellowships and Training" [ref=e126] [cursor=pointer]:
+              - /url: https://www.cdc.gov/fellowships/php/index.html
+          - listitem [ref=e127]:
+            - link "CDC Museum" [ref=e128] [cursor=pointer]:
+              - /url: https://www.cdc.gov/museum/
+    - navigation [ref=e130]:
+      - generic [ref=e132]:
+        - button "Contact Us " [ref=e133] [cursor=pointer]:
+          - text: Contact Us
+          - generic [ref=e134]: 
+        - button "About CDC " [ref=e135] [cursor=pointer]:
+          - text: About CDC
+          - generic [ref=e136]: 
+        - button "Policies " [ref=e137] [cursor=pointer]:
+          - text: Policies
+          - generic [ref=e138]: 
+        - button "Languages " [ref=e139] [cursor=pointer]:
+          - text: Languages
+          - generic [ref=e140]: 
+        - button "Archive " [ref=e141] [cursor=pointer]:
+          - text: Archive
+          - generic [ref=e142]: 
+    - text:        
+    - generic [ref=e144]:
+      - link "Centers for Disease Control and Prevention" [ref=e146] [cursor=pointer]:
+        - /url: https://www.cdc.gov/
+        - img "Centers for Disease Control and Prevention" [ref=e147]
+      - generic [ref=e148]:
+        - generic [ref=e149]:
+          - link "facebook icon" [ref=e150] [cursor=pointer]:
+            - /url: https://www.facebook.com/CDC
+            - img "facebook icon" [ref=e151]:  
+          - link "x icon" [ref=e152] [cursor=pointer]:
+            - /url: https://twitter.com/CDCgov
+            - img "x icon" [ref=e153]:  
+          - link "instagram icon" [ref=e154] [cursor=pointer]:
+            - /url: https://www.instagram.com/CDCgov
+            - img "instagram icon" [ref=e155]:  
+          - link "linkedin icon" [ref=e156] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/centers-for-disease-control-and-prevention
+            - img "linkedin icon" [ref=e157]:  
+        - generic [ref=e158]:
+          - link "youtube icon" [ref=e159] [cursor=pointer]:
+            - /url: https://www.youtube.com/cdc
+            - img "youtube icon" [ref=e160]:  
+          - link "pinterest icon" [ref=e161] [cursor=pointer]:
+            - /url: https://www.pinterest.com/cdcgov
+            - img "pinterest icon" [ref=e162]:  
+          - link "snapchat icon" [ref=e163] [cursor=pointer]:
+            - /url: https://www.snapchat.com/add/cdcgov
+            - img "snapchat icon" [ref=e164]:  
+          - link "rss icon" [ref=e165] [cursor=pointer]:
+            - /url: https://www.cdc.gov/rss
+            - img "rss icon" [ref=e166]:  
+    - generic [ref=e168]:
+      - link "HHS.gov" [ref=e169] [cursor=pointer]:
+        - /url: https://hhs.gov
+      - link "USA.gov" [ref=e170] [cursor=pointer]:
+        - /url: https://usa.gov

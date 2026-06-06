@@ -1,0 +1,15 @@
+[    1416ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.citigroup.com/global/about-us/citi-businesses:0
+[    1733ms] [LOG] PORTLET TYPE:  GpaMenu @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1740ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1740ms] [LOG] PORTLET TYPE:  GpaPageNotFound @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1741ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1741ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1741ms] [LOG] PORTLET TYPE:  GpaNewSubscribe @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1746ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1746ms] [LOG] PORTLET TYPE:  GpaFooter @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1749ms] [LOG] PORTLET TYPE:  Spacer @ https://www.citigroup.com/global/citigroup-ui/akpublic/_next/static/chunks/framework-8fb774eb144bdfd1.js:0
+[    1750ms] [LOG] Cookie Consent manifest retrieved for www.citigroup.com {responseBody: Object, responseHeaders: Headers} @ https://www.citigroup.com/global/cookieconsent/static/eppublic/cookieConsent.js:0
+[    1750ms] [LOG] Loading OneTrust scripts with domainId c29d3ff4-8548-4e74-8398-9a2583ccf52d @ https://www.citigroup.com/global/cookieconsent/static/eppublic/cookieConsent.js:0
+[    1885ms] [LOG] Tracker loading started. @ https://www.citigroup.com/global/epfdigitaltracking/eppublic/glassboxcontrol/gbSaaS_Api_tracker_v2.js:23
+[    1885ms] [LOG] Tracker has been injected. @ https://www.citigroup.com/global/epfdigitaltracking/eppublic/glassboxcontrol/gbSaaS_Api_tracker_v2.js:776
+[    2296ms] [LOG] Loading detector. @ https://www.citigroup.com/global/epfdigitaltracking/eppublic/glassboxcontrol/gbSaaS_Api_tracker_v2.js:515

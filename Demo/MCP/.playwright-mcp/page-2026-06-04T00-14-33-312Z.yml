@@ -1,0 +1,14 @@
+- generic [ref=e2]:
+  - main [ref=e3]:
+    - heading "404 Not found" [level=1] [ref=e5]
+    - paragraph [ref=e6]: The page you were looking for doesn't exist on www.frontiersin.org.
+    - paragraph [ref=e7]: Visit our homepage to browse the full site.
+    - link "Go to Home page " [ref=e8] [cursor=pointer]:
+      - /url: /
+      - button "Go to Home page " [ref=e9]:
+        - generic [ref=e10]: Go to Home page
+        - text: 
+  - generic [ref=e11]:
+    - generic [ref=e12]: "URL: /articles/10.3389/fpsyg.2021.838546/full"
+    - generic [ref=e13]: "Status code: 404"
+    - generic [ref=e14]: "Message: 01-route-handler.global: Archive article with DOI 10.3389/fpsyg.2021.838546 not found"

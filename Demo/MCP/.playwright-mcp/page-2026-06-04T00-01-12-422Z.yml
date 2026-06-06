@@ -1,0 +1,289 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e12]:
+      - link "Citigroup.com Homepage" [ref=e14] [cursor=pointer]:
+        - /url: /global
+        - img "Citigroup.com Homepage" [ref=e15]
+      - generic [ref=e16]:
+        - img "search" [ref=e17]: 
+        - img "menu" [ref=e18]: 
+    - generic [ref=e21]:
+      - link "skip to main content" [ref=e22] [cursor=pointer]:
+        - /url: "#gpaFirstComponent"
+        - text: Skip to main content
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - heading "Citigroup.com Homepage" [level=1]
+      - generic [ref=e32]:
+        - paragraph [ref=e33]:
+          - heading "2026 Investor Day" [level=2] [ref=e35]
+        - paragraph [ref=e37]: Citi's leadership team outlined how the firm is positioned for growth.
+        - link "View Materials about 2026 Investor Day" [ref=e39] [cursor=pointer]:
+          - /url: /global/investors/events-and-presentations/investor-day-2026
+          - generic [ref=e40]: View Materials
+      - article [ref=e50]:
+        - generic [ref=e54]:
+          - paragraph [ref=e55]: We are dedicated to responsibly providing financial services to enable growth and economic progress.
+          - link "Learn more about Citi We are dedicated to responsibly providing financial services to enable growth and economic progress." [ref=e58] [cursor=pointer]:
+            - /url: /global/about-us
+            - generic [ref=e59]: Learn more about Citi
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - heading "OUR BUSINESSES" [level=2] [ref=e73]
+          - paragraph [ref=e74]: We offer products and services as one integrated institution while treating our clients as one global relationship.
+        - list [ref=e75]:
+          - listitem [ref=e76]:
+            - link " Overview" [ref=e77] [cursor=pointer]:
+              - /url: /global/businesses
+              - generic [ref=e78]:
+                - text: 
+                - generic [ref=e79]: Overview
+          - listitem [ref=e80]:
+            - link " Services" [ref=e81] [cursor=pointer]:
+              - /url: /global/businesses/services
+              - generic [ref=e82]:
+                - text: 
+                - generic [ref=e83]: Services
+          - listitem [ref=e84]:
+            - link " Markets" [ref=e85] [cursor=pointer]:
+              - /url: /global/businesses/markets
+              - generic [ref=e86]:
+                - text: 
+                - generic [ref=e87]: Markets
+          - listitem [ref=e88]:
+            - link " Banking & International" [ref=e89] [cursor=pointer]:
+              - /url: /global/businesses/banking-and-international
+              - generic [ref=e90]:
+                - text: 
+                - generic [ref=e91]: Banking & International
+          - listitem [ref=e92]:
+            - link " Wealth" [ref=e93] [cursor=pointer]:
+              - /url: /global/businesses/wealth
+              - generic [ref=e94]:
+                - text: 
+                - generic [ref=e95]: Wealth
+          - listitem [ref=e96]:
+            - link " U.S. Consumer Cards" [ref=e97] [cursor=pointer]:
+              - /url: /global/businesses/us-consumer-cards
+              - generic [ref=e98]:
+                - text: 
+                - generic [ref=e99]: U.S. Consumer Cards
+      - generic [ref=e126]:
+        - heading "Latest news and insights" [level=2] [ref=e127]
+        - generic [ref=e129]:
+          - generic [ref=e130]:
+            - link "PRESS RELEASE Citi to Present at the 2026 Morgan Stanley U.S. Financials Conference June 02, 2026" [ref=e133] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-2026-morgan-stanley-us-financials-conference-gonzalo-luchetti
+              - generic [ref=e135]:
+                - generic [ref=e136]: PRESS RELEASE
+                - heading "Citi to Present at the 2026 Morgan Stanley U.S. Financials Conference" [level=3] [ref=e137]
+                - generic [ref=e138]: June 02, 2026
+            - link [ref=e141] [cursor=pointer]:
+              - /url: /global/news/perspectives/2026/big-small-everything-in-between-debo-sen-citi-industry-leading-payments-business
+              - generic [ref=e144]:
+                - generic [ref=e145]: PERSPECTIVES
+                - heading [level=3] [ref=e146]: Big, Small and Everything in Between
+                - generic [ref=e147]: May 29, 2026
+            - link [ref=e150] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-opens-representative-office-guyana
+              - generic [ref=e152]:
+                - generic [ref=e153]: PRESS RELEASE
+                - heading [level=3] [ref=e154]: Citi Opens Representative Office in Guyana
+                - generic [ref=e155]: May 29, 2026
+            - link [ref=e158] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-ranked-number-one-us-affordable-housing-lender-sixteenth-consecutive-year
+              - generic [ref=e160]:
+                - generic [ref=e161]: PRESS RELEASE
+                - heading [level=3] [ref=e162]: "Citi Ranked #1 U.S. Affordable Housing Lender for the 16th Consecutive Year"
+                - generic [ref=e163]: May 19, 2026
+            - link [ref=e166] [cursor=pointer]:
+              - /url: /global/news/perspectives/2026/new-capital-controllers-women-shift-global-wealth-decision-making
+              - generic [ref=e169]:
+                - generic [ref=e170]: PERSPECTIVES
+                - heading [level=3] [ref=e171]: The New Capital Controllers
+                - generic [ref=e172]: May 13, 2026
+            - link [ref=e175] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-announces-senior-leadership-appointments-to-strengthen-international-franchise
+              - generic [ref=e177]:
+                - generic [ref=e178]: PRESS RELEASE
+                - heading [level=3] [ref=e179]: Citi Announces Senior Leadership Appointments to Strengthen International Franchise
+                - generic [ref=e180]: April 29, 2026
+            - link [ref=e183] [cursor=pointer]:
+              - /url: /global/news/perspectives/2026/legends-live-citi-steve-schwarzman-leon-kalvaria
+              - generic [ref=e186]:
+                - generic [ref=e187]: PERSPECTIVES
+                - heading [level=3] [ref=e188]: "Legends Live @Citi: Steve Schwarzman"
+                - generic [ref=e189]: April 27, 2026
+            - link [ref=e192] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-wealth-unveils-citi-sky-ai-powered-member-google-cloud-deepmind-technologies
+              - generic [ref=e195]:
+                - generic [ref=e196]: PRESS RELEASE
+                - heading [level=3] [ref=e197]: Citi Wealth Unveils “Citi Sky” – An AI-Powered Member of the Citi Wealth Team, Built Using Google Cloud and Google DeepMind Technologies
+                - generic [ref=e198]: April 22, 2026
+            - link [ref=e201] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-2026-morgan-stanley-us-financials-conference-gonzalo-luchetti
+              - generic [ref=e203]:
+                - generic [ref=e204]: PRESS RELEASE
+                - heading [level=3] [ref=e205]: Citi to Present at the 2026 Morgan Stanley U.S. Financials Conference
+                - generic [ref=e206]: June 02, 2026
+            - link [ref=e209] [cursor=pointer]:
+              - /url: /global/news/perspectives/2026/big-small-everything-in-between-debo-sen-citi-industry-leading-payments-business
+              - generic [ref=e212]:
+                - generic [ref=e213]: PERSPECTIVES
+                - heading [level=3] [ref=e214]: Big, Small and Everything in Between
+                - generic [ref=e215]: May 29, 2026
+            - link [ref=e218] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-opens-representative-office-guyana
+              - generic [ref=e220]:
+                - generic [ref=e221]: PRESS RELEASE
+                - heading [level=3] [ref=e222]: Citi Opens Representative Office in Guyana
+                - generic [ref=e223]: May 29, 2026
+            - link [ref=e226] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-ranked-number-one-us-affordable-housing-lender-sixteenth-consecutive-year
+              - generic [ref=e228]:
+                - generic [ref=e229]: PRESS RELEASE
+                - heading [level=3] [ref=e230]: "Citi Ranked #1 U.S. Affordable Housing Lender for the 16th Consecutive Year"
+                - generic [ref=e231]: May 19, 2026
+            - link [ref=e234] [cursor=pointer]:
+              - /url: /global/news/perspectives/2026/new-capital-controllers-women-shift-global-wealth-decision-making
+              - generic [ref=e237]:
+                - generic [ref=e238]: PERSPECTIVES
+                - heading [level=3] [ref=e239]: The New Capital Controllers
+                - generic [ref=e240]: May 13, 2026
+            - link [ref=e243] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-announces-senior-leadership-appointments-to-strengthen-international-franchise
+              - generic [ref=e245]:
+                - generic [ref=e246]: PRESS RELEASE
+                - heading [level=3] [ref=e247]: Citi Announces Senior Leadership Appointments to Strengthen International Franchise
+                - generic [ref=e248]: April 29, 2026
+            - link [ref=e251] [cursor=pointer]:
+              - /url: /global/news/perspectives/2026/legends-live-citi-steve-schwarzman-leon-kalvaria
+              - generic [ref=e254]:
+                - generic [ref=e255]: PERSPECTIVES
+                - heading [level=3] [ref=e256]: "Legends Live @Citi: Steve Schwarzman"
+                - generic [ref=e257]: April 27, 2026
+            - link [ref=e260] [cursor=pointer]:
+              - /url: /global/news/press-release/2026/citi-wealth-unveils-citi-sky-ai-powered-member-google-cloud-deepmind-technologies
+              - generic [ref=e263]:
+                - generic [ref=e264]: PRESS RELEASE
+                - heading [level=3] [ref=e265]: Citi Wealth Unveils “Citi Sky” – An AI-Powered Member of the Citi Wealth Team, Built Using Google Cloud and Google DeepMind Technologies
+                - generic [ref=e266]: April 22, 2026
+          - generic [ref=e267]:
+            - button "Previous Article" [ref=e268] [cursor=pointer]:
+              - img [ref=e269]: 
+            - button "Next Article" [ref=e270] [cursor=pointer]:
+              - img [ref=e271]: 
+            - link "View All News" [ref=e274] [cursor=pointer]:
+              - /url: https://www.citigroup.com/global/news
+              - generic [ref=e275]: View All News
+      - generic [ref=e295]:
+        - generic [ref=e298]:
+          - heading "Citi First Quarter 2026 Earnings Call" [level=2] [ref=e299]
+          - link "download Press Release" [ref=e301] [cursor=pointer]:
+            - /url: /rcs/citigpa/storage/public/Earnings/Q12026/2026prqtr1rslt.pdf
+            - generic [ref=e302]:
+              - img "download" [ref=e303]: 
+              - text: Press Release
+          - generic [ref=e304]:
+            - list [ref=e305]:
+              - listitem [ref=e306]:
+                - generic [ref=e308]:
+                  - generic [ref=e311]: Jane Fraser
+                  - generic [ref=e314]: Chair and Chief Executive Officer
+              - listitem [ref=e315]:
+                - generic [ref=e317]:
+                  - generic [ref=e320]: Gonzalo Luchetti
+                  - generic [ref=e323]: Chief Financial Officer
+            - list [ref=e324]:
+              - listitem [ref=e325]:
+                - link "PDF Presentation" [ref=e326] [cursor=pointer]:
+                  - /url: /rcs/citigpa/storage/public/Earnings/Q12026/2026psqtr1rslt.pdf
+                  - generic [ref=e327]:
+                    - img "PDF" [ref=e329]
+                    - generic [ref=e330]: Presentation
+              - listitem [ref=e331]:
+                - link "PDF Financial Supplement" [ref=e332] [cursor=pointer]:
+                  - /url: /rcs/citigpa/storage/public/Earnings/Q12026/2026fsqtr1rslt.pdf
+                  - generic [ref=e333]:
+                    - img "PDF" [ref=e335]
+                    - generic [ref=e336]: Financial Supplement
+              - listitem [ref=e337]:
+                - link "EXCEL Financial Supplement" [ref=e338] [cursor=pointer]:
+                  - /url: /rcs/citigpa/storage/public/Earnings/Q12026/2026fsqtr1rslt.xlsx
+                  - generic [ref=e339]:
+                    - img "EXCEL" [ref=e341]
+                    - generic [ref=e342]: Financial Supplement
+              - listitem [ref=e343]:
+                - link "AUDIO Audio" [ref=e344] [cursor=pointer]:
+                  - /url: /global/news/article/2026/first-quarter-2026-earnings-call
+                  - generic [ref=e345]:
+                    - img "AUDIO" [ref=e347]
+                    - generic [ref=e348]: Audio
+              - listitem [ref=e349]:
+                - link "PDF Transcript" [ref=e350] [cursor=pointer]:
+                  - /url: /rcs/citigpa/storage/public/2026psqtr1-transcript.pdf
+                  - generic [ref=e351]:
+                    - img "PDF" [ref=e353]
+                    - generic [ref=e354]: Transcript
+        - generic [ref=e367]:
+          - heading "INVESTOR HIGHLIGHTS" [level=2] [ref=e369]
+          - list [ref=e370]:
+            - listitem [ref=e371]:
+              - link " 2026 Investor Day" [ref=e372] [cursor=pointer]:
+                - /url: /global/investors/events-and-presentations/investor-day-2026
+                - generic [ref=e373]:
+                  - text: 
+                  - generic [ref=e374]: 2026 Investor Day
+            - listitem [ref=e375]:
+              - link " Quarterly Earnings Materials" [ref=e376] [cursor=pointer]:
+                - /url: /global/investors/quarterly-earnings
+                - generic [ref=e377]:
+                  - text: 
+                  - generic [ref=e378]: Quarterly Earnings Materials
+            - listitem [ref=e379]:
+              - link " SEC Filings" [ref=e380] [cursor=pointer]:
+                - /url: https://www.citigroup.com/global/investors/sec-filings
+                - generic [ref=e381]:
+                  - text: 
+                  - generic [ref=e382]: SEC Filings
+            - listitem [ref=e383]:
+              - link " Corporate Governance" [ref=e384] [cursor=pointer]:
+                - /url: https://www.citigroup.com/global/investors/corporate-governance
+                - generic [ref=e385]:
+                  - text: 
+                  - generic [ref=e386]: Corporate Governance
+            - listitem [ref=e387]:
+              - link " 2025 Annual Report" [ref=e388] [cursor=pointer]:
+                - /url: /global/investors/annual-reports-and-proxy-statements/2026/annual-report
+                - generic [ref=e389]:
+                  - text: 
+                  - generic [ref=e390]: 2025 Annual Report
+      - generic [ref=e406]:
+        - heading "Sign up to receive the latest insights from Citi." [level=2] [ref=e407]
+        - generic [ref=e408]:
+          - generic [ref=e409]:
+            - generic [ref=e410]: Email Address*
+            - textbox "Email Address*" [ref=e411]:
+              - /placeholder: Your Email Address
+          - button "Next" [ref=e413] [cursor=pointer]:
+            - generic [ref=e414]: Next
+  - region "Cookie banner" [ref=e427]:
+    - dialog "Privacy" [ref=e428]:
+      - generic [ref=e430]:
+        - generic [ref=e433]:
+          - text: This site uses cookies.
+          - text: We use cookies to collect data while you use this website. The cookies we gather allow us to enhance user experience. To learn more about how we use cookie data, visit our
+          - link "cookie policy" [ref=e434] [cursor=pointer]:
+            - /url: https://www.citigroup.com/global/icg/cookiepolicy
+          - text: .
+          - text: "Please Note: Strictly Necessary Cookies will continue to be used on our site, even if you select \"Reject All\", as these cookies are required for our site to perform its basic functions. Please select \"Manage Preferences\" for additional information on the types of cookies we use and/or to tailor your selections. You can edit your preferences at any time by selecting Cookie Preferences in the site’s footer."
+        - generic [ref=e436]:
+          - button "Manage Preferences, Opens the preference center dialog" [ref=e437] [cursor=pointer]: Manage Preferences
+          - button "Reject All" [ref=e438] [cursor=pointer]
+          - button "Accept All" [ref=e439] [cursor=pointer]
+      - button "Close" [ref=e441] [cursor=pointer]
+  - alert [ref=e442]

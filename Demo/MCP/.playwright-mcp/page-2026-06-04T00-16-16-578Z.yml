@@ -1,0 +1,330 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - link "Skip to main content" [ref=e7] [cursor=pointer]:
+        - /url: "#main-container"
+      - navigation "Primary Site Menu" [ref=e8]:
+        - generic [ref=e9]:
+          - link "Logo for WebMD" [ref=e11] [cursor=pointer]:
+            - /url: https://www.webmd.com/
+            - img "Logo for WebMD" [ref=e12]
+          - generic "Open Menu" [ref=e13]:
+            - list [ref=e14]:
+              - listitem [ref=e15]:
+                - generic "Conditions" [ref=e16] [cursor=pointer]:
+                  - text: Conditions 
+                  - generic [ref=e17]: 
+              - listitem [ref=e18]:
+                - generic "Drugs & Supplements" [ref=e19] [cursor=pointer]:
+                  - text: Drugs & Supplements 
+                  - generic [ref=e20]: 
+              - listitem [ref=e21]:
+                - generic "Well-Being" [ref=e22] [cursor=pointer]:
+                  - text: Well-Being 
+                  - generic [ref=e23]: 
+              - listitem [ref=e24]:
+                - link "Symptom Checker" [ref=e25] [cursor=pointer]:
+                  - /url: https://symptoms.webmd.com/default.htm
+              - listitem [ref=e26]:
+                - link "Find a Doctor" [ref=e27] [cursor=pointer]:
+                  - /url: https://doctor.webmd.com/
+              - listitem [ref=e28]:
+                - generic "More" [ref=e29] [cursor=pointer]:
+                  - text: More 
+                  - generic [ref=e30]: 
+              - text: 
+            - generic [ref=e31]:
+              - generic [ref=e32]:
+                - button "Subscribe" [ref=e33] [cursor=pointer]:
+                  - generic [ref=e34]: Subscribe
+                - text: 
+              - link "Log In" [ref=e35] [cursor=pointer]:
+                - /url: https://member.webmd.com/signin?appid=1&returl=https://www.webmd.com/404
+              - button "Search" [ref=e36] [cursor=pointer]:
+                - img
+          - text: 
+  - generic [ref=e40]:
+    - generic [ref=e42]:
+      - generic [ref=e43]: Just a Minor Fracture!
+      - generic [ref=e44]: The page you're looking for no longer exists.
+    - img [ref=e47]
+    - generic [ref=e48]:
+      - generic [ref=e49]: Can we help you find something else?
+      - generic [ref=e51]:
+        - combobox [ref=e52]:
+          - textbox "Enter search terms" [ref=e54]:
+            - /placeholder: Search WebMD
+        - button "Search" [ref=e55] [cursor=pointer]
+      - generic [ref=e56]:
+        - text: Can't find what you're looking for?
+        - link "Let us know." [ref=e57] [cursor=pointer]:
+          - /url: https://customercare.webmd.com/hc/en-us/requests/new
+  - main [ref=e58]:
+    - generic [ref=e60]:
+      - generic [ref=e62]:
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - heading "Were You Looking For?" [level=2] [ref=e65]
+            - link "View All" [ref=e66] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e67]:
+            - img "Static Image" [ref=e69]
+            - generic [ref=e70]:
+              - link "Healthy Food for Living Longer Food for living longer generally falls into the vegetarian diet. If you want to eat foods for living longer, consider a plant-based diet." [ref=e72] [cursor=pointer]:
+                - /url: https://www.webmd.com/healthy-aging/features/healthy-food-for-living-longer
+                - heading "Healthy Food for Living Longer" [level=3] [ref=e73]
+                - paragraph [ref=e74]: Food for living longer generally falls into the vegetarian diet. If you want to eat foods for living longer, consider a plant-based diet.
+              - link "Living Longer and Aging With HIV Although HIV makes it more complicated, you can live well into middle age and beyond. Find out how HIV will affect you as you get older and how to plan ahead." [ref=e76] [cursor=pointer]:
+                - /url: https://www.webmd.com/hiv-aids/features/hiv-and-aging
+                - heading "Living Longer and Aging With HIV" [level=3] [ref=e77]
+                - paragraph [ref=e78]: Although HIV makes it more complicated, you can live well into middle age and beyond. Find out how HIV will affect you as you get older and how to plan ahead.
+              - link "Healthy Habits It's never too early to learn healthy habits. Get expert tips about good nutrition, physical activity, and getting enough sleep ." [ref=e80] [cursor=pointer]:
+                - /url: https://www.webmd.com/parenting/guide-chapter-parenting-healthy-habits
+                - heading "Healthy Habits" [level=3] [ref=e81]
+                - paragraph [ref=e82]: It's never too early to learn healthy habits. Get expert tips about good nutrition, physical activity, and getting enough sleep .
+              - link "18 Secrets for a Longer Life Friends are a surprisingly strong influence on how long you live -- for better or worse. WebMD's slideshow explains this and other secrets of longevity." [ref=e84] [cursor=pointer]:
+                - /url: https://www.webmd.com/healthy-aging/ss/slideshow-longer-life-secrets
+                - heading "18 Secrets for a Longer Life" [level=3] [ref=e85]
+                - paragraph [ref=e86]: Friends are a surprisingly strong influence on how long you live -- for better or worse. WebMD's slideshow explains this and other secrets of longevity.
+        - generic [ref=e87]:
+          - heading "More On:" [level=2] [ref=e89]
+          - generic [ref=e90] [cursor=pointer]:
+            - heading "Healthy Seniors" [level=3] [ref=e91]
+            - paragraph [ref=e93]: "Age 50 or older? Get information about medical treatments, exercise, nutrition, and lifestyle in WebMD's 50+: Live Better, Longer center."
+      - generic [ref=e98]:
+        - heading "POPULAR ON WEBMD" [level=2] [ref=e99]
+        - list [ref=e100]:
+          - listitem [ref=e101] [cursor=pointer]:
+            - link "Conditions A-Z" [ref=e102]:
+              - /url: https://www.webmd.com/a-to-z-guides/health-topics
+          - listitem [ref=e103] [cursor=pointer]:
+            - link "Drugs & Medications" [ref=e104]:
+              - /url: https://www.webmd.com/drugs/2/index
+          - listitem [ref=e105] [cursor=pointer]:
+            - link "Fitness & Exercise" [ref=e106]:
+              - /url: https://www.webmd.com/fitness-exercise/default.htm
+          - listitem [ref=e107] [cursor=pointer]:
+            - link "Family & Pregnancy" [ref=e108]:
+              - /url: https://www.webmd.com/baby/default.htm
+          - listitem [ref=e109] [cursor=pointer]:
+            - link "News & Special Reports" [ref=e110]:
+              - /url: https://www.webmd.com/news/default.htm
+          - listitem [ref=e111] [cursor=pointer]:
+            - link "Check Your Symptoms" [ref=e112]:
+              - /url: https://symptoms.webmd.com/
+          - listitem [ref=e113] [cursor=pointer]:
+            - link "Find A Doctor" [ref=e114]:
+              - /url: https://doctor.webmd.com/
+          - listitem [ref=e115] [cursor=pointer]:
+            - link "Find Lowest Drug Prices" [ref=e116]:
+              - /url: https://www.webmdrx.com/
+          - listitem [ref=e117] [cursor=pointer]:
+            - link "Blogs" [ref=e118]:
+              - /url: https://blogs.webmd.com/default.htm
+      - generic [ref=e122]:
+        - heading "Tools, Trackers & Calculators" [level=2] [ref=e125]
+        - list [ref=e127]:
+          - generic [ref=e128]:
+            - listitem [ref=e129]:
+              - link "photo of bmi scale BMI Calculator" [ref=e130] [cursor=pointer]:
+                - /url: https://www.webmd.com/diet/body-bmi-calculator
+                - img "photo of bmi scale" [ref=e132]
+                - heading "BMI Calculator" [level=3] [ref=e134]
+            - listitem [ref=e135]:
+              - link "photo of date and pregnancy test Ovulation Calculator" [ref=e136] [cursor=pointer]:
+                - /url: https://www.webmd.com/baby/healthtool-ovulation-calculator
+                - img "photo of date and pregnancy test" [ref=e138]
+                - heading "Ovulation Calculator" [level=3] [ref=e140]
+            - listitem [ref=e141]:
+              - link "photo of map of U.S. Cold and Flu Map" [ref=e142] [cursor=pointer]:
+                - /url: https://symptoms.webmd.com/cold-and-flu/cold-flu-map/default.htm
+                - img "photo of map of U.S." [ref=e144]
+                - heading "Cold and Flu Map" [level=3] [ref=e146]
+            - listitem [ref=e147]:
+              - link "photo of magnifying glass with pills Pill Identifier" [ref=e148] [cursor=pointer]:
+                - /url: https://www.webmd.com/pill-identification/default.htm
+                - img "photo of magnifying glass with pills" [ref=e150]
+                - heading "Pill Identifier" [level=3] [ref=e152]
+            - listitem [ref=e153]:
+              - link "photo of pill bottles and medicine Drugs Interaction Checker" [ref=e154] [cursor=pointer]:
+                - /url: https://www.webmd.com/interaction-checker/default.htm
+                - img "photo of pill bottles and medicine" [ref=e156]
+                - heading "Drugs Interaction Checker" [level=3] [ref=e158]
+            - listitem [ref=e159]:
+              - link "Cat Health Tool" [ref=e160] [cursor=pointer]:
+                - /url: https://www.webmd.com/pets/cats/healthy-cat-tool/default.htm
+                - heading "Cat Health Tool" [level=3] [ref=e162]
+            - listitem [ref=e163]:
+              - link "Dog Health Tool" [ref=e164] [cursor=pointer]:
+                - /url: https://www.webmd.com/pets/dogs/healthy-dog-tool/default.htm
+                - heading "Dog Health Tool" [level=3] [ref=e166]
+            - listitem [ref=e167]:
+              - link "Due Date Calculator" [ref=e168] [cursor=pointer]:
+                - /url: https://www.webmd.com/baby/healthtool-due-date-calculator
+                - heading "Due Date Calculator" [level=3] [ref=e170]
+            - listitem [ref=e171]:
+              - link "Fitness Calorie Counter" [ref=e172] [cursor=pointer]:
+                - /url: https://www.webmd.com/fitness-exercise/healthtool-exercise-calculator
+                - heading "Fitness Calorie Counter" [level=3] [ref=e174]
+            - listitem [ref=e175]:
+              - link "Food Calorie Counter" [ref=e176] [cursor=pointer]:
+                - /url: https://www.webmd.com/diet/healthtool-food-calorie-counter
+                - heading "Food Calorie Counter" [level=3] [ref=e178]
+            - listitem [ref=e179]:
+              - link "Visual Pregnancy Timeline" [ref=e180] [cursor=pointer]:
+                - /url: https://www.webmd.com/baby/interactive-pregnancy-tool-fetal-development
+                - heading "Visual Pregnancy Timeline" [level=3] [ref=e182]
+      - generic [ref=e186]:
+        - generic [ref=e188]:
+          - heading "Conditions" [level=2] [ref=e189]
+          - link "View All" [ref=e190] [cursor=pointer]:
+            - /url: https://www.webmd.com/a-to-z-guides/health-topics
+        - list [ref=e192]:
+          - generic [ref=e193]:
+            - listitem [ref=e194]:
+              - link "Breast Cancer" [ref=e195] [cursor=pointer]:
+                - /url: https://www.webmd.com/breast-cancer/default.htm
+                - heading "Breast Cancer" [level=3] [ref=e197]
+            - listitem [ref=e198]:
+              - link "Rheumatoid Arthritis" [ref=e199] [cursor=pointer]:
+                - /url: https://www.webmd.com/rheumatoid-arthritis/default.htm
+                - heading "Rheumatoid Arthritis" [level=3] [ref=e201]
+            - listitem [ref=e202]:
+              - link "Depression" [ref=e203] [cursor=pointer]:
+                - /url: https://www.webmd.com/depression/default.htm
+                - heading "Depression" [level=3] [ref=e205]
+            - listitem [ref=e206]:
+              - link "Eczema" [ref=e207] [cursor=pointer]:
+                - /url: "https://www.webmd.com/skin-problems-and-treatments/eczema/default.htm "
+                - heading "Eczema" [level=3] [ref=e209]
+            - listitem [ref=e210]:
+              - link "Women’s Health" [ref=e211] [cursor=pointer]:
+                - /url: https://www.webmd.com/women/default.htm
+                - heading "Women’s Health" [level=3] [ref=e213]
+            - listitem [ref=e214]:
+              - link "Diabetes" [ref=e215] [cursor=pointer]:
+                - /url: https://www.webmd.com/diabetes/default.htm
+                - heading "Diabetes" [level=3] [ref=e217]
+            - listitem [ref=e218]:
+              - link "Eye Health" [ref=e219] [cursor=pointer]:
+                - /url: "https://www.webmd.com/eye-health/default.htm  "
+                - heading "Eye Health" [level=3] [ref=e221]
+            - listitem [ref=e222]:
+              - link "Sleep Disorders" [ref=e223] [cursor=pointer]:
+                - /url: "https://www.webmd.com/sleep-disorders/default.htm "
+                - heading "Sleep Disorders" [level=3] [ref=e225]
+  - contentinfo [ref=e226]:
+    - contentinfo [ref=e228]:
+      - generic [ref=e229]:
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - generic [ref=e233]:
+              - generic [ref=e235]:
+                - generic [ref=e237]:
+                  - heading "Sign up for our free Good Health Newsletter" [level=3] [ref=e238]
+                  - heading "Get wellness tips to help you live happier and healthier" [level=4] [ref=e240]
+                - generic [ref=e242]:
+                  - generic [ref=e243]:
+                    - textbox "Enter search terms" [ref=e245]:
+                      - /placeholder: Enter your email address
+                    - button "Subscribe" [disabled] [ref=e246] [cursor=pointer]:
+                      - generic [ref=e247]: Subscribe
+                  - generic [ref=e248]:
+                    - text: By clicking Subscribe, I agree to the WebMD
+                    - link "Terms & Conditions" [ref=e249] [cursor=pointer]:
+                      - /url: https://www.webmd.com/about-webmd-policies/about-terms-and-conditions-of-use
+                    - text: "&"
+                    - link "Privacy Policy" [ref=e250] [cursor=pointer]:
+                      - /url: https://www.webmd.com/about-webmd-policies/about-privacy-policy
+                    - text: and understand that I may opt out of WebMD subscriptions at any time. This site is protected by reCAPTCHA and the Google
+                    - link "Privacy Policy" [ref=e251] [cursor=pointer]:
+                      - /url: https://policies.google.com/privacy
+                    - text: and
+                    - link "Terms of Service" [ref=e252] [cursor=pointer]:
+                      - /url: https://policies.google.com/terms
+                    - text: apply.
+              - text: 
+            - generic [ref=e254]:
+              - generic [ref=e255]:
+                - heading "Follow WebMD on Social Media" [level=3] [ref=e256]
+                - generic [ref=e257]:
+                  - link "facebook" [ref=e258] [cursor=pointer]:
+                    - /url: https://www.facebook.com/WebMD/
+                    - img [ref=e259]
+                  - link "X" [ref=e261] [cursor=pointer]:
+                    - /url: https://x.com/webmd
+                    - img [ref=e262]
+                  - link "instagram" [ref=e264] [cursor=pointer]:
+                    - /url: https://www.instagram.com/WebMD/
+                    - img [ref=e265]
+                  - link "tiktok" [ref=e267] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@webmd/
+                    - img [ref=e268]
+                  - link "pinterest" [ref=e270] [cursor=pointer]:
+                    - /url: https://www.pinterest.com/webmd/
+                    - img [ref=e271]
+                  - link "whatsapp" [ref=e273] [cursor=pointer]:
+                    - /url: https://www.whatsapp.com/channel/0029VareKvA0wajrKr01nA1n
+                    - img [ref=e274]
+              - generic [ref=e277]:
+                - heading "Download WebMD App" [level=3] [ref=e278]
+                - generic [ref=e279]:
+                  - link "App Store" [ref=e280] [cursor=pointer]:
+                    - /url: https://taps.io/Bzg3Q
+                    - img "App Store Image" [ref=e281]
+                  - link "Android Store" [ref=e282] [cursor=pointer]:
+                    - /url: https://taps.io/Bzg2w
+                    - img "Andriod Store Image" [ref=e283]
+          - generic [ref=e284]:
+            - paragraph [ref=e285]:
+              - link "Policies" [ref=e286] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - paragraph [ref=e287]:
+              - link "About" [ref=e288] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - paragraph [ref=e289]:
+              - link "For Advertisers" [ref=e290] [cursor=pointer]:
+                - /url: javascript:void(0)
+          - generic [ref=e291]:
+            - list [ref=e292]:
+              - listitem [ref=e293]:
+                - link "Privacy Policy" [ref=e294] [cursor=pointer]:
+                  - /url: https://www.webmd.com/about-webmd-policies/about-privacy-policy
+              - listitem [ref=e295]:
+                - link "Cookie Policy" [ref=e296] [cursor=pointer]:
+                  - /url: https://www.webmd.com/about-webmd-policies/cookie-policy
+              - listitem [ref=e297]:
+                - link "Editorial Policy" [ref=e298] [cursor=pointer]:
+                  - /url: https://www.webmd.com/about-webmd-policies/about-editorial-policy
+              - listitem [ref=e299]:
+                - link "Advertising Policy" [ref=e300] [cursor=pointer]:
+                  - /url: https://www.webmd.com/about-webmd-policies/about-advertising-policy
+              - listitem [ref=e301]:
+                - link "Correction Policy" [ref=e302] [cursor=pointer]:
+                  - /url: https://www.webmd.com/about-webmd-policies/webmd-corrections-policies
+              - listitem [ref=e303]:
+                - link "Terms of Use" [ref=e304] [cursor=pointer]:
+                  - /url: https://www.webmd.com/about-webmd-policies/about-terms-and-conditions-of-use
+              - listitem [ref=e305]:
+                - link "Accessibility Statement" [ref=e306] [cursor=pointer]:
+                  - /url: https://www.webmd.com/about-webmd-policies/accessibility-statement
+            - list [ref=e308]:
+              - listitem [ref=e309]:
+                - link "TRUSTe" [ref=e310] [cursor=pointer]:
+                  - /url: https://privacy.truste.com/privacy-seal/validation?rid=07326333-3522-463d-81bf-f00fd7171fff
+                  - img "TRUSTe" [ref=e311]
+              - listitem [ref=e312]:
+                - img "TAG Registered Seal" [ref=e314]
+              - listitem [ref=e315]:
+                - img "Adchoices" [ref=e317] [cursor=pointer]
+        - generic [ref=e318]:
+          - paragraph [ref=e320]:
+            - text: © 2005 - 2026 WebMD LLC, an
+            - link "Internet Brands" [ref=e321] [cursor=pointer]:
+              - /url: https://www.internetbrands.com/
+            - text: company. All rights reserved. WebMD does not provide medical advice, diagnosis or treatment.
+            - link "See additional information." [ref=e322] [cursor=pointer]:
+              - /url: https://www.webmd.com/about-webmd-policies/additional-info
+          - link "Logo for WebMD" [ref=e324] [cursor=pointer]:
+            - /url: https://www.webmd.com/
+            - img "Logo for WebMD" [ref=e325]

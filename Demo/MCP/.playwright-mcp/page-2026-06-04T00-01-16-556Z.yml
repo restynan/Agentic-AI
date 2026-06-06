@@ -1,0 +1,286 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e12]:
+      - link "Citigroup.com Homepage" [ref=e14] [cursor=pointer]:
+        - /url: /global
+        - img "Citigroup.com Homepage" [ref=e15]
+      - generic [ref=e16]:
+        - img "search" [ref=e17]: 
+        - img "menu" [ref=e18]: 
+    - generic [ref=e21]:
+      - generic [ref=e31]:
+        - heading "404 Page not found" [level=1] [ref=e32]:
+          - text: "404"
+          - generic [ref=e33]: Page not found
+        - paragraph [ref=e34]:
+          - text: To find what you are looking for, please check the URL, or
+          - link "search" [ref=e35] [cursor=pointer]:
+            - /url: /global/universal-search
+          - text: Citigroup.com.
+        - link "Back to Homepage" [ref=e36] [cursor=pointer]:
+          - /url: /global/
+      - generic [ref=e52]:
+        - heading "Sign up to receive the latest insights from Citi." [level=2] [ref=e53]
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e56]: Email Address*
+            - textbox "Email Address*" [ref=e57]:
+              - /placeholder: Your Email Address
+          - button "Next" [ref=e59] [cursor=pointer]:
+            - generic [ref=e60]: Next
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - link "Citigroup.com home" [ref=e75] [cursor=pointer]:
+          - /url: /global
+        - list [ref=e77]:
+          - listitem [ref=e78]:
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - link "About Us" [ref=e82] [cursor=pointer]:
+                  - /url: /global/about-us
+                  - heading "About Us" [level=2] [ref=e83]
+                - text: 
+              - list [ref=e84]:
+                - listitem [ref=e85]:
+                  - link "Strategy" [ref=e86] [cursor=pointer]:
+                    - /url: /global/about-us/strategy
+                    - generic [ref=e87]: Strategy
+                - listitem [ref=e88]:
+                  - link "Leadership" [ref=e89] [cursor=pointer]:
+                    - /url: /global/about-us/leadership
+                    - generic [ref=e90]: Leadership
+                - listitem [ref=e91]:
+                  - link "Global Presence" [ref=e92] [cursor=pointer]:
+                    - /url: /global/about-us/global-presence
+                    - generic [ref=e93]: Global Presence
+                - listitem [ref=e94]:
+                  - link "Heritage" [ref=e95] [cursor=pointer]:
+                    - /url: /global/about-us/heritage
+                    - generic [ref=e96]: Heritage
+                - listitem [ref=e97]:
+                  - link "People, Engagement & Inclusion" [ref=e98] [cursor=pointer]:
+                    - /url: /global/about-us/people-engagement-inclusion
+                    - generic [ref=e99]: People, Engagement & Inclusion
+            - list [ref=e101]:
+              - listitem [ref=e102]:
+                - link "Careers (opens in new window)" [ref=e103] [cursor=pointer]:
+                  - /url: https://jobs.citi.com/
+                  - img "New Window" [ref=e104]: 
+                  - generic [ref=e105]: Careers
+              - listitem [ref=e106]:
+                - link "Alumni (opens in new window)" [ref=e107] [cursor=pointer]:
+                  - /url: https://alumni.citi.com/
+                  - img "New Window" [ref=e108]: 
+                  - generic [ref=e109]: Alumni
+              - listitem [ref=e110]:
+                - link "Fraud & Security Awareness" [ref=e111] [cursor=pointer]:
+                  - /url: /global/fraud-security-awareness
+                  - generic [ref=e112]: Fraud & Security Awareness
+              - listitem [ref=e113]:
+                - link "Contact Us" [ref=e114] [cursor=pointer]:
+                  - /url: /global/contact-us
+                  - generic [ref=e115]: Contact Us
+              - listitem [ref=e116]:
+                - link "Regulatory Disclosures" [ref=e117] [cursor=pointer]:
+                  - /url: /global/disclosures
+                  - generic [ref=e118]: Regulatory Disclosures
+          - listitem [ref=e119]:
+            - generic [ref=e120]:
+              - generic [ref=e121]:
+                - link "Businesses" [ref=e123] [cursor=pointer]:
+                  - /url: /global/businesses
+                  - heading "Businesses" [level=2] [ref=e124]
+                - text: 
+              - list [ref=e125]:
+                - listitem [ref=e126]:
+                  - link "Services" [ref=e127] [cursor=pointer]:
+                    - /url: /global/businesses/services
+                    - generic [ref=e128]: Services
+                - listitem [ref=e129]:
+                  - link "Markets" [ref=e130] [cursor=pointer]:
+                    - /url: /global/businesses/markets
+                    - generic [ref=e131]: Markets
+                - listitem [ref=e132]:
+                  - link "Banking and International" [ref=e133] [cursor=pointer]:
+                    - /url: /global/businesses/banking-and-international
+                    - generic [ref=e134]: Banking and International
+                - listitem [ref=e135]:
+                  - link "Wealth" [ref=e136] [cursor=pointer]:
+                    - /url: /global/businesses/wealth
+                    - generic [ref=e137]: Wealth
+                - listitem [ref=e138]:
+                  - link "U.S. Consumer Cards" [ref=e139] [cursor=pointer]:
+                    - /url: /global/businesses/us-consumer-cards
+                    - generic [ref=e140]: U.S. Consumer Cards
+          - listitem [ref=e141]:
+            - generic [ref=e142]:
+              - generic [ref=e143]:
+                - link "Our Impact" [ref=e145] [cursor=pointer]:
+                  - /url: /global/our-impact
+                  - heading "Our Impact" [level=2] [ref=e146]
+                - text: 
+              - list [ref=e147]:
+                - listitem [ref=e148]:
+                  - link "Sustainability" [ref=e149] [cursor=pointer]:
+                    - /url: /global/our-impact/sustainability
+                    - generic [ref=e150]: Sustainability
+                - listitem [ref=e151]:
+                  - link "Strengthening Community" [ref=e152] [cursor=pointer]:
+                    - /url: /global/our-impact/strengthening-community
+                    - generic [ref=e153]: Strengthening Community
+                - listitem [ref=e154]:
+                  - link "Housing Affordability" [ref=e155] [cursor=pointer]:
+                    - /url: /global/our-impact/strengthening-community/housing-affordability
+                    - generic [ref=e156]: Housing Affordability
+          - listitem [ref=e157]:
+            - generic [ref=e158]:
+              - generic [ref=e159]:
+                - link "News" [ref=e161] [cursor=pointer]:
+                  - /url: /global/news
+                  - heading "News" [level=2] [ref=e162]
+                - text: 
+              - list [ref=e163]:
+                - listitem [ref=e164]:
+                  - link "Press Releases" [ref=e165] [cursor=pointer]:
+                    - /url: /global/news/press-release
+                    - generic [ref=e166]: Press Releases
+                - listitem [ref=e167]:
+                  - link "Perspectives" [ref=e168] [cursor=pointer]:
+                    - /url: /global/news/perspectives
+                    - generic [ref=e169]: Perspectives
+                - listitem [ref=e170]:
+                  - link "Events" [ref=e171] [cursor=pointer]:
+                    - /url: /global/news/events
+                    - generic [ref=e172]: Events
+                - listitem [ref=e173]:
+                  - link "Media Resources" [ref=e174] [cursor=pointer]:
+                    - /url: /global/news/media-resources
+                    - generic [ref=e175]: Media Resources
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - link "INSIGHTS" [ref=e179] [cursor=pointer]:
+                  - /url: /global/insights/citi-institute
+                  - heading "INSIGHTS" [level=2] [ref=e180]
+                - text: 
+              - list [ref=e181]:
+                - listitem [ref=e182]:
+                  - link "Citi Institute" [ref=e183] [cursor=pointer]:
+                    - /url: /global/insights/citi-institute
+                    - generic [ref=e184]: Citi Institute
+                - listitem [ref=e185]:
+                  - link "Citi Research" [ref=e186] [cursor=pointer]:
+                    - /url: /global/insights/research
+                    - generic [ref=e187]: Citi Research
+                - listitem [ref=e188]:
+                  - link "All Insights" [ref=e189] [cursor=pointer]:
+                    - /url: /global/insights/all
+                    - generic [ref=e190]: All Insights
+          - listitem [ref=e191]:
+            - generic [ref=e192]:
+              - generic [ref=e193]:
+                - link "Investors" [ref=e195] [cursor=pointer]:
+                  - /url: /global/investors
+                  - heading "Investors" [level=2] [ref=e196]
+                - text: 
+              - list [ref=e197]:
+                - listitem [ref=e198]:
+                  - link "Quarterly Earnings" [ref=e199] [cursor=pointer]:
+                    - /url: /global/investors/quarterly-earnings
+                    - generic [ref=e200]: Quarterly Earnings
+                - listitem [ref=e201]:
+                  - link "Events and Presentations" [ref=e202] [cursor=pointer]:
+                    - /url: /global/investors/events-and-presentations
+                    - generic [ref=e203]: Events and Presentations
+                - listitem [ref=e204]:
+                  - link "Annual Reports and Proxy Statements" [ref=e205] [cursor=pointer]:
+                    - /url: /global/investors/annual-reports-and-proxy-statements
+                    - generic [ref=e206]: Annual Reports and Proxy Statements
+                - listitem [ref=e207]:
+                  - link "SEC Filings" [ref=e208] [cursor=pointer]:
+                    - /url: /global/investors/sec-filings
+                    - generic [ref=e209]: SEC Filings
+                - listitem [ref=e210]:
+                  - link "Other Regulatory Filings" [ref=e211] [cursor=pointer]:
+                    - /url: /global/investors/other-regulatory-filings
+                    - generic [ref=e212]: Other Regulatory Filings
+                - listitem [ref=e213]:
+                  - link "Fixed Income Investor Relations" [ref=e214] [cursor=pointer]:
+                    - /url: /global/investors/fixed-income-investor-relations
+                    - generic [ref=e215]: Fixed Income Investor Relations
+                - listitem [ref=e216]:
+                  - link "Stockholder Services" [ref=e217] [cursor=pointer]:
+                    - /url: /global/investors/stockholder-services
+                    - generic [ref=e218]: Stockholder Services
+                - listitem [ref=e219]:
+                  - link "Corporate Governance" [ref=e220] [cursor=pointer]:
+                    - /url: /global/investors/corporate-governance
+                    - generic [ref=e221]: Corporate Governance
+                - listitem [ref=e222]:
+                  - link "Sustainability for Investors" [ref=e223] [cursor=pointer]:
+                    - /url: /global/investors/sustainability-for-investors
+                    - generic [ref=e224]: Sustainability for Investors
+                - listitem [ref=e225]:
+                  - link "Investor Contacts" [ref=e226] [cursor=pointer]:
+                    - /url: /global/investors/investor-contacts
+                    - generic [ref=e227]: Investor Contacts
+        - text:  
+      - generic [ref=e228]:
+        - list [ref=e230]:
+          - listitem [ref=e231]:
+            - link "Terms" [ref=e232] [cursor=pointer]:
+              - /url: /global/terms
+          - listitem [ref=e233]:
+            - link "Privacy" [ref=e234] [cursor=pointer]:
+              - /url: /global/privacy/citigroup
+          - listitem [ref=e235]:
+            - link "Cookie Policy" [ref=e236] [cursor=pointer]:
+              - /url: /global/institutional-clients/cookiepolicy
+          - listitem [ref=e237]:
+            - button "Cookie Preferences" [ref=e238]
+          - listitem [ref=e239]:
+            - link "Notice at Collection" [ref=e240] [cursor=pointer]:
+              - /url: /global/privacy/citigroup#a
+          - listitem [ref=e241]:
+            - link "CA Privacy Hub" [ref=e242] [cursor=pointer]:
+              - /url: https://online.citi.com/dataprivacyhub
+          - listitem [ref=e243]:
+            - link "Accessibility" [ref=e244] [cursor=pointer]:
+              - /url: https://www.citi.com/accessibility
+          - listitem [ref=e245]:
+            - link "Suppliers" [ref=e246] [cursor=pointer]:
+              - /url: /global/suppliers
+          - listitem [ref=e247]:
+            - link "Ethics Hotline" [ref=e248] [cursor=pointer]:
+              - /url: /global/ethics-hotline
+        - list [ref=e250]:
+          - listitem [ref=e251]:
+            - link "Share on Twitter" [ref=e252] [cursor=pointer]:
+              - /url: https://twitter.com/Citi
+          - listitem [ref=e253]:
+            - link "Share on Facebook" [ref=e254] [cursor=pointer]:
+              - /url: http://www.facebook.com/citi
+          - listitem [ref=e255]:
+            - link "Share on Youtube" [ref=e256] [cursor=pointer]:
+              - /url: http://www.youtube.com/citi
+          - listitem [ref=e257]:
+            - link "Share on LinkedIn" [ref=e258] [cursor=pointer]:
+              - /url: http://www.linkedin.com/company/citi
+          - listitem [ref=e259]:
+            - link "Share on Instagram" [ref=e260] [cursor=pointer]:
+              - /url: http://instagram.com/citi
+  - alert [ref=e266]
+  - region "Cookie banner" [ref=e267]:
+    - dialog "Privacy" [ref=e268]:
+      - generic [ref=e270]:
+        - generic [ref=e273]:
+          - text: This site uses cookies.
+          - text: We use cookies to collect data while you use this website. The cookies we gather allow us to enhance user experience. To learn more about how we use cookie data, visit our
+          - link "cookie policy" [ref=e274] [cursor=pointer]:
+            - /url: https://www.citigroup.com/global/icg/cookiepolicy
+          - text: .
+          - text: "Please Note: Strictly Necessary Cookies will continue to be used on our site, even if you select \"Reject All\", as these cookies are required for our site to perform its basic functions. Please select \"Manage Preferences\" for additional information on the types of cookies we use and/or to tailor your selections. You can edit your preferences at any time by selecting Cookie Preferences in the site’s footer."
+        - generic [ref=e276]:
+          - button "Manage Preferences, Opens the preference center dialog" [ref=e277] [cursor=pointer]: Manage Preferences
+          - button "Reject All" [ref=e278] [cursor=pointer]
+          - button "Accept All" [ref=e279] [cursor=pointer]
+      - button "Close" [ref=e281] [cursor=pointer]

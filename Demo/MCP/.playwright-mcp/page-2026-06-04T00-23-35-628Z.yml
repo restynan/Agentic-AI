@@ -1,0 +1,177 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e4]:
+      - button "Skip to content" [ref=e5] [cursor=pointer]
+      - generic [ref=e6]:
+        - button "Bloomberg the Company & Its Products" [ref=e7] [cursor=pointer]
+        - link "Bloomberg Terminal Demo Request" [ref=e8] [cursor=pointer]:
+          - /url: https://www.bloomberg.com/professional/contact-menu/?utm_source=bloomberg-menu&utm_medium=bcom&bbgsum=DG-WS-PROF-DEMO-bbgmenu
+        - link "Bloomberg Anywhere Remote Login" [ref=e9] [cursor=pointer]:
+          - /url: https://bba.bloomberg.net/?utm_source=bloomberg-menu&utm_medium=bcom
+        - link "Bloomberg Customer Support" [ref=e10] [cursor=pointer]:
+          - /url: https://www.bloomberg.com/professional/support/?utm_source=bloomberg-menu&utm_medium=bcom
+    - navigation [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e16]:
+          - generic "logo" [ref=e17]:
+            - link "Bloomberg" [ref=e18] [cursor=pointer]:
+              - /url: /
+              - img "Bloomberg" [ref=e19]
+          - generic [ref=e30]:
+            - button "Sign In" [ref=e31] [cursor=pointer]
+            - link "Subscribe" [ref=e32] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/subscriptions?in_source=nav
+            - button "Search" [ref=e33] [cursor=pointer]:
+              - img "Search" [ref=e34]
+        - generic "Menu" [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]:
+              - link "Live TV" [ref=e39] [cursor=pointer]:
+                - /url: /live
+                - generic [ref=e40]: Live TV
+              - list [ref=e41]:
+                - listitem "Markets" [ref=e42] [cursor=pointer]:
+                  - link "Markets" [ref=e43]:
+                    - /url: https://www.bloomberg.com/markets
+                  - img "Chevron Down" [ref=e45]
+                - listitem "Finance" [ref=e47] [cursor=pointer]:
+                  - link "Finance" [ref=e48]:
+                    - /url: https://www.bloomberg.com/finance
+                - listitem "Economics" [ref=e49] [cursor=pointer]:
+                  - link "Economics" [ref=e50]:
+                    - /url: https://www.bloomberg.com/economics
+                - listitem "Industries" [ref=e51] [cursor=pointer]:
+                  - link "Industries" [ref=e52]:
+                    - /url: https://www.bloomberg.com/industries
+                - listitem "Tech" [ref=e53] [cursor=pointer]:
+                  - link "Tech" [ref=e54]:
+                    - /url: https://www.bloomberg.com/technology
+                - listitem "Politics" [ref=e55] [cursor=pointer]:
+                  - link "Politics" [ref=e56]:
+                    - /url: https://www.bloomberg.com/politics
+                - listitem "Businessweek" [ref=e57] [cursor=pointer]:
+                  - link "Businessweek" [ref=e58]:
+                    - /url: https://www.bloomberg.com/businessweek
+                - listitem "Opinion" [ref=e59] [cursor=pointer]:
+                  - link "Opinion" [ref=e60]:
+                    - /url: https://www.bloomberg.com/opinion
+                - listitem "Video" [ref=e61] [cursor=pointer]:
+                  - link "Video" [ref=e62]:
+                    - /url: https://www.bloomberg.com/video
+                - listitem "More" [ref=e63] [cursor=pointer]:
+                  - text: More
+                  - img "Chevron Down" [ref=e65]
+            - button "Select Region" [ref=e69] [cursor=pointer]:
+              - generic "Current Region" [ref=e70]: US Edition
+              - img "Chevron Down" [ref=e72]
+    - main [ref=e74]:
+      - generic [ref=e76]:
+        - heading "Our apologies We're unable to find the page you're looking for." [level=1] [ref=e77]
+        - paragraph [ref=e78]: 404. Page Not Found
+        - link "Go To Our Home Page" [ref=e79] [cursor=pointer]:
+          - /url: /
+    - generic [ref=e82]:
+      - generic [ref=e83]:
+        - generic "logo" [ref=e85]:
+          - link "Bloomberg" [ref=e86] [cursor=pointer]:
+            - /url: /
+            - img "Bloomberg" [ref=e87]
+        - generic "dropdown-menu-desktop" [ref=e98]:
+          - generic "submenu-desktop" [ref=e99]:
+            - link "Home" [ref=e100] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/
+            - link "BTV+" [ref=e101] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/live
+            - link "Market Data" [ref=e102] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/markets/stocks
+            - link "Opinion" [ref=e103] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/opinion
+            - link "Audio" [ref=e104] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/audio
+            - link "Originals" [ref=e105] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/originals
+            - link "Magazine" [ref=e106] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/businessweek
+            - link "Events" [ref=e107] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/live-events
+          - generic "submenu-desktop" [ref=e108]:
+            - generic [ref=e109]: News
+            - link "Markets" [ref=e110] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/markets
+            - link "Economics" [ref=e111] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/economics
+            - link "Technology" [ref=e112] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/technology
+            - link "Politics" [ref=e113] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/politics
+            - link "Green" [ref=e114] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/green
+            - link "Crypto" [ref=e115] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/crypto
+            - link "AI" [ref=e116] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/ai
+          - generic "submenu-desktop" [ref=e117]:
+            - generic [ref=e118]: Work & Life
+            - link "Wealth" [ref=e119] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/wealth
+            - link "Pursuits" [ref=e120] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/pursuits
+            - link "Businessweek" [ref=e121] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/businessweek
+            - link "CityLab" [ref=e122] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/citylab
+            - link "Sports" [ref=e123] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/business-of-sports
+            - link "Equality" [ref=e124] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/equality
+            - link "Management & Work" [ref=e125] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/management-work
+          - generic "submenu-desktop" [ref=e126]:
+            - generic [ref=e127]: Market Data
+            - link "Stocks" [ref=e128] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/markets/stocks
+            - link "Commodities" [ref=e129] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/markets/commodities
+            - link "Rates & Bonds" [ref=e130] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/markets/rates-bonds
+            - link "Currencies" [ref=e131] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/markets/currencies
+            - link "Futures" [ref=e132] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/markets/stocks/futures
+            - link "Sectors" [ref=e133] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/markets/sectors
+            - link "Economic Calendar" [ref=e134] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/markets/economic-calendar
+          - generic "submenu-desktop" [ref=e135]:
+            - generic [ref=e136]: Explore
+            - link "Newsletters" [ref=e137] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/account/newsletters
+            - link "Explainers" [ref=e138] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/explainers
+            - link "Pointed News Quiz" [ref=e139] [cursor=pointer]:
+              - /url: http://www.bloomberg.com/games/pointed?in_source=footer
+            - link "Alphadots Game" [ref=e140] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/games/alphadots?in_source=nav
+            - link "The Big Take" [ref=e141] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/bigtake
+            - link "Graphics" [ref=e142] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/graphics
+            - link "Submit a Tip" [ref=e143] [cursor=pointer]:
+              - /url: https://www.bloomberg.com/tips/
+            - link "About Us" [ref=e144] [cursor=pointer]:
+              - /url: https://bloomberg.com/context
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - generic [ref=e147]: Terms of Service
+          - button "Do Not Sell or Share My Personal Information" [ref=e148] [cursor=pointer]
+          - generic [ref=e149]: Trademarks
+          - generic [ref=e150]: Privacy Policy
+        - generic [ref=e151]:
+          - generic [ref=e152]: Careers
+          - generic [ref=e153]: Advertise
+          - generic [ref=e154]:
+            - generic [ref=e155]: Ad Choices
+            - img [ref=e156]
+          - generic [ref=e158]: Help
+          - generic [ref=e159]: ©2026 Bloomberg L.P. All Rights Reserved.
+  - alert [ref=e160]

@@ -1,0 +1,9 @@
+[     315ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.citigroup.com/citi/about/citigroup-businesses.html:0
+[     605ms] [LOG]  @ https://www.citigroup.com/citi/assets/js/brand.js:81
+[     605ms] [LOG] //www.citigroup.com @ https://www.citigroup.com/citi/assets/js/brand.js:212
+[     842ms] Second navigation element has been declared, but it can't match any path from subNav.json
+[     918ms] [LOG] //www.citigroup.com @ https://www.citigroup.com/citi/assets/js/lib/templates.js:8
+[     918ms] [LOG] //www.citigroup.com @ https://www.citigroup.com/citi/assets/js/lib/templates.js:10
+[    1080ms] [LOG] In Citigroup Global @ https://assets.adobedtm.com/4b54b73a24aa292b5bd7fd74600e3e736888c895/satelliteLib-47d65ee169ea726831f89ef156b12527e4641832.js:2
+[    1086ms] [LOG] custom code in AA extension @ https://assets.adobedtm.com/4b54b73a24aa292b5bd7fd74600e3e736888c895/satelliteLib-47d65ee169ea726831f89ef156b12527e4641832.js:2
+[    5923ms] [LOG] satellite loaded 3 @ https://www.citigroup.com/citi/assets/js/brand.js:3762

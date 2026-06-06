@@ -1,0 +1,382 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#content"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e7]:
+        - navigation "Regions" [ref=e9]:
+          - list [ref=e10]:
+            - listitem [ref=e11]:
+              - link "Global" [ref=e12] [cursor=pointer]:
+                - /url: https://www.who.int/
+            - listitem [ref=e13]:
+              - link "Regions" [ref=e14] [cursor=pointer]:
+                - /url: "#"
+              - text: 
+        - generic [ref=e15]:
+          - search [ref=e17]:
+            - generic:
+              - generic [ref=e19] [cursor=pointer]: 
+              - searchbox "Search input" [ref=e20]
+            - generic [ref=e22] [cursor=pointer]: 
+          - generic [ref=e23]:
+            - generic [ref=e24]: 
+            - generic: Select language
+            - combobox "Select language" [ref=e25] [cursor=pointer]:
+              - option "Select language" [disabled] [selected]
+              - option "English"
+              - option "العربية"
+              - option "中文"
+              - option "Français"
+              - option "Русский"
+              - option "Español"
+            - generic: 
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - link "World Health Organization" [ref=e31] [cursor=pointer]:
+            - /url: /
+            - img "World Health Organization" [ref=e32]
+          - text:                            
+        - iframe [ref=e67]:
+          - button "Donate" [ref=f4e4] [cursor=pointer]:
+            - img [ref=f4e7]
+            - generic [ref=f4e9]: Donate
+      - list [ref=e75]:
+        - listitem [ref=e76]:
+          - link "Home" [ref=e77] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e78]:
+          - link "Health Topics" [ref=e79] [cursor=pointer]:
+            - /url: /mega-menu/health-topics
+        - listitem [ref=e80]:
+          - link "Countries" [ref=e81] [cursor=pointer]:
+            - /url: /mega-menu/countries
+        - listitem [ref=e82]:
+          - link "Newsroom" [ref=e83] [cursor=pointer]:
+            - /url: /news-room
+        - listitem [ref=e84]:
+          - link "Emergencies" [ref=e85] [cursor=pointer]:
+            - /url: /mega-menu/emergencies
+        - listitem [ref=e86]:
+          - link "Data" [ref=e87] [cursor=pointer]:
+            - /url: /mega-menu/data
+        - listitem [ref=e88]:
+          - link "About WHO" [ref=e89] [cursor=pointer]:
+            - /url: /mega-menu/about-us
+    - main [ref=e90]:
+      - generic [ref=e91]:
+        - generic [ref=e93]:
+          - heading "Ebola outbreak in Africa" [level=1] [ref=e94]
+          - link "Read more" [ref=e96] [cursor=pointer]:
+            - /url: /emergencies/situations/ebola-outbreak---drc-2026
+        - generic [ref=e99] [cursor=pointer]: Credits
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - heading "Latest news" [level=2] [ref=e105]
+          - link "All →" [ref=e106] [cursor=pointer]:
+            - /url: https://www.who.int/news-room/releases
+        - generic [ref=e109]:
+          - link "Unsafe food causes 866 million illnesses and 1.5 million deaths annually, young children at highest risk" [ref=e111] [cursor=pointer]:
+            - /url: /news/item/04-06-2026-unsafe-food-causes-866-million-illnesses-and-1.5-million-deaths-annually--young-children-at-highest-risk
+            - generic [ref=e114]:
+              - generic [ref=e115]:
+                - generic [ref=e116]: 4 June 2026
+                - generic [ref=e118]: "| News release"
+              - paragraph [ref=e119]: Unsafe food causes 866 million illnesses and 1.5 million deaths annually, young children at highest risk
+          - link "Joint statement by the Government of the Democratic Republic of the Congo and WHO concerning the outbreak of Ebola disease caused by the Bundibugyo virus" [ref=e121] [cursor=pointer]:
+            - /url: /news/item/31-05-2026-joint-statement-by-the-government-of-the-democratic-republic-of-the-congo-and-who-concerning-the-outbreak-of-ebola-disease-caused-by-the-bundibugyo-virus
+            - generic [ref=e124]:
+              - generic [ref=e125]:
+                - generic [ref=e126]: 31 May 2026
+                - generic [ref=e128]: "| Statement"
+              - paragraph [ref=e129]: Joint statement by the Government of the Democratic Republic of the Congo and WHO concerning the outbreak of Ebola disease caused by the Bundibugyo virus
+          - link "WHO urges governments to protect young people from addiction to tobacco and nicotine products" [ref=e131] [cursor=pointer]:
+            - /url: /news/item/29-05-2026-who-urges-governments-to-protect-young-people-from-addiction-to-tobacco-and-nicotine-products
+            - generic [ref=e134]:
+              - generic [ref=e135]:
+                - generic [ref=e136]: 29 May 2026
+                - generic [ref=e138]: "| News release"
+              - paragraph [ref=e139]: WHO urges governments to protect young people from addiction to tobacco and nicotine products
+          - link "Experts convened by WHO advise on candidate treatments and vaccines for Ebola disease caused by Bundibugyo virus" [ref=e141] [cursor=pointer]:
+            - /url: /news/item/28-05-2026-experts-convened-by-who-advise-on-candidate-treatments-and-vaccines-for-ebola-disease-caused-by-bundibugyo-virus
+            - generic [ref=e144]:
+              - generic [ref=e145]:
+                - generic [ref=e146]: 28 May 2026
+                - generic [ref=e148]: "| News release"
+              - paragraph [ref=e149]: Experts convened by WHO advise on candidate treatments and vaccines for Ebola disease caused by Bundibugyo virus
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - heading "Latest on emergencies" [level=2] [ref=e154]
+          - link "All →" [ref=e155] [cursor=pointer]:
+            - /url: https://www.who.int/emergencies/overview
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - generic [ref=e159]:
+              - heading "Ebola outbreak in Africa" [level=3] [ref=e160]
+              - heading [level=3]
+            - article [ref=e161]:
+              - img "Crates with WHO stickers on them, in front of a UN plane, with man in WHO vest looking on." [ref=e163]
+              - link "Find out more ," [ref=e166] [cursor=pointer]:
+                - /url: /emergencies/situations/ebola-outbreak---drc-2026
+                - heading "Find out more" [level=3] [ref=e167]
+          - generic [ref=e168]:
+            - generic [ref=e170]:
+              - heading "Ebola disease in Africa" [level=3] [ref=e171]
+              - heading [level=3]
+              - heading [level=3]
+            - article [ref=e172]:
+              - img "Health worker removing gloves" [ref=e174]
+              - link "Read the Disease Outbreak News ," [ref=e177] [cursor=pointer]:
+                - /url: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON605
+                - heading "Read the Disease Outbreak News" [level=3] [ref=e178]
+          - generic [ref=e179]:
+            - heading "Hantavirus" [level=3] [ref=e182]
+            - article [ref=e183]:
+              - img "Small boat beside a cruise ship." [ref=e185]
+              - link "Read the Disease Outbreak News ," [ref=e188] [cursor=pointer]:
+                - /url: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON604
+                - heading "Read the Disease Outbreak News" [level=3] [ref=e189]
+          - generic [ref=e190]:
+            - generic [ref=e192]:
+              - heading "COVID-19" [level=3] [ref=e193]:
+                - strong [ref=e194]: COVID-19
+              - heading [level=3]
+            - article [ref=e195]:
+              - img "Nurse wearing mask holding vaccine vial and writing on a sheet of paper" [ref=e197]
+              - link "See the latest data ," [ref=e200] [cursor=pointer]:
+                - /url: https://data.who.int/dashboards/covid19/summary?n=o
+                - heading "See the latest data" [level=3] [ref=e201]
+      - generic [ref=e202]:
+        - heading "Highlights" [level=2] [ref=e204]
+        - generic [ref=e205]:
+          - generic [ref=e206]:
+            - heading "WHO Pandemic Agreement" [level=3] [ref=e209]
+            - article [ref=e210]:
+              - img "Infection prevention and control specialist (center) advises nurses how to provide safe care for COVID-19 patients" [ref=e212]
+              - link "Learn more ," [ref=e215] [cursor=pointer]:
+                - /url: /health-topics/who-pandemic-agreement
+                - heading "Learn more" [level=3] [ref=e216]
+          - generic [ref=e217]:
+            - heading "Ebola disease" [level=3] [ref=e220]
+            - article [ref=e221]:
+              - img "health worker with a mask writing on a tablet" [ref=e223]
+              - link "Read our fact sheet ," [ref=e226] [cursor=pointer]:
+                - /url: https://www.who.int/news-room/fact-sheets/detail/ebola-disease
+                - heading "Read our fact sheet" [level=3] [ref=e227]
+          - generic [ref=e228]:
+            - generic [ref=e230]:
+              - heading "Reducing tobacco use" [level=3] [ref=e231]
+              - heading [level=3]
+            - article [ref=e232]:
+              - img "A student in a white uniform with a red tie holds up their palm displaying a \"no smoking\" symbol while other students stand in the background." [ref=e234]
+              - link "Read about our work ," [ref=e237] [cursor=pointer]:
+                - /url: /health-topics/tobacco
+                - heading "Read about our work" [level=3] [ref=e238]
+          - generic [ref=e239]:
+            - heading "Global health architecture" [level=3] [ref=e242]
+            - article [ref=e243]:
+              - img "Large assembly hall." [ref=e245]
+              - link "Find out more ," [ref=e248] [cursor=pointer]:
+                - /url: /about/governance/global-health-architecture
+                - heading "Find out more" [level=3] [ref=e249]
+      - generic [ref=e255]:
+        - generic [ref=e256]:
+          - heading "Invest in WHO" [level=2] [ref=e258]
+          - article [ref=e259]:
+            - img "WHO field teams assisted the Bihar state health department in delivering bivalent oral polio (bOPV) vaccines in difficult-to-reach areas during National Immunization Day on 24 November" [ref=e261]
+            - link "Read more ," [ref=e264] [cursor=pointer]:
+              - /url: https://www.who.int/about/funding/invest-in-who
+              - heading "Read more" [level=3] [ref=e265]
+        - generic [ref=e266]:
+          - heading "Publications" [level=2] [ref=e268]
+          - article [ref=e269]:
+            - img "Illustration of electronic devices displaying the WHO website." [ref=e271]
+            - link "Find a publication ," [ref=e274] [cursor=pointer]:
+              - /url: /publications
+              - heading "Find a publication" [level=3] [ref=e275]
+        - generic [ref=e276]:
+          - heading "Videos" [level=2] [ref=e278]
+          - article [ref=e279]:
+            - 'img "Cut out of a woman on a dark blue backdrop with the overlay text \"Daily Dose: reasons to quit smoking\"." [ref=e281]'
+            - link "One more reason to quit smoking ," [ref=e284] [cursor=pointer]:
+              - /url: https://www.youtube.com/shorts/r7RKOAXE1W0
+              - heading "One more reason to quit smoking" [level=3] [ref=e285]
+        - generic [ref=e286]:
+          - heading "Speeches" [level=2] [ref=e288]
+          - article [ref=e289]:
+            - img "WHO Director-General Dr Tedros Adhanom Ghebreyesus giving his remarks at an event." [ref=e291]
+            - link "Read WHO Director-General's speeches ," [ref=e294] [cursor=pointer]:
+              - /url: /director-general/speeches
+              - heading "Read WHO Director-General's speeches" [level=3] [ref=e295]
+      - generic [ref=e303]:
+        - generic [ref=e304]:
+          - generic [ref=e305]:
+            - heading "Campaigns" [level=2] [ref=e306]
+            - link "All →" [ref=e307] [cursor=pointer]:
+              - /url: https://www.who.int/campaigns
+          - article [ref=e308]:
+            - img "A man tends to mini pepper plants" [ref=e310]
+            - generic [ref=e311]:
+              - link "World Food Safety Day ," [ref=e313] [cursor=pointer]:
+                - /url: /campaigns/world-food-safety-day/2026
+                - heading "World Food Safety Day" [level=3] [ref=e314]
+              - paragraph [ref=e316]: 7 June
+          - article [ref=e319]:
+            - img "Simple stick figure lying back while a tube leads to a heart-shaped container holding a drop of blood filled with small figures." [ref=e321]
+            - generic [ref=e322]:
+              - link "World Blood Donor Day ," [ref=e324] [cursor=pointer]:
+                - /url: /campaigns/world-blood-donor-day/2026
+                - heading "World Blood Donor Day" [level=3] [ref=e325]
+              - paragraph [ref=e327]: 14 June
+        - generic [ref=e335]:
+          - generic [ref=e336]:
+            - heading "Events" [level=2] [ref=e337]
+            - link "All →" [ref=e338] [cursor=pointer]:
+              - /url: https://www.who.int/news-room/events
+          - generic [ref=e339]:
+            - 'link "WHO estimates of the global burden of foodborne diseases 2000–2021: Key findings from the 2026 edition" [ref=e341] [cursor=pointer]':
+              - /url: /news-room/events/detail/2026/06/04/default-calendar/who-estimates-of-the-global-burden-of-foodborne-diseases-2000-2021--key-findings-from-the-2026-edition
+              - generic [ref=e345]:
+                - paragraph [ref=e346]: "WHO estimates of the global burden of foodborne diseases 2000–2021: Key findings from the 2026 edition"
+                - generic [ref=e347]:
+                  - generic [ref=e348]: 
+                  - text: 4 June 2026 11:30 – 12:30 CET
+            - 'link "WHO Health Emergencies EPI-WIN webinar: Hantavirus in focus III: reflections from the IHR Border Health and Points of Entry perspective" [ref=e350] [cursor=pointer]':
+              - /url: /news-room/events/detail/2026/06/04/default-calendar/who-health-emergencies-epi-win-webinar--hantavirus-in-focus-iiireflections-from-a-border-health-and-point-of-entry-perspective
+              - generic [ref=e354]:
+                - paragraph [ref=e355]: "WHO Health Emergencies EPI-WIN webinar: Hantavirus in focus III: reflections from the IHR Border Health and Points of Entry perspective"
+                - generic [ref=e356]:
+                  - generic [ref=e357]: 
+                  - text: 4 June 2026 13:00 – 14:00 CET
+            - 'link "Global Launch Webinar: WHOears" [ref=e359] [cursor=pointer]':
+              - /url: /news-room/events/detail/2026/06/04/default-calendar/global-launch-webinar--whoears
+              - generic [ref=e363]:
+                - paragraph [ref=e364]: "Global Launch Webinar: WHOears"
+                - generic [ref=e365]:
+                  - generic [ref=e366]: 
+                  - text: 4 June 2026 13:00 – 14:45 CET
+            - link "Strengthening Global Efforts in Lead Poisoning Prevention" [ref=e368] [cursor=pointer]:
+              - /url: /news-room/events/detail/2026/06/05/default-calendar/strengthening-global-efforts-in-lead-poisoning-prevention
+              - generic [ref=e372]:
+                - paragraph [ref=e373]: Strengthening Global Efforts in Lead Poisoning Prevention
+                - generic [ref=e374]:
+                  - generic [ref=e375]: 
+                  - text: 5 June 2026 15:00 – 16:30 UTC Time
+            - link "World Food Safety Day 2026 - From burden to solutions – safe food everywhere" [ref=e377] [cursor=pointer]:
+              - /url: /campaigns/world-food-safety-day/2026
+              - generic [ref=e381]:
+                - generic [ref=e383]: "2026"
+                - paragraph [ref=e384]: World Food Safety Day 2026 - From burden to solutions – safe food everywhere
+                - generic [ref=e385]:
+                  - generic [ref=e386]: 
+                  - text: 7 June 2026
+    - contentinfo [ref=e387]:
+      - generic [ref=e388]:
+        - generic [ref=e390]:
+          - navigation [ref=e392]:
+            - list:
+              - listitem [ref=e393]:
+                - link "Regions" [ref=e395] [cursor=pointer]:
+                  - /url: /redirect-pages/footer/regions
+                - list [ref=e396]:
+                  - listitem [ref=e397]:
+                    - link "Africa" [ref=e398] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/regions/africa
+                  - listitem [ref=e399]:
+                    - link "Americas" [ref=e400] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/regions/americas
+                  - listitem [ref=e401]:
+                    - link "Eastern Mediterranean" [ref=e402] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/regions/eastern-mediterranen
+                  - listitem [ref=e403]:
+                    - link "Europe" [ref=e404] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/regions/europe
+                  - listitem [ref=e405]:
+                    - link "South-East Asia" [ref=e406] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/regions/south-east-asia
+                  - listitem [ref=e407]:
+                    - link "Western Pacific" [ref=e408] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/regions/western-pacific
+              - listitem [ref=e409]:
+                - link "Policies" [ref=e411] [cursor=pointer]:
+                  - /url: /redirect-pages/footer/who-policies
+                - list [ref=e412]:
+                  - listitem [ref=e413]:
+                    - link "Cybersecurity" [ref=e414] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/who-policies/cybersecurity
+                  - listitem [ref=e415]:
+                    - link "Ethics" [ref=e416] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/who-policies/ethics
+                  - listitem [ref=e417]:
+                    - link "Information disclosure" [ref=e418] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/who-policies/information-disclosure
+                  - listitem [ref=e419]:
+                    - link "Permissions and licensing" [ref=e420] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/who-policies/permissions-and-licensing
+                  - listitem [ref=e421]:
+                    - link "Preventing sexual exploitation" [ref=e422] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/who-policies/preventing-sexual-exploitation
+                  - listitem [ref=e423]:
+                    - link "Terms of use" [ref=e424] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/who-policies/terms-of-use
+              - listitem [ref=e425]:
+                - link "About us" [ref=e427] [cursor=pointer]:
+                  - /url: /redirect-pages/footer/about-us
+                - list [ref=e428]:
+                  - listitem [ref=e429]:
+                    - link "Careers" [ref=e430] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/about-us/careers
+                  - listitem [ref=e431]:
+                    - link "Frequently asked questions" [ref=e432] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/about-us/frequently-asked-questions
+                  - listitem [ref=e433]:
+                    - link "Library" [ref=e434] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/about-us/library
+                  - listitem [ref=e435]:
+                    - link "Procurement" [ref=e436] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/about-us/procurement
+                  - listitem [ref=e437]:
+                    - link "Publications" [ref=e438] [cursor=pointer]:
+                      - /url: /redirect-pages/footer/about-us/publications
+          - generic [ref=e439]:
+            - navigation [ref=e440]:
+              - list:
+                - listitem [ref=e441]:
+                  - link "Contact us" [ref=e443] [cursor=pointer]:
+                    - /url: /about/contact-us
+            - link "Newsletters" [ref=e447] [cursor=pointer]:
+              - /url: /redirect-pages/footer/about-us/newsletters
+            - link "Report misconduct" [ref=e451] [cursor=pointer]:
+              - /url: /about/office-of-internal-oversight-services/integrity-hotline
+        - link "Home" [ref=e455] [cursor=pointer]:
+          - /url: /
+          - img "Home" [ref=e456]
+      - generic [ref=e459]:
+        - link "Privacy policy" [ref=e463] [cursor=pointer]:
+          - /url: /about/policies/privacy
+        - generic [ref=e466]:
+          - link "Follow WHO on Youtube" [ref=e467] [cursor=pointer]:
+            - /url: https://www.youtube.com/user/who?sub_confirmation=1
+            - img [ref=e468]
+          - link "Follow WHO on Twitter" [ref=e470] [cursor=pointer]:
+            - /url: https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=who
+            - img [ref=e471]
+          - link "Follow WHO on Facebook" [ref=e473] [cursor=pointer]:
+            - /url: https://www.facebook.com/WHO
+            - img [ref=e474]
+          - link "Follow WHO on Instagram" [ref=e476] [cursor=pointer]:
+            - /url: https://instagram.com/who
+            - img [ref=e477]
+          - link "Follow WHO on LinkedIn" [ref=e479] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/world-health-organization
+            - img [ref=e480]
+          - link "Follow WHO on Snapchat" [ref=e482] [cursor=pointer]:
+            - /url: https://www.snapchat.com/add/who
+            - img [ref=e483]
+          - link "Follow WHO on TikTok" [ref=e485] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@who?lang=en
+            - img [ref=e486]
+        - generic [ref=e488]:
+          - text: © 2026
+          - link "WHO" [ref=e491] [cursor=pointer]:
+            - /url: /about/policies/terms-of-use
